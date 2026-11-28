@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-28T19:02:53.330421+03:00",
+ "guncelleme": "2026-11-28T23:28:21.308287+03:00",
  "takip_edilen_firma": 3418,
  "taranan_firma": 952,
  "firma_faaliyeti": {
@@ -8,15 +8,15 @@
   "belirsiz": 3251,
   "adres_sorunlu": 2
  },
- "aktif_ilan": 9215,
- "ogrenci_ilani": 46,
+ "aktif_ilan": 9007,
+ "ogrenci_ilani": 39,
  "sehirler": {
   "uzaktan": 1445,
-  "istanbul": 806,
-  "ankara": 201,
-  "izmir": 87,
+  "istanbul": 792,
+  "ankara": 197,
+  "izmir": 85,
   "kocaeli": 65,
-  "bursa": 65,
+  "bursa": 64,
   "adana": 60,
   "antalya": 56,
   "tekirdag": 54,
@@ -220,32 +220,32 @@
   }
  ],
  "huni": {
-  "aktif": 9215,
-  "konum_disi": 6229,
+  "aktif": 9007,
+  "konum_disi": 6048,
   "siniflanmamis": 3,
   "seviye": {
-   "belirsiz": 1552,
-   "deneyimli": 1015,
-   "staj": 155,
-   "junior": 145,
-   "yari_zamanli": 59,
-   "yeni_mezun": 40,
-   "uzun_donem_staj": 17
+   "belirsiz": 1543,
+   "deneyimli": 1014,
+   "staj": 148,
+   "junior": 140,
+   "yari_zamanli": 56,
+   "yeni_mezun": 39,
+   "uzun_donem_staj": 16
   },
   "rol": {
-   "teknik_degil": 1781,
-   "yazilim": 574,
-   "diger_teknik": 471,
+   "teknik_degil": 1764,
+   "yazilim": 568,
+   "diger_teknik": 467,
    "yapay_zeka": 81,
    "veri": 76
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 59,
-   "yayinda": 46,
-   "hayalet": 3
+   "basvuru_dogrulanamadi": 61,
+   "yayinda": 39,
+   "hayalet": 2
   },
   "belirsiz_seviye_hedef_rol": 275,
-  "ogrenci_seviye_diger_teknik": 68,
+  "ogrenci_seviye_diger_teknik": 64,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -271,7 +271,6 @@
   "ornek_diger_teknik": [
    "Loom Games: Early Talent (All Teams)",
    "Baykar: 2027 Yaz Dönemi Staj | Kullanıcı Teknik Destek",
-   "Merck: Clinical Research Intern",
    "Oakslab: Junior Finance Specialist (Part-time)",
    "Opsin Elektro Optik: Aday Mühendis Programı",
    "Opsin Elektro Optik: Staj Programı",
@@ -288,7 +287,8 @@
    "DEMSAY ELEKTRONİK San. ve Tic. A.Ş: Ar-Ge Merkezi Staj Programı",
    "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
    "BRY BİREY EĞİTİM YAYIN BASIM PAZARLAMA SAN. VE TİC. A.Ş.: Bilgi İşlem ve Grafik Tasarım Stajyeri",
-   "Figes: Staj Olanakları"
+   "Figes: Staj Olanakları",
+   "Analog Devices: RF Design Engineering Intern"
   ]
  }
 }
