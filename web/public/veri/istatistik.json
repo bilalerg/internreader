@@ -1,26 +1,26 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-28T11:18:13.127069+03:00",
+ "guncelleme": "2026-11-28T19:02:53.330421+03:00",
  "takip_edilen_firma": 3418,
  "taranan_firma": 952,
  "firma_faaliyeti": {
-  "faal": 155,
-  "belirsiz": 3261,
+  "faal": 165,
+  "belirsiz": 3251,
   "adres_sorunlu": 2
  },
- "aktif_ilan": 9238,
- "ogrenci_ilani": 41,
+ "aktif_ilan": 9215,
+ "ogrenci_ilani": 46,
  "sehirler": {
-  "uzaktan": 1446,
-  "istanbul": 795,
+  "uzaktan": 1445,
+  "istanbul": 806,
   "ankara": 201,
-  "izmir": 86,
+  "izmir": 87,
   "kocaeli": 65,
   "bursa": 65,
   "adana": 60,
   "antalya": 56,
+  "tekirdag": 54,
   "kayseri": 53,
-  "tekirdag": 53,
   "gaziantep": 52,
   "konya": 50,
   "trabzon": 50,
@@ -220,32 +220,32 @@
   }
  ],
  "huni": {
-  "aktif": 9238,
-  "konum_disi": 6273,
+  "aktif": 9215,
+  "konum_disi": 6229,
   "siniflanmamis": 3,
   "seviye": {
-   "belirsiz": 1545,
+   "belirsiz": 1552,
    "deneyimli": 1015,
-   "staj": 146,
-   "junior": 144,
-   "yari_zamanli": 56,
-   "yeni_mezun": 41,
-   "uzun_donem_staj": 15
+   "staj": 155,
+   "junior": 145,
+   "yari_zamanli": 59,
+   "yeni_mezun": 40,
+   "uzun_donem_staj": 17
   },
   "rol": {
-   "teknik_degil": 1771,
-   "yazilim": 571,
-   "diger_teknik": 467,
-   "yapay_zeka": 80,
-   "veri": 73
+   "teknik_degil": 1781,
+   "yazilim": 574,
+   "diger_teknik": 471,
+   "yapay_zeka": 81,
+   "veri": 76
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 60,
-   "yayinda": 41,
+   "basvuru_dogrulanamadi": 59,
+   "yayinda": 46,
    "hayalet": 3
   },
-  "belirsiz_seviye_hedef_rol": 273,
-  "ogrenci_seviye_diger_teknik": 64,
+  "belirsiz_seviye_hedef_rol": 275,
+  "ogrenci_seviye_diger_teknik": 68,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -279,16 +279,16 @@
    "Goodyear: Quality Engineer Associate (Equipment NPI)",
    "RENA MEKATRONİK SİSTEMLERİ SAN. VE TİC. LTD.ŞTİ: Stajyer Mühendis (Tüm Bölümler)",
    "Siemens: Part-Time Working Student – Talents with Disabilities",
+   "Information Technology: Long Term IT Intern, AI & Power Platform",
    "Analog Devices: RF Design Engineering Summer Intern",
    "Siemens: Part Time Working Student (Project Engineer)",
    "Analog Devices: Associate Engineer, RF Design Engineering",
    "Solenis: Associate Scientist - Gebze",
+   "Magnum ICC TR MSO/SU: Production Intern",
    "DEMSAY ELEKTRONİK San. ve Tic. A.Ş: Ar-Ge Merkezi Staj Programı",
-   "Mesut Bilgisayar San. Tic. Ltd. Şti.: Ağ İşletmenliği Stajyeri",
+   "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
    "BRY BİREY EĞİTİM YAYIN BASIM PAZARLAMA SAN. VE TİC. A.Ş.: Bilgi İşlem ve Grafik Tasarım Stajyeri",
-   "Figes: Staj Olanakları",
-   "Analog Devices: RF Design Engineering Intern",
-   "Valven: New Graduate Program"
+   "Figes: Staj Olanakları"
   ]
  }
 }

@@ -1,7 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-28T11:18:13.127069+03:00",
- "sayi": 41,
+ "guncelleme": "2026-11-28T19:02:53.330421+03:00",
+ "sayi": 46,
  "ilanlar": [
   {
    "kimlik": "78a5773545307a2a",
@@ -94,6 +94,96 @@
    "uzaktan": true
   },
   {
+   "kimlik": "d54ddeb8e1b196ed",
+   "firma": "OpenSesame",
+   "baslik": "Software Engineering Internship - Summer 2027",
+   "url": "https://tr.jooble.org/desc/1630803238541197565?ckey=software+engineering+intern&rgn=0&pos=21&elckey=-4105692781341634648&p=1&aq=-8555909342240429208&cid=215&jobAge=41&relb=100&brelb=100&bscr=4585.261&scr=4585.261",
+   "konum": "Evden çalışmak",
+   "kaynak": "jooble",
+   "yayin_tarihi": "2026-11-27",
+   "ilk_gorulme": "2026-11-28T15:51:40.478881+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "henuz_kontrol_edilmedi",
+    "kontrol_zamani": null,
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "staj",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": null,
+    "calisma_modeli": "belirsiz",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "belirsiz",
+   "girisim": false,
+   "yayin": "2026-11-27",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Staj",
+   "firma_gorunen": "OpenSesame",
+   "sehirler": [],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "e3548de722b467ee",
+   "firma": "P.I. Works",
+   "baslik": "Part-Time Research Engineer",
+   "url": "https://tr.jooble.org/desc/-3243698038834671335?ckey=machine+learning+intern&rgn=0&pos=92&elckey=-9103871346394275313&p=1&aq=919298372757400689&cid=215&jobAge=78&relb=100&brelb=100&bscr=810.1066&scr=810.1065999999998",
+   "konum": "İstanbul",
+   "kaynak": "jooble",
+   "yayin_tarihi": "2026-11-25",
+   "ilk_gorulme": "2026-11-28T15:51:40.478881+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "henuz_kontrol_edilmedi",
+    "kontrol_zamani": null,
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "yari_zamanli",
+   "rol": "veri",
+   "yapay_zeka": "ozunde",
+   "ayrinti": {
+    "ozet": "Ürün ekibiyle telekom özelliklerinin prototiplerini geliştirmek, algoritma ve modelleri doğrulamak, veri analizi ve ETL işleri yapmak ve bulguları görselleştirmelerle iletmek.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": null,
+    "calisma_modeli": "belirsiz",
+    "ucretli": "belirsiz",
+    "teknolojiler": [
+     "Python",
+     "SQL",
+     "C#"
+    ]
+   },
+   "alanlar": [
+    "yazilim",
+    "yapay_zeka",
+    "veri"
+   ],
+   "calisma_modeli": "belirsiz",
+   "girisim": false,
+   "yayin": "2026-11-25",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Yarı zamanlı",
+   "firma_gorunen": "P.I. Works",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
    "kimlik": "b8da60f8008d7512",
    "firma": "Lostar",
    "baslik": "Cybersecurity Internship (Exclusive for ITU SGMYO Students)",
@@ -124,6 +214,53 @@
    "ilan_turu": "is",
    "seviye_etiketi": "Staj",
    "firma_gorunen": "Lostar",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "6dc97f8d4c5bfcbd",
+   "firma": "UNDP",
+   "baslik": "Quantitative Research Intern - Crisis Response and Resilience Portfolio - Office Based",
+   "url": "https://tr.jooble.org/desc/6394768651880699515?ckey=software+intern&rgn=0&pos=86&elckey=-6944304398446837841&p=1&aq=7661807781579594885&cid=215&jobAge=209&relb=100&brelb=100&bscr=2156.1443&scr=2156.1443",
+   "konum": "İstanbul",
+   "kaynak": "jooble",
+   "yayin_tarihi": "2026-11-20",
+   "ilk_gorulme": "2026-11-28T15:51:40.478881+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "henuz_kontrol_edilmedi",
+    "kontrol_zamani": null,
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "staj",
+   "rol": "veri",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "UNDP Kriz Müdahalesi ve Dayanıklılık portföyünde ofis tabanlı bir nicel araştırma stajı; istatistik yazılımlarıyla (R, Python vb.) nicel analiz yapılacak.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": null,
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": [
+     "R",
+     "Python"
+    ]
+   },
+   "alanlar": [
+    "yazilim",
+    "veri"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-11-20",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Staj",
+   "firma_gorunen": "UNDP",
    "sehirler": [
     "istanbul"
    ],
@@ -960,6 +1097,51 @@
    "uzaktan": false
   },
   {
+   "kimlik": "3f90b239b992bf5c",
+   "firma": "Bentley Systems Yazılım Çözümleri Limited Şirketi",
+   "baslik": "Software Quality Analyst, Intern",
+   "url": "https://tr.jooble.org/desc/2026856989820327351?ckey=software+engineering+intern&rgn=0&pos=5&elckey=-4105692781341634648&p=1&aq=-8555909342240429208&cid=215&jobAge=929&relb=100&brelb=100&bscr=5004.8354&scr=5004.8354",
+   "konum": "Ankara",
+   "kaynak": "jooble",
+   "yayin_tarihi": "2026-10-21",
+   "ilk_gorulme": "2026-11-28T15:51:40.478881+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "henuz_kontrol_edilmedi",
+    "kontrol_zamani": null,
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "staj",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Bentley'nin köprü ve tünel mühendisliği uygulamalarının (ör. OpenBridge) kalite güvence süreçlerinde çalışacak bir Software Quality Analyst stajyeri aranıyor.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": null,
+    "calisma_modeli": "belirsiz",
+    "ucretli": "belirsiz",
+    "teknolojiler": [
+     "OpenBridge"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "belirsiz",
+   "girisim": false,
+   "yayin": "2026-10-21",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Staj",
+   "firma_gorunen": "Bentley Systems",
+   "sehirler": [
+    "ankara"
+   ],
+   "uzaktan": false
+  },
+  {
    "kimlik": "71217068e2f59c58",
    "firma": "Appnation",
    "baslik": "Software Engineer (Backend)",
@@ -1048,55 +1230,6 @@
    "uzaktan": false
   },
   {
-   "kimlik": "94bf67e00d74fbcd",
-   "firma": "Sezzle (Türkiye, uzaktan)",
-   "baslik": "A.I. Engineering Intern ",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7980003003",
-   "konum": "Mexico, Remote",
-   "kaynak": "greenhouse",
-   "yayin_tarihi": "2026-10-07",
-   "ilk_gorulme": "2026-10-29T14:21:09.432121+00:00",
-   "dogrulama": {
-    "durum": "acik",
-    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-27T17:28:56.400703+00:00",
-    "acik_dogrulama_zamani": "2026-11-27T17:28:56.400703+00:00",
-    "bayat": false
-   },
-   "seviye": "staj",
-   "rol": "yapay_zeka",
-   "yapay_zeka": "ozunde",
-   "ayrinti": {
-    "ozet": "Sezzle'da temel yapay zeka sistemlerinin tasarlanıp geliştirilmesine, eğitim verisi üretilmesine ve SQL sorgularının yazılmasına destek olunacak bir staj pozisyonu.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": "MIS, Business, Analytics/Data Analytics veya Computer alanında okuyan öğrenciler",
-    "calisma_modeli": "uzaktan",
-    "ucretli": "evet",
-    "teknolojiler": [
-     "Python",
-     "SQL",
-     "Claude",
-     "Golang",
-     "TypeScript",
-     "React"
-    ]
-   },
-   "alanlar": [
-    "yazilim",
-    "yapay_zeka"
-   ],
-   "calisma_modeli": "uzaktan",
-   "girisim": false,
-   "yayin": "2026-10-07",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Staj",
-   "firma_gorunen": "Sezzle",
-   "sehirler": [],
-   "uzaktan": true
-  },
-  {
    "kimlik": "e0c328166ba95240",
    "firma": "Sezzle (Türkiye, uzaktan)",
    "baslik": "A.I. Engineering Intern ",
@@ -1129,6 +1262,55 @@
      "Golang",
      "TypeScript",
      "AWS"
+    ]
+   },
+   "alanlar": [
+    "yazilim",
+    "yapay_zeka"
+   ],
+   "calisma_modeli": "uzaktan",
+   "girisim": false,
+   "yayin": "2026-10-07",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Staj",
+   "firma_gorunen": "Sezzle",
+   "sehirler": [],
+   "uzaktan": true
+  },
+  {
+   "kimlik": "94bf67e00d74fbcd",
+   "firma": "Sezzle (Türkiye, uzaktan)",
+   "baslik": "A.I. Engineering Intern ",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7980003003",
+   "konum": "Mexico, Remote",
+   "kaynak": "greenhouse",
+   "yayin_tarihi": "2026-10-07",
+   "ilk_gorulme": "2026-10-29T14:21:09.432121+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-11-27T17:28:56.400703+00:00",
+    "acik_dogrulama_zamani": "2026-11-27T17:28:56.400703+00:00",
+    "bayat": false
+   },
+   "seviye": "staj",
+   "rol": "yapay_zeka",
+   "yapay_zeka": "ozunde",
+   "ayrinti": {
+    "ozet": "Sezzle'da temel yapay zeka sistemlerinin tasarlanıp geliştirilmesine, eğitim verisi üretilmesine ve SQL sorgularının yazılmasına destek olunacak bir staj pozisyonu.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "MIS, Business, Analytics/Data Analytics veya Computer alanında okuyan öğrenciler",
+    "calisma_modeli": "uzaktan",
+    "ucretli": "evet",
+    "teknolojiler": [
+     "Python",
+     "SQL",
+     "Claude",
+     "Golang",
+     "TypeScript",
+     "React"
     ]
    },
    "alanlar": [
@@ -1580,6 +1762,47 @@
    "uzaktan": false
   },
   {
+   "kimlik": "51ab764352596916",
+   "firma": "Working at ING",
+   "baslik": "Tech trainee",
+   "url": "https://careers.ing.com/en#b3c819bb",
+   "konum": "",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "",
+   "ilk_gorulme": "2026-11-28T15:51:40.478881+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "coklu_ilan_sayfasi",
+    "kontrol_zamani": "2026-11-28T16:02:49.760586+00:00",
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "yeni_mezun",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": null,
+    "calisma_modeli": "belirsiz",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "belirsiz",
+   "girisim": false,
+   "yayin": null,
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Yeni mezun",
+   "firma_gorunen": "Working at ING",
+   "sehirler": [],
+   "uzaktan": false
+  },
+  {
    "kimlik": "5c123b9b0d707881",
    "firma": "Akdoğan Teknoloji A.Ş.",
    "baslik": "Embedded Software Candidate Engineer (Part-Time)",
@@ -1589,8 +1812,8 @@
    "yayin_tarihi": "",
    "ilk_gorulme": "2026-11-27T17:02:14.694654+00:00",
    "dogrulama": {
-    "durum": "acik",
-    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "durum": "belirsiz",
+    "neden": "ilk_basarili_listede_gorulmedi",
     "kontrol_zamani": "2026-11-27T17:28:56.400703+00:00",
     "acik_dogrulama_zamani": "2026-11-27T17:28:56.400703+00:00",
     "bayat": false
@@ -1640,8 +1863,8 @@
    "yayin_tarihi": "",
    "ilk_gorulme": "2026-11-27T17:02:14.694654+00:00",
    "dogrulama": {
-    "durum": "acik",
-    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "durum": "belirsiz",
+    "neden": "ilk_basarili_listede_gorulmedi",
     "kontrol_zamani": "2026-11-27T17:28:56.400703+00:00",
     "acik_dogrulama_zamani": "2026-11-27T17:28:56.400703+00:00",
     "bayat": false
