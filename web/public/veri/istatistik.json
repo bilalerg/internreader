@@ -1,19 +1,19 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-29T10:50:06.170052+03:00",
+ "guncelleme": "2026-11-29T18:59:31.742604+03:00",
  "takip_edilen_firma": 3418,
  "taranan_firma": 952,
  "firma_faaliyeti": {
-  "faal": 165,
-  "belirsiz": 3251,
+  "faal": 169,
+  "belirsiz": 3247,
   "adres_sorunlu": 2
  },
- "aktif_ilan": 9016,
- "ogrenci_ilani": 39,
+ "aktif_ilan": 9029,
+ "ogrenci_ilani": 37,
  "sehirler": {
   "uzaktan": 1444,
-  "istanbul": 794,
-  "ankara": 197,
+  "istanbul": 795,
+  "ankara": 194,
   "izmir": 85,
   "kocaeli": 65,
   "bursa": 64,
@@ -131,11 +131,11 @@
    "uygun": true
   },
   {
-   "baslik": "Full-Stack Candidate Engineer (Part-Time)",
-   "firma": "Akdoğan",
+   "baslik": "Veri Bilimci",
+   "firma": "Skillbourg",
    "seviye": "yari_zamanli",
-   "rol": "yazilim",
-   "gerekce": "Yarı zamanlı full-stack aday mühendis; kod geliştirme",
+   "rol": "veri",
+   "gerekce": "Yarı zamanlı veri bilimci, canlı proje tercihi",
    "uygun": true
   },
   {
@@ -220,32 +220,32 @@
   }
  ],
  "huni": {
-  "aktif": 9016,
-  "konum_disi": 6056,
+  "aktif": 9029,
+  "konum_disi": 6069,
   "siniflanmamis": 3,
   "seviye": {
-   "belirsiz": 1542,
-   "deneyimli": 1016,
+   "belirsiz": 1540,
+   "deneyimli": 1019,
    "staj": 148,
    "junior": 140,
-   "yari_zamanli": 56,
-   "yeni_mezun": 39,
+   "yari_zamanli": 54,
+   "yeni_mezun": 40,
    "uzun_donem_staj": 16
   },
   "rol": {
-   "teknik_degil": 1765,
-   "yazilim": 568,
-   "diger_teknik": 467,
+   "teknik_degil": 1767,
+   "yazilim": 565,
+   "diger_teknik": 468,
    "yapay_zeka": 81,
    "veri": 76
   },
   "ogrenciye_uygun": {
    "basvuru_dogrulanamadi": 61,
-   "yayinda": 39,
+   "yayinda": 37,
    "hayalet": 2
   },
-  "belirsiz_seviye_hedef_rol": 275,
-  "ogrenci_seviye_diger_teknik": 64,
+  "belirsiz_seviye_hedef_rol": 274,
+  "ogrenci_seviye_diger_teknik": 65,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
