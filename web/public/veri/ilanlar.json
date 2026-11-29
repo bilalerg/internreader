@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-28T23:28:21.308287+03:00",
+ "guncelleme": "2026-11-29T10:50:06.170052+03:00",
  "sayi": 39,
  "ilanlar": [
   {
@@ -231,48 +231,6 @@
    "uzaktan": false
   },
   {
-   "kimlik": "b4172ca137205ff0",
-   "firma": "Amadeus",
-   "baslik": "Junior QA Engineer",
-   "url": "https://tr.jooble.org/desc/3895343094046487835?ckey=junior+software+developer&rgn=0&pos=8&elckey=-863416693888592379&p=1&aq=4308065060031527688&cid=215&jobAge=6&relb=100&brelb=100&bscr=3523.3115&scr=3523.3115",
-   "konum": "İstanbul",
-   "kaynak": "jooble",
-   "yayin_tarihi": "2026-11-14",
-   "ilk_gorulme": "2026-11-14T13:50:22.225307+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "henuz_kontrol_edilmedi",
-    "kontrol_zamani": null,
-    "bayat": false
-   },
-   "seviye": "junior",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "Junior QA Engineer pozisyonu; seyahat sektörüne yönelik yazılım ürünlerinin test süreçlerinde görev alınması bekleniyor. Görev detayları metinde yer almıyor.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": null,
-    "calisma_modeli": "belirsiz",
-    "ucretli": "belirsiz",
-    "teknolojiler": []
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "belirsiz",
-   "girisim": false,
-   "yayin": "2026-11-14",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Junior",
-   "firma_gorunen": "Amadeus",
-   "sehirler": [
-    "istanbul"
-   ],
-   "uzaktan": false
-  },
-  {
    "kimlik": "a5fb2b24201ae2d4",
    "firma": "Sezzle (Türkiye, uzaktan)",
    "baslik": "Product Data Intern ",
@@ -366,6 +324,48 @@
    "ilan_turu": "is",
    "seviye_etiketi": "Staj",
    "firma_gorunen": "PİXA",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "b4172ca137205ff0",
+   "firma": "Amadeus",
+   "baslik": "Junior QA Engineer",
+   "url": "https://tr.jooble.org/desc/3895343094046487835?ckey=junior+software+developer&rgn=0&pos=8&elckey=-863416693888592379&p=1&aq=4308065060031527688&cid=215&jobAge=6&relb=100&brelb=100&bscr=3523.3115&scr=3523.3115",
+   "konum": "İstanbul",
+   "kaynak": "jooble",
+   "yayin_tarihi": "2026-11-14",
+   "ilk_gorulme": "2026-11-14T13:50:22.225307+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "henuz_kontrol_edilmedi",
+    "kontrol_zamani": null,
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Junior QA Engineer pozisyonu; seyahat sektörüne yönelik yazılım ürünlerinin test süreçlerinde görev alınması bekleniyor. Görev detayları metinde yer almıyor.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": null,
+    "calisma_modeli": "belirsiz",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "belirsiz",
+   "girisim": false,
+   "yayin": "2026-11-14",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Amadeus",
    "sehirler": [
     "istanbul"
    ],
