@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-29T18:59:31.742604+03:00",
+ "guncelleme": "2026-11-30T22:55:52.810615+03:00",
  "sayi": 37,
  "ilanlar": [
   {
@@ -15,8 +15,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "yeni_mezun",
@@ -56,9 +56,9 @@
    "yayin_tarihi": "2026-11-19",
    "ilk_gorulme": "2026-11-19T16:05:59.285321+00:00",
    "dogrulama": {
-    "durum": "acik",
-    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "durum": "belirsiz",
+    "neden": "baska_sayfaya_yonlendi",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
     "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
     "bayat": false
    },
@@ -242,8 +242,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -291,8 +291,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -860,8 +860,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -903,8 +903,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -937,55 +937,6 @@
    "uzaktan": false
   },
   {
-   "kimlik": "94bf67e00d74fbcd",
-   "firma": "Sezzle (Türkiye, uzaktan)",
-   "baslik": "A.I. Engineering Intern ",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7980003003",
-   "konum": "Mexico, Remote",
-   "kaynak": "greenhouse",
-   "yayin_tarihi": "2026-10-07",
-   "ilk_gorulme": "2026-10-29T14:21:09.432121+00:00",
-   "dogrulama": {
-    "durum": "acik",
-    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "bayat": false
-   },
-   "seviye": "staj",
-   "rol": "yapay_zeka",
-   "yapay_zeka": "ozunde",
-   "ayrinti": {
-    "ozet": "Sezzle'da temel yapay zeka sistemlerinin tasarlanıp geliştirilmesine, eğitim verisi üretilmesine ve SQL sorgularının yazılmasına destek olunacak bir staj pozisyonu.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": "MIS, Business, Analytics/Data Analytics veya Computer alanında okuyan öğrenciler",
-    "calisma_modeli": "uzaktan",
-    "ucretli": "evet",
-    "teknolojiler": [
-     "Python",
-     "SQL",
-     "Claude",
-     "Golang",
-     "TypeScript",
-     "React"
-    ]
-   },
-   "alanlar": [
-    "yazilim",
-    "yapay_zeka"
-   ],
-   "calisma_modeli": "uzaktan",
-   "girisim": false,
-   "yayin": "2026-10-07",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Staj",
-   "firma_gorunen": "Sezzle",
-   "sehirler": [],
-   "uzaktan": true
-  },
-  {
    "kimlik": "e0c328166ba95240",
    "firma": "Sezzle (Türkiye, uzaktan)",
    "baslik": "A.I. Engineering Intern ",
@@ -995,9 +946,9 @@
    "yayin_tarihi": "2026-10-07",
    "ilk_gorulme": "2026-10-29T14:21:09.432121+00:00",
    "dogrulama": {
-    "durum": "acik",
-    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "durum": "belirsiz",
+    "neden": "baska_sayfaya_yonlendi",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
     "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
     "bayat": false
    },
@@ -1035,6 +986,55 @@
    "uzaktan": true
   },
   {
+   "kimlik": "94bf67e00d74fbcd",
+   "firma": "Sezzle (Türkiye, uzaktan)",
+   "baslik": "A.I. Engineering Intern ",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7980003003",
+   "konum": "Mexico, Remote",
+   "kaynak": "greenhouse",
+   "yayin_tarihi": "2026-10-07",
+   "ilk_gorulme": "2026-10-29T14:21:09.432121+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "baska_sayfaya_yonlendi",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "bayat": false
+   },
+   "seviye": "staj",
+   "rol": "yapay_zeka",
+   "yapay_zeka": "ozunde",
+   "ayrinti": {
+    "ozet": "Sezzle'da temel yapay zeka sistemlerinin tasarlanıp geliştirilmesine, eğitim verisi üretilmesine ve SQL sorgularının yazılmasına destek olunacak bir staj pozisyonu.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "MIS, Business, Analytics/Data Analytics veya Computer alanında okuyan öğrenciler",
+    "calisma_modeli": "uzaktan",
+    "ucretli": "evet",
+    "teknolojiler": [
+     "Python",
+     "SQL",
+     "Claude",
+     "Golang",
+     "TypeScript",
+     "React"
+    ]
+   },
+   "alanlar": [
+    "yazilim",
+    "yapay_zeka"
+   ],
+   "calisma_modeli": "uzaktan",
+   "girisim": false,
+   "yayin": "2026-10-07",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Staj",
+   "firma_gorunen": "Sezzle",
+   "sehirler": [],
+   "uzaktan": true
+  },
+  {
    "kimlik": "f7652ebe347e75ee",
    "firma": "Sezzle (Türkiye, uzaktan)",
    "baslik": "Junior Software Engineer with Accounting Experience ",
@@ -1046,8 +1046,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1094,8 +1094,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1142,8 +1142,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1190,8 +1190,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1238,8 +1238,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1286,8 +1286,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1332,9 +1332,9 @@
    "yayin_tarihi": "2026-08-31",
    "ilk_gorulme": "2026-10-29T14:21:09.432121+00:00",
    "dogrulama": {
-    "durum": "acik",
-    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "durum": "belirsiz",
+    "neden": "baska_sayfaya_yonlendi",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
     "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
     "bayat": false
    },
@@ -1383,8 +1383,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1430,8 +1430,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "uzun_donem_staj",
@@ -1480,7 +1480,7 @@
    "dogrulama": {
     "durum": "belirsiz",
     "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-11-28T16:02:49.760586+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
     "acik_dogrulama_zamani": null,
     "bayat": false
    },
@@ -1521,8 +1521,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1565,8 +1565,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1609,8 +1609,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1652,8 +1652,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
     "bayat": false
    },
    "seviye": "staj",

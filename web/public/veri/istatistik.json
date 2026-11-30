@@ -1,22 +1,22 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-29T18:59:31.742604+03:00",
- "takip_edilen_firma": 3418,
- "taranan_firma": 952,
+ "guncelleme": "2026-11-30T22:55:52.810615+03:00",
+ "takip_edilen_firma": 3421,
+ "taranan_firma": 957,
  "firma_faaliyeti": {
-  "faal": 169,
-  "belirsiz": 3247,
+  "faal": 173,
+  "belirsiz": 3246,
   "adres_sorunlu": 2
  },
- "aktif_ilan": 9029,
+ "aktif_ilan": 9764,
  "ogrenci_ilani": 37,
  "sehirler": {
-  "uzaktan": 1444,
-  "istanbul": 795,
-  "ankara": 194,
+  "uzaktan": 1472,
+  "istanbul": 789,
+  "ankara": 193,
   "izmir": 85,
   "kocaeli": 65,
-  "bursa": 64,
+  "bursa": 63,
   "adana": 60,
   "antalya": 56,
   "tekirdag": 54,
@@ -220,38 +220,37 @@
   }
  ],
  "huni": {
-  "aktif": 9029,
-  "konum_disi": 6069,
+  "aktif": 9764,
+  "konum_disi": 6784,
   "siniflanmamis": 3,
   "seviye": {
-   "belirsiz": 1540,
-   "deneyimli": 1019,
+   "belirsiz": 1566,
+   "deneyimli": 1016,
    "staj": 148,
-   "junior": 140,
+   "junior": 137,
    "yari_zamanli": 54,
    "yeni_mezun": 40,
    "uzun_donem_staj": 16
   },
   "rol": {
-   "teknik_degil": 1767,
-   "yazilim": 565,
-   "diger_teknik": 468,
-   "yapay_zeka": 81,
-   "veri": 76
+   "teknik_degil": 1752,
+   "yazilim": 567,
+   "diger_teknik": 501,
+   "yapay_zeka": 82,
+   "veri": 75
   },
   "ogrenciye_uygun": {
    "basvuru_dogrulanamadi": 61,
    "yayinda": 37,
-   "hayalet": 2
+   "hayalet": 1
   },
-  "belirsiz_seviye_hedef_rol": 274,
-  "ogrenci_seviye_diger_teknik": 65,
+  "belirsiz_seviye_hedef_rol": 275,
+  "ogrenci_seviye_diger_teknik": 66,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
    "Lotus AI Yapay Zeka ve Bilişim Çözümleri A.Ş.: Java Spring Developer",
    "VERİ-SİS VERİ VE İLETİŞİM SİSTEMLERİ SAN.VE TİC.AŞ: Front End Developer",
-   "Trendyol: Software Engineer",
    "KARTACA BİLİŞİM A.Ş.: Veri Mühendisi",
    "Teltonika: Network Software Engineer",
    "ENHENCER YAZILIM A.Ş: Full Stack Developer",
@@ -266,7 +265,8 @@
    "MAGLAB OYUN TEKNOLOJİLERİ BİLİŞİM YAZILIM TASARIM YAYINCILIK TİCARET ANONİM ŞİRKETİ: Game Developer, On-Site Ankara · Full Time",
    "SİMOFUN OYUN TEKNOLOJİLERİ ANONİM ŞİRKETİ: Unity Oyun Geliştiricisi",
    "Pragmatike: Research Engineer, Privacy and Anonymization (Pacific Time)",
-   "D Ploy: Data Analyst with spectroscopy background"
+   "D Ploy: Data Analyst with spectroscopy background",
+   "MULTİGOO BİLİŞİM ANONİM ŞİRKETİ: Backend (.Net) Developer"
   ],
   "ornek_diger_teknik": [
    "Loom Games: Early Talent (All Teams)",
@@ -287,8 +287,8 @@
    "DEMSAY ELEKTRONİK San. ve Tic. A.Ş: Ar-Ge Merkezi Staj Programı",
    "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
    "BRY BİREY EĞİTİM YAYIN BASIM PAZARLAMA SAN. VE TİC. A.Ş.: Bilgi İşlem ve Grafik Tasarım Stajyeri",
-   "Figes: Staj Olanakları",
-   "Analog Devices: RF Design Engineering Intern"
+   "Analog Devices: RF Design Engineering Intern",
+   "Valven: New Graduate Program"
   ]
  }
 }
