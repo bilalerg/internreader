@@ -1,25 +1,25 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-30T22:55:52.810615+03:00",
+ "guncelleme": "2026-12-02T07:03:04.287470+03:00",
  "takip_edilen_firma": 3421,
- "taranan_firma": 957,
+ "taranan_firma": 1005,
  "firma_faaliyeti": {
-  "faal": 173,
-  "belirsiz": 3246,
+  "faal": 177,
+  "belirsiz": 3242,
   "adres_sorunlu": 2
  },
- "aktif_ilan": 9764,
- "ogrenci_ilani": 37,
+ "aktif_ilan": 9954,
+ "ogrenci_ilani": 36,
  "sehirler": {
-  "uzaktan": 1472,
-  "istanbul": 789,
-  "ankara": 193,
-  "izmir": 85,
-  "kocaeli": 65,
+  "uzaktan": 1481,
+  "istanbul": 823,
+  "ankara": 209,
+  "izmir": 84,
+  "kocaeli": 68,
   "bursa": 63,
   "adana": 60,
   "antalya": 56,
-  "tekirdag": 54,
+  "tekirdag": 53,
   "kayseri": 53,
   "gaziantep": 52,
   "konya": 50,
@@ -62,7 +62,6 @@
   "Supabase",
   "Trendyol",
   "Uber",
-  "Udemy",
   "Vercel",
   "VNGRS",
   "Wise",
@@ -87,7 +86,8 @@
   "ANKASYS",
   "Aras Deniz İnşaat",
   "Aras Salvage",
-  "ARCANOR"
+  "ARCANOR",
+  "Architecht"
  ],
  "kararlar": [
   {
@@ -220,38 +220,40 @@
   }
  ],
  "huni": {
-  "aktif": 9764,
-  "konum_disi": 6784,
-  "siniflanmamis": 3,
+  "aktif": 9954,
+  "konum_disi": 6855,
+  "siniflanmamis": 1,
   "seviye": {
-   "belirsiz": 1566,
-   "deneyimli": 1016,
-   "staj": 148,
-   "junior": 137,
-   "yari_zamanli": 54,
-   "yeni_mezun": 40,
-   "uzun_donem_staj": 16
+   "belirsiz": 1613,
+   "deneyimli": 1065,
+   "junior": 155,
+   "staj": 150,
+   "yari_zamanli": 56,
+   "yeni_mezun": 41,
+   "uzun_donem_staj": 18
   },
   "rol": {
-   "teknik_degil": 1752,
-   "yazilim": 567,
-   "diger_teknik": 501,
-   "yapay_zeka": 82,
+   "teknik_degil": 1824,
+   "yazilim": 592,
+   "diger_teknik": 522,
+   "yapay_zeka": 85,
    "veri": 75
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 61,
-   "yayinda": 37,
-   "hayalet": 1
+   "basvuru_dogrulanamadi": 66,
+   "yayinda": 36,
+   "hayalet": 1,
+   "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 275,
-  "ogrenci_seviye_diger_teknik": 66,
+  "belirsiz_seviye_hedef_rol": 285,
+  "ogrenci_seviye_diger_teknik": 78,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
    "Lotus AI Yapay Zeka ve Bilişim Çözümleri A.Ş.: Java Spring Developer",
    "VERİ-SİS VERİ VE İLETİŞİM SİSTEMLERİ SAN.VE TİC.AŞ: Front End Developer",
    "KARTACA BİLİŞİM A.Ş.: Veri Mühendisi",
+   "LOTEC ArGe Yazılım Donanım İthalat İhracat Danışmanlık Teknoloji Savunma ve Tic. A.Ş: Full Stack Uygulama Geliştirici",
    "Teltonika: Network Software Engineer",
    "ENHENCER YAZILIM A.Ş: Full Stack Developer",
    "C-Prot: Database Administrator",
@@ -261,12 +263,11 @@
    "Lucida AI: Flutter Developer(Fullstack)",
    "Valven: Linux System Engineer",
    "MULTİGOO BİLİŞİM ANONİM ŞİRKETİ: Frontend (React) Developer",
+   "Kariyer Radarı: Sistem Mühendisi – Bulut Platform Teknolojileri",
    "ESEN: Software Design Engineer",
    "MAGLAB OYUN TEKNOLOJİLERİ BİLİŞİM YAZILIM TASARIM YAYINCILIK TİCARET ANONİM ŞİRKETİ: Game Developer, On-Site Ankara · Full Time",
    "SİMOFUN OYUN TEKNOLOJİLERİ ANONİM ŞİRKETİ: Unity Oyun Geliştiricisi",
-   "Pragmatike: Research Engineer, Privacy and Anonymization (Pacific Time)",
-   "D Ploy: Data Analyst with spectroscopy background",
-   "MULTİGOO BİLİŞİM ANONİM ŞİRKETİ: Backend (.Net) Developer"
+   "Pragmatike: Research Engineer, Privacy and Anonymization (Pacific Time)"
   ],
   "ornek_diger_teknik": [
    "Loom Games: Early Talent (All Teams)",
@@ -276,6 +277,7 @@
    "Opsin Elektro Optik: Staj Programı",
    "BİLGİKURUMSAL YAZILIM TEKNOLOJİLERİ A.Ş.: Stajyer",
    "Goodyear: Quality Engineer Associate (Equipment NPI)",
+   "RAMSA HAVA SAVUNMA SANAYİ ARAŞTIRMA VE GELİŞTİRME MÜHENDİSLİK TİCARET LİMİTED ŞİRKETİ: Gönüllü yaz stajı",
    "RENA MEKATRONİK SİSTEMLERİ SAN. VE TİC. LTD.ŞTİ: Stajyer Mühendis (Tüm Bölümler)",
    "Siemens: Part-Time Working Student – Talents with Disabilities",
    "Information Technology: Long Term IT Intern, AI & Power Platform",
@@ -287,8 +289,7 @@
    "DEMSAY ELEKTRONİK San. ve Tic. A.Ş: Ar-Ge Merkezi Staj Programı",
    "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
    "BRY BİREY EĞİTİM YAYIN BASIM PAZARLAMA SAN. VE TİC. A.Ş.: Bilgi İşlem ve Grafik Tasarım Stajyeri",
-   "Analog Devices: RF Design Engineering Intern",
-   "Valven: New Graduate Program"
+   "Analog Devices: RF Design Engineering Intern"
   ]
  }
 }

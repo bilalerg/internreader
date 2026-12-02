@@ -1,7 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-30T22:55:52.810615+03:00",
- "sayi": 37,
+ "guncelleme": "2026-12-02T07:03:04.287470+03:00",
+ "sayi": 36,
  "ilanlar": [
   {
    "kimlik": "78a5773545307a2a",
@@ -15,8 +15,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
    "seviye": "yeni_mezun",
@@ -47,69 +47,250 @@
    "uzaktan": false
   },
   {
-   "kimlik": "6031583a14f82f7d",
-   "firma": "Sezzle (Türkiye, uzaktan)",
-   "baslik": "A.I. Engineering Intern (Remote)",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7750229003",
-   "konum": "Türkiye, Remote",
-   "kaynak": "greenhouse",
-   "yayin_tarihi": "2026-11-19",
-   "ilk_gorulme": "2026-11-19T16:05:59.285321+00:00",
+   "kimlik": "dcfc0d690e8d9186",
+   "firma": "Kariyer Radarı",
+   "baslik": ".NET Developer (C# / Windows)",
+   "url": "https://kariyerradari.com/listing/6878d569-2986-47d3-a08d-ae014759ff5c",
+   "konum": "İstanbul",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "2026-11-29",
+   "ilk_gorulme": "2026-12-02T03:34:09.039006+00:00",
    "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "baska_sayfaya_yonlendi",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
-   "seviye": "staj",
-   "rol": "yapay_zeka",
-   "yapay_zeka": "ozunde",
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
    "ayrinti": {
-    "ozet": "Sezzle'ın veri bilimi ekibinde yapay zekâ sistemleri tasarlamak, eğitim verisi üretmek ve SQL sorguları yazmak üzere uzaktan çalışan bir staj pozisyonu.",
+    "ozet": "İstanbul'da ofiste çalışacak, tam zamanlı junior seviye bir .NET (C# / Windows) geliştirici pozisyonu. Backend departmanında yer alıyor.",
     "son_basvuru": null,
     "ilan_tarihi": null,
-    "hedef": "MIS, İşletme, Veri Analitiği veya Bilgisayar alanlarında okuyan üniversite öğrencileri",
-    "calisma_modeli": "uzaktan",
-    "ucretli": "evet",
+    "hedef": "0-2 yıl deneyimli junior adaylar",
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
     "teknolojiler": [
-     "SQL",
+     "C#",
+     ".NET"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-11-29",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "8d6a9c78a2e915c6",
+   "firma": "SEMRUG BİLİŞİM TEKNOLOJİ YAZILIM VE DANIŞMANLIK TİCARET LİMİTED ŞİRKETİ",
+   "baslik": "Yazılım ve Yapay Zekâ Bilgisayar Mühendisliği - Uzun Dönem Stajyer",
+   "url": "https://semrug.com/tr/kariyer/bilgisayar-muhendisligi-uzun-donem-stajyer",
+   "konum": "Ofis Ankara, Türkiye",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "2026-11-28",
+   "ilk_gorulme": "2026-12-02T03:34:09.039006+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "tek_ilan_basligi_dogrulanamadi",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "uzun_donem_staj",
+   "rol": "yapay_zeka",
+   "yapay_zeka": "arti",
+   "ayrinti": {
+    "ozet": "Tarlada yabancı otu kültür bitkisinden ayıran görüntü işleme ve yapay zekâ modelini geliştirme, veri hazırlama, gömülü işlemciye uyarlama ve gecikme ölçümü stajı.",
+    "son_basvuru": "2026-12-10",
+    "ilan_tarihi": null,
+    "hedef": "Bilgisayar veya Yazılım Mühendisliği son sınıf öğrencileri; en az 3 ay tam zamanlı uzun dönem staj yapabilecek durumda…",
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": [
      "Python",
-     "Claude",
-     "Golang"
+     "NumPy",
+     "OpenCV",
+     "PyTorch",
+     "TensorFlow",
+     "Git"
     ]
    },
    "alanlar": [
     "yazilim",
     "yapay_zeka"
    ],
-   "calisma_modeli": "uzaktan",
+   "calisma_modeli": "yerinde",
    "girisim": false,
-   "yayin": "2026-11-19",
+   "yayin": "2026-11-28",
    "surekli_acik": false,
    "ilan_turu": "is",
-   "seviye_etiketi": "Staj",
-   "firma_gorunen": "Sezzle",
-   "sehirler": [],
-   "uzaktan": true
+   "seviye_etiketi": "Uzun dönem staj",
+   "firma_gorunen": "SEMRUG",
+   "sehirler": [
+    "ankara"
+   ],
+   "uzaktan": false
   },
   {
-   "kimlik": "d54ddeb8e1b196ed",
-   "firma": "OpenSesame",
-   "baslik": "Software Engineering Internship - Summer 2027",
-   "url": "https://tr.jooble.org/desc/1630803238541197565?ckey=software+engineering+intern&rgn=0&pos=21&elckey=-4105692781341634648&p=1&aq=-8555909342240429208&cid=215&jobAge=41&relb=100&brelb=100&bscr=4585.261&scr=4585.261",
-   "konum": "Evden çalışmak",
-   "kaynak": "jooble",
+   "kimlik": "cd831ff22d5433eb",
+   "firma": "Kariyer Radarı",
+   "baslik": "Full Stack Engineer",
+   "url": "https://kariyerradari.com/listing/ac5c4731-d026-4de2-98c7-a81076b2653c",
+   "konum": "Ankara",
+   "kaynak": "kariyer_sayfasi",
    "yayin_tarihi": "2026-11-27",
-   "ilk_gorulme": "2026-11-28T15:51:40.478881+00:00",
+   "ilk_gorulme": "2026-12-02T03:34:09.039006+00:00",
    "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "henuz_kontrol_edilmedi",
-    "kontrol_zamani": null,
-    "acik_dogrulama_zamani": null,
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
-   "seviye": "staj",
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Ankara'da ofiste çalışılacak, tam zamanlı bir Full Stack Engineer pozisyonu.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "Junior (0-2 yıl deneyimli) adaylar",
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-11-27",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
+   "sehirler": [
+    "ankara"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "5b9325c07e6a2c9f",
+   "firma": "Kariyer Radarı",
+   "baslik": "Backend Developer (Python)",
+   "url": "https://kariyerradari.com/listing/dcf26d82-289a-45d5-bb4c-92310c69571f",
+   "konum": "İstanbul",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "2026-11-26",
+   "ilk_gorulme": "2026-12-02T03:34:09.039006+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "İstanbul'da ofiste çalışılacak, tam zamanlı Backend Developer (Python) pozisyonu.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "Junior (0-2 yıl deneyimli) adaylar",
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": [
+     "Python"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-11-26",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "d3378f6459d8db10",
+   "firma": "Kariyer Radarı",
+   "baslik": "Full Stack Engineer",
+   "url": "https://kariyerradari.com/listing/5ce2fc30-f2ed-491a-ae4b-52d2587d5074",
+   "konum": "İstanbul",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "2026-11-26",
+   "ilk_gorulme": "2026-12-02T03:34:09.039006+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "0-2 yıl deneyimli junior adaylar",
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-11-26",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "37e1585e18571054",
+   "firma": "Kariyer Radarı",
+   "baslik": "Mobile Application Backend Developer (Hybrid)",
+   "url": "https://kariyerradari.com/listing/c8da9e8f-aac0-41ff-9c64-916a62ee1723",
+   "konum": "İstanbul",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "2026-11-26",
+   "ilk_gorulme": "2026-12-02T03:34:09.039006+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
    "rol": "yazilim",
    "yapay_zeka": "yok",
    "ayrinti": {
@@ -117,114 +298,63 @@
     "son_basvuru": null,
     "ilan_tarihi": null,
     "hedef": null,
-    "calisma_modeli": "belirsiz",
+    "calisma_modeli": "hibrit",
     "ucretli": "belirsiz",
     "teknolojiler": []
    },
    "alanlar": [
     "yazilim"
    ],
-   "calisma_modeli": "belirsiz",
+   "calisma_modeli": "hibrit",
    "girisim": false,
-   "yayin": "2026-11-27",
+   "yayin": "2026-11-26",
    "surekli_acik": false,
    "ilan_turu": "is",
-   "seviye_etiketi": "Staj",
-   "firma_gorunen": "OpenSesame",
-   "sehirler": [],
-   "uzaktan": false
-  },
-  {
-   "kimlik": "e3548de722b467ee",
-   "firma": "P.I. Works",
-   "baslik": "Part-Time Research Engineer",
-   "url": "https://tr.jooble.org/desc/-3243698038834671335?ckey=machine+learning+intern&rgn=0&pos=92&elckey=-9103871346394275313&p=1&aq=919298372757400689&cid=215&jobAge=78&relb=100&brelb=100&bscr=810.1066&scr=810.1065999999998",
-   "konum": "İstanbul",
-   "kaynak": "jooble",
-   "yayin_tarihi": "2026-11-25",
-   "ilk_gorulme": "2026-11-28T15:51:40.478881+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "henuz_kontrol_edilmedi",
-    "kontrol_zamani": null,
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "yari_zamanli",
-   "rol": "veri",
-   "yapay_zeka": "ozunde",
-   "ayrinti": {
-    "ozet": "Ürün ekibiyle telekom özelliklerinin prototiplerini geliştirmek, algoritma ve modelleri doğrulamak, veri analizi ve ETL işleri yapmak ve bulguları görselleştirmelerle iletmek.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": null,
-    "calisma_modeli": "belirsiz",
-    "ucretli": "belirsiz",
-    "teknolojiler": [
-     "Python",
-     "SQL",
-     "C#"
-    ]
-   },
-   "alanlar": [
-    "yazilim",
-    "yapay_zeka",
-    "veri"
-   ],
-   "calisma_modeli": "belirsiz",
-   "girisim": false,
-   "yayin": "2026-11-25",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Yarı zamanlı",
-   "firma_gorunen": "P.I. Works",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
    "sehirler": [
     "istanbul"
    ],
    "uzaktan": false
   },
   {
-   "kimlik": "6dc97f8d4c5bfcbd",
-   "firma": "UNDP",
-   "baslik": "Quantitative Research Intern - Crisis Response and Resilience Portfolio - Office Based",
-   "url": "https://tr.jooble.org/desc/6394768651880699515?ckey=software+intern&rgn=0&pos=86&elckey=-6944304398446837841&p=1&aq=7661807781579594885&cid=215&jobAge=209&relb=100&brelb=100&bscr=2156.1443&scr=2156.1443",
+   "kimlik": "1c7d7135bf9c417b",
+   "firma": "Kariyer Radarı",
+   "baslik": "Full Stack Software Developer",
+   "url": "https://kariyerradari.com/listing/3c728af8-56a4-42e4-96a3-35427ddd7f02",
    "konum": "İstanbul",
-   "kaynak": "jooble",
-   "yayin_tarihi": "2026-11-20",
-   "ilk_gorulme": "2026-11-28T15:51:40.478881+00:00",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "2026-11-24",
+   "ilk_gorulme": "2026-12-02T03:34:09.039006+00:00",
    "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "henuz_kontrol_edilmedi",
-    "kontrol_zamani": null,
-    "acik_dogrulama_zamani": null,
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
-   "seviye": "staj",
-   "rol": "veri",
+   "seviye": "junior",
+   "rol": "yazilim",
    "yapay_zeka": "yok",
    "ayrinti": {
-    "ozet": "UNDP Kriz Müdahalesi ve Dayanıklılık portföyünde ofis tabanlı bir nicel araştırma stajı; istatistik yazılımlarıyla (R, Python vb.) nicel analiz yapılacak.",
+    "ozet": "Ofiste tam zamanlı çalışılacak, 0-2 yıl deneyimli junior fullstack yazılım geliştirici pozisyonu.",
     "son_basvuru": null,
     "ilan_tarihi": null,
     "hedef": null,
     "calisma_modeli": "ofis",
     "ucretli": "belirsiz",
-    "teknolojiler": [
-     "R",
-     "Python"
-    ]
+    "teknolojiler": []
    },
    "alanlar": [
-    "yazilim",
-    "veri"
+    "yazilim"
    ],
    "calisma_modeli": "yerinde",
    "girisim": false,
-   "yayin": "2026-11-20",
+   "yayin": "2026-11-24",
    "surekli_acik": false,
    "ilan_turu": "is",
-   "seviye_etiketi": "Staj",
-   "firma_gorunen": "UNDP",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
    "sehirler": [
     "istanbul"
    ],
@@ -242,8 +372,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -291,8 +421,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -804,94 +934,6 @@
    "uzaktan": false
   },
   {
-   "kimlik": "3f90b239b992bf5c",
-   "firma": "Bentley Systems Yazılım Çözümleri Limited Şirketi",
-   "baslik": "Software Quality Analyst, Intern",
-   "url": "https://tr.jooble.org/desc/2026856989820327351?ckey=software+engineering+intern&rgn=0&pos=5&elckey=-4105692781341634648&p=1&aq=-8555909342240429208&cid=215&jobAge=929&relb=100&brelb=100&bscr=5004.8354&scr=5004.8354",
-   "konum": "Ankara",
-   "kaynak": "jooble",
-   "yayin_tarihi": "2026-10-21",
-   "ilk_gorulme": "2026-11-28T15:51:40.478881+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "henuz_kontrol_edilmedi",
-    "kontrol_zamani": null,
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "staj",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "Bentley'nin köprü ve tünel mühendisliği uygulamalarının (ör. OpenBridge) kalite güvence süreçlerinde çalışacak bir Software Quality Analyst stajyeri aranıyor.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": null,
-    "calisma_modeli": "belirsiz",
-    "ucretli": "belirsiz",
-    "teknolojiler": [
-     "OpenBridge"
-    ]
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "belirsiz",
-   "girisim": false,
-   "yayin": "2026-10-21",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Staj",
-   "firma_gorunen": "Bentley Systems",
-   "sehirler": [
-    "ankara"
-   ],
-   "uzaktan": false
-  },
-  {
-   "kimlik": "71217068e2f59c58",
-   "firma": "Appnation",
-   "baslik": "Software Engineer (Backend)",
-   "url": "https://jobs.lever.co/appnation/090895b2-15dd-4c50-a3ff-a5f0362a3a76",
-   "konum": "İstanbul",
-   "kaynak": "lever",
-   "yayin_tarihi": "2026-10-16",
-   "ilk_gorulme": "2026-10-31T22:29:02.250765+00:00",
-   "dogrulama": {
-    "durum": "acik",
-    "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "bayat": false
-   },
-   "seviye": "junior",
-   "rol": "yazilim",
-   "yapay_zeka": "arti",
-   "ayrinti": {
-    "ozet": "Mobil uygulamaların arka uç sistemlerini geliştirip iyileştirecek; API'ler, veri akışları ve entegrasyonlar üzerinde çalışacak bir backend yazılım mühendisi.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": null,
-    "calisma_modeli": "belirsiz",
-    "ucretli": "belirsiz",
-    "teknolojiler": []
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "belirsiz",
-   "girisim": false,
-   "yayin": "2026-10-16",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Junior",
-   "firma_gorunen": "Appnation",
-   "sehirler": [
-    "istanbul"
-   ],
-   "uzaktan": false
-  },
-  {
    "kimlik": "3936cb1a8411f8ef",
    "firma": "Commencis",
    "baslik": "Commencis Cloud Camp 2027",
@@ -903,8 +945,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -937,104 +979,6 @@
    "uzaktan": false
   },
   {
-   "kimlik": "e0c328166ba95240",
-   "firma": "Sezzle (Türkiye, uzaktan)",
-   "baslik": "A.I. Engineering Intern ",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7979992003",
-   "konum": "Chile, Remote",
-   "kaynak": "greenhouse",
-   "yayin_tarihi": "2026-10-07",
-   "ilk_gorulme": "2026-10-29T14:21:09.432121+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "baska_sayfaya_yonlendi",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "bayat": false
-   },
-   "seviye": "staj",
-   "rol": "yapay_zeka",
-   "yapay_zeka": "ozunde",
-   "ayrinti": {
-    "ozet": "Sezzle'ın Data Science ekibinde yapay zeka sistemleri tasarlamak, bu sistemler için güvenilir eğitim verisi üretmek ve doğru SQL sorguları yazmak.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": "MIS, Business, Analytics/Data Analytics veya Computer alanlarında bir yükseköğretim kurumunda okuyan öğrenciler",
-    "calisma_modeli": "uzaktan",
-    "ucretli": "evet",
-    "teknolojiler": [
-     "Python",
-     "SQL",
-     "Claude",
-     "Golang",
-     "TypeScript",
-     "AWS"
-    ]
-   },
-   "alanlar": [
-    "yazilim",
-    "yapay_zeka"
-   ],
-   "calisma_modeli": "uzaktan",
-   "girisim": false,
-   "yayin": "2026-10-07",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Staj",
-   "firma_gorunen": "Sezzle",
-   "sehirler": [],
-   "uzaktan": true
-  },
-  {
-   "kimlik": "94bf67e00d74fbcd",
-   "firma": "Sezzle (Türkiye, uzaktan)",
-   "baslik": "A.I. Engineering Intern ",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7980003003",
-   "konum": "Mexico, Remote",
-   "kaynak": "greenhouse",
-   "yayin_tarihi": "2026-10-07",
-   "ilk_gorulme": "2026-10-29T14:21:09.432121+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "baska_sayfaya_yonlendi",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "bayat": false
-   },
-   "seviye": "staj",
-   "rol": "yapay_zeka",
-   "yapay_zeka": "ozunde",
-   "ayrinti": {
-    "ozet": "Sezzle'da temel yapay zeka sistemlerinin tasarlanıp geliştirilmesine, eğitim verisi üretilmesine ve SQL sorgularının yazılmasına destek olunacak bir staj pozisyonu.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": "MIS, Business, Analytics/Data Analytics veya Computer alanında okuyan öğrenciler",
-    "calisma_modeli": "uzaktan",
-    "ucretli": "evet",
-    "teknolojiler": [
-     "Python",
-     "SQL",
-     "Claude",
-     "Golang",
-     "TypeScript",
-     "React"
-    ]
-   },
-   "alanlar": [
-    "yazilim",
-    "yapay_zeka"
-   ],
-   "calisma_modeli": "uzaktan",
-   "girisim": false,
-   "yayin": "2026-10-07",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Staj",
-   "firma_gorunen": "Sezzle",
-   "sehirler": [],
-   "uzaktan": true
-  },
-  {
    "kimlik": "f7652ebe347e75ee",
    "firma": "Sezzle (Türkiye, uzaktan)",
    "baslik": "Junior Software Engineer with Accounting Experience ",
@@ -1046,8 +990,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1094,8 +1038,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1142,8 +1086,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1190,8 +1134,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1238,8 +1182,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1286,8 +1230,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1323,55 +1267,6 @@
    "uzaktan": true
   },
   {
-   "kimlik": "c8c57892fa0511fd",
-   "firma": "Sezzle (Türkiye, uzaktan)",
-   "baslik": "A.I. Engineering Intern ",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7980015003",
-   "konum": "Brazil, Remote",
-   "kaynak": "greenhouse",
-   "yayin_tarihi": "2026-08-31",
-   "ilk_gorulme": "2026-10-29T14:21:09.432121+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "baska_sayfaya_yonlendi",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-29T15:59:12.721123+00:00",
-    "bayat": false
-   },
-   "seviye": "staj",
-   "rol": "yapay_zeka",
-   "yapay_zeka": "ozunde",
-   "ayrinti": {
-    "ozet": "Sezzle Data Science ekibinde yapay zekâ sistemlerinin sıfırdan tasarlanması, eğitim verisi üretilmesi ve SQL sorguları yazılması görevlerini içeren bir staj pozisyonu.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": "MIS, Business, Analytics/Data Analytics veya Computer alanlarında yükseköğretimde okuyan öğrenciler",
-    "calisma_modeli": "uzaktan",
-    "ucretli": "evet",
-    "teknolojiler": [
-     "Python",
-     "SQL",
-     "Claude",
-     "Golang",
-     "React",
-     "AWS"
-    ]
-   },
-   "alanlar": [
-    "yazilim",
-    "yapay_zeka"
-   ],
-   "calisma_modeli": "uzaktan",
-   "girisim": false,
-   "yayin": "2026-08-31",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Staj",
-   "firma_gorunen": "Sezzle",
-   "sehirler": [],
-   "uzaktan": true
-  },
-  {
    "kimlik": "75e4bbceddf71956",
    "firma": "Sezzle (Türkiye, uzaktan)",
    "baslik": "Software Engineer Intern ",
@@ -1383,8 +1278,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1419,76 +1314,26 @@
    "uzaktan": true
   },
   {
-   "kimlik": "c335ba7185cdae09",
-   "firma": "Beakwise Bilişim Teknolojileri ve Danışmanlık A.Ş.",
-   "baslik": "Long-Term Software Engineering Intern (Istanbul R&D Hub)",
-   "url": "https://www.beakwise.com/company/careers/long-term-software-engineering-intern-istanbul-r-d-24ddf09e",
-   "konum": "Istanbul Headquarters",
-   "kaynak": "kariyer_sayfasi",
-   "yayin_tarihi": "2026-06-03",
-   "ilk_gorulme": "2026-10-29T14:21:09.432121+00:00",
+   "kimlik": "71217068e2f59c58",
+   "firma": "Appnation",
+   "baslik": "Software Engineer (Backend)",
+   "url": "https://jobs.lever.co/appnation/090895b2-15dd-4c50-a3ff-a5f0362a3a76",
+   "konum": "İstanbul",
+   "kaynak": "lever",
+   "yayin_tarihi": "2026-10-16",
+   "ilk_gorulme": "2026-10-31T22:29:02.250765+00:00",
    "dogrulama": {
     "durum": "acik",
-    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "neden": "lever_ilanina_ozel_basvuru_baglantisi",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
-   "seviye": "uzun_donem_staj",
+   "seviye": "junior",
    "rol": "yazilim",
-   "yapay_zeka": "yok",
+   "yapay_zeka": "arti",
    "ayrinti": {
-    "ozet": "Beakwise'ın İstanbul R&D merkezinde, uçtan uca özellik geliştirme (Vue.js/Nuxt arayüz, Rust/backend API, PostgreSQL) yapılacak uzun dönemli bir yazılım mühendisliği stajı.",
-    "son_basvuru": "2026-11-30",
-    "ilan_tarihi": null,
-    "hedef": "İstanbul'da 3. veya 4. sınıf öğrencileri, en az 3 ay, haftada en az 20 saat ve haftada en az 1 gün ofiste…",
-    "calisma_modeli": "hibrit",
-    "ucretli": "belirsiz",
-    "teknolojiler": [
-     "Vue.js",
-     "Nuxt",
-     "React",
-     "Rust",
-     "PostgreSQL",
-     "Docker"
-    ]
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "hibrit",
-   "girisim": false,
-   "yayin": "2026-06-03",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Uzun dönem staj",
-   "firma_gorunen": "Beakwise",
-   "sehirler": [
-    "istanbul"
-   ],
-   "uzaktan": false
-  },
-  {
-   "kimlik": "51ab764352596916",
-   "firma": "Working at ING",
-   "baslik": "Tech trainee",
-   "url": "https://careers.ing.com/en#b3c819bb",
-   "konum": "",
-   "kaynak": "kariyer_sayfasi",
-   "yayin_tarihi": "",
-   "ilk_gorulme": "2026-11-28T15:51:40.478881+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "yeni_mezun",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "",
+    "ozet": "Mobil uygulamaların arka uç sistemlerini geliştirip iyileştirecek; API'ler, veri akışları ve entegrasyonlar üzerinde çalışacak bir backend yazılım mühendisi.",
     "son_basvuru": null,
     "ilan_tarihi": null,
     "hedef": null,
@@ -1501,12 +1346,108 @@
    ],
    "calisma_modeli": "belirsiz",
    "girisim": false,
+   "yayin": "2026-10-16",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Appnation",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "ac9b58ca4f9929f2",
+   "firma": "Blitz Teknoloji",
+   "baslik": "Embedded Linux Software Engineer ıntern",
+   "url": "https://blitztechnology.com/careers.php#af501f03",
+   "konum": "Istanbul Technopark",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "",
+   "ilk_gorulme": "2026-12-02T03:34:09.039006+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "coklu_ilan_sayfasi",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "staj",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Gimbal ISR sistemleri ve video işleme modüllerinin gömülü Linux tarafında çalışılacak; Yocto ile Linux build'leri, U-Boot ve gömülü hedefler için C++ yazılım geliştirme yapılacak.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": null,
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": [
+     "C",
+     "C++",
+     "Linux",
+     "Yocto",
+     "U-Boot",
+     "Buildroot"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
    "yayin": null,
    "surekli_acik": false,
    "ilan_turu": "is",
-   "seviye_etiketi": "Yeni mezun",
-   "firma_gorunen": "Working at ING",
-   "sehirler": [],
+   "seviye_etiketi": "Staj",
+   "firma_gorunen": "Blitz",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "a25121d5ded93c92",
+   "firma": "Kariyer Radarı",
+   "baslik": "Yapay Zekâ ve Veri Analitiği Uzmanı",
+   "url": "https://kariyerradari.com/is-ilanlari/yazilim-muhendisligi#dfe9e7c4",
+   "konum": "Ankara",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "",
+   "ilk_gorulme": "2026-12-02T03:34:09.039006+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "coklu_ilan_sayfasi",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yapay_zeka",
+   "yapay_zeka": "ozunde",
+   "ayrinti": {
+    "ozet": "",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": null,
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim",
+    "yapay_zeka"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": null,
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
+   "sehirler": [
+    "ankara"
+   ],
    "uzaktan": false
   },
   {
@@ -1521,8 +1462,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1565,8 +1506,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1609,8 +1550,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1652,8 +1593,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-11-30T19:55:40.878543+00:00",
-    "acik_dogrulama_zamani": "2026-11-30T19:55:40.878543+00:00",
+    "kontrol_zamani": "2026-12-02T04:02:41.715928+00:00",
+    "acik_dogrulama_zamani": "2026-12-02T04:02:41.715928+00:00",
     "bayat": false
    },
    "seviye": "staj",
