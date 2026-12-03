@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-02T07:03:04.287470+03:00",
+ "guncelleme": "2026-12-03T11:33:24.660856+03:00",
  "takip_edilen_firma": 3421,
  "taranan_firma": 1005,
  "firma_faaliyeti": {
@@ -8,16 +8,16 @@
   "belirsiz": 3242,
   "adres_sorunlu": 2
  },
- "aktif_ilan": 9954,
- "ogrenci_ilani": 36,
+ "aktif_ilan": 9948,
+ "ogrenci_ilani": 39,
  "sehirler": {
-  "uzaktan": 1481,
-  "istanbul": 823,
-  "ankara": 209,
-  "izmir": 84,
-  "kocaeli": 68,
+  "uzaktan": 1489,
+  "istanbul": 812,
+  "ankara": 191,
+  "izmir": 85,
+  "kocaeli": 66,
   "bursa": 63,
-  "adana": 60,
+  "adana": 61,
   "antalya": 56,
   "tekirdag": 53,
   "kayseri": 53,
@@ -211,42 +211,42 @@
    "uygun": false
   },
   {
-   "baslik": "Software Architect",
-   "firma": "Roofstacks",
+   "baslik": "Principal Software Engineer- Observability",
+   "firma": "Hubspot",
    "seviye": "deneyimli",
    "rol": "yazilim",
-   "gerekce": "Yazılım mimarı, en az 10 yıl deneyim",
+   "gerekce": "Principal unvanı, gözlemlenebilirlik yazılım geliştirme",
    "uygun": false
   }
  ],
  "huni": {
-  "aktif": 9954,
-  "konum_disi": 6855,
+  "aktif": 9948,
+  "konum_disi": 6875,
   "siniflanmamis": 1,
   "seviye": {
-   "belirsiz": 1613,
-   "deneyimli": 1065,
-   "junior": 155,
-   "staj": 150,
-   "yari_zamanli": 56,
+   "belirsiz": 1583,
+   "deneyimli": 1066,
+   "junior": 158,
+   "staj": 151,
+   "yari_zamanli": 55,
    "yeni_mezun": 41,
    "uzun_donem_staj": 18
   },
   "rol": {
-   "teknik_degil": 1824,
-   "yazilim": 592,
-   "diger_teknik": 522,
-   "yapay_zeka": 85,
-   "veri": 75
+   "teknik_degil": 1819,
+   "yazilim": 590,
+   "diger_teknik": 504,
+   "yapay_zeka": 82,
+   "veri": 77
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 66,
-   "yayinda": 36,
+   "basvuru_dogrulanamadi": 64,
+   "yayinda": 39,
    "hayalet": 1,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 285,
-  "ogrenci_seviye_diger_teknik": 78,
+  "belirsiz_seviye_hedef_rol": 279,
+  "ogrenci_seviye_diger_teknik": 80,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
