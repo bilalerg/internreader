@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-03T11:33:24.660856+03:00",
+ "guncelleme": "2026-12-04T18:32:46.978724+03:00",
  "takip_edilen_firma": 3421,
  "taranan_firma": 1005,
  "firma_faaliyeti": {
@@ -8,19 +8,19 @@
   "belirsiz": 3242,
   "adres_sorunlu": 2
  },
- "aktif_ilan": 9948,
- "ogrenci_ilani": 39,
+ "aktif_ilan": 9976,
+ "ogrenci_ilani": 45,
  "sehirler": {
-  "uzaktan": 1489,
-  "istanbul": 812,
-  "ankara": 191,
+  "uzaktan": 1472,
+  "istanbul": 813,
+  "ankara": 200,
   "izmir": 85,
-  "kocaeli": 66,
-  "bursa": 63,
+  "kocaeli": 69,
+  "bursa": 64,
   "adana": 61,
   "antalya": 56,
-  "tekirdag": 53,
   "kayseri": 53,
+  "tekirdag": 53,
   "gaziantep": 52,
   "konya": 50,
   "trabzon": 50,
@@ -220,33 +220,33 @@
   }
  ],
  "huni": {
-  "aktif": 9948,
-  "konum_disi": 6875,
+  "aktif": 9976,
+  "konum_disi": 6902,
   "siniflanmamis": 1,
   "seviye": {
-   "belirsiz": 1583,
-   "deneyimli": 1066,
-   "junior": 158,
+   "belirsiz": 1582,
+   "deneyimli": 1056,
+   "junior": 168,
    "staj": 151,
-   "yari_zamanli": 55,
-   "yeni_mezun": 41,
+   "yari_zamanli": 58,
+   "yeni_mezun": 40,
    "uzun_donem_staj": 18
   },
   "rol": {
-   "teknik_degil": 1819,
-   "yazilim": 590,
-   "diger_teknik": 504,
-   "yapay_zeka": 82,
-   "veri": 77
+   "teknik_degil": 1800,
+   "yazilim": 606,
+   "diger_teknik": 502,
+   "yapay_zeka": 83,
+   "veri": 82
   },
   "ogrenciye_uygun": {
    "basvuru_dogrulanamadi": 64,
-   "yayinda": 39,
+   "yayinda": 45,
    "hayalet": 1,
    "son_basvuru_gecti": 1
   },
   "belirsiz_seviye_hedef_rol": 279,
-  "ogrenci_seviye_diger_teknik": 80,
+  "ogrenci_seviye_diger_teknik": 83,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -275,21 +275,21 @@
    "Oakslab: Junior Finance Specialist (Part-time)",
    "Opsin Elektro Optik: Aday Mühendis Programı",
    "Opsin Elektro Optik: Staj Programı",
+   "Kariyer Radarı: Network Security Specialist",
    "BİLGİKURUMSAL YAZILIM TEKNOLOJİLERİ A.Ş.: Stajyer",
    "Goodyear: Quality Engineer Associate (Equipment NPI)",
-   "RAMSA HAVA SAVUNMA SANAYİ ARAŞTIRMA VE GELİŞTİRME MÜHENDİSLİK TİCARET LİMİTED ŞİRKETİ: Gönüllü yaz stajı",
    "RENA MEKATRONİK SİSTEMLERİ SAN. VE TİC. LTD.ŞTİ: Stajyer Mühendis (Tüm Bölümler)",
    "Siemens: Part-Time Working Student – Talents with Disabilities",
    "Information Technology: Long Term IT Intern, AI & Power Platform",
    "Analog Devices: RF Design Engineering Summer Intern",
    "Siemens: Part Time Working Student (Project Engineer)",
+   "Siemens: Part Time Working Student (Production Method Engineering)",
    "Analog Devices: Associate Engineer, RF Design Engineering",
    "Solenis: Associate Scientist - Gebze",
    "Magnum ICC TR MSO/SU: Production Intern",
    "DEMSAY ELEKTRONİK San. ve Tic. A.Ş: Ar-Ge Merkezi Staj Programı",
    "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
-   "BRY BİREY EĞİTİM YAYIN BASIM PAZARLAMA SAN. VE TİC. A.Ş.: Bilgi İşlem ve Grafik Tasarım Stajyeri",
-   "Analog Devices: RF Design Engineering Intern"
+   "BRY BİREY EĞİTİM YAYIN BASIM PAZARLAMA SAN. VE TİC. A.Ş.: Bilgi İşlem ve Grafik Tasarım Stajyeri"
   ]
  }
 }

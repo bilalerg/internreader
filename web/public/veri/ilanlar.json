@@ -1,8 +1,385 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-03T11:33:24.660856+03:00",
- "sayi": 39,
+ "guncelleme": "2026-12-04T18:32:46.978724+03:00",
+ "sayi": 45,
  "ilanlar": [
+  {
+   "kimlik": "cff852083b00afa8",
+   "firma": "Sezzle (Türkiye, uzaktan)",
+   "baslik": "Junior Software Engineer (Argentina)",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/6110231003",
+   "konum": "Argentina, Remote",
+   "kaynak": "greenhouse",
+   "yayin_tarihi": "2026-12-03",
+   "ilk_gorulme": "2026-12-04T15:22:36.069013+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Junior yazılım mühendisi olarak tasarım, geliştirme ve kod yazma görevlerinde yer alınacak; yazılım geliştirme yaşam döngüsünün parçası olunacak ve fonksiyonellik dokümante edilecek.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "0-3 yıl deneyimli junior yazılım mühendisleri (Argentina)",
+    "calisma_modeli": "uzaktan",
+    "ucretli": "evet",
+    "teknolojiler": [
+     "Golang",
+     "React",
+     "React Native",
+     "Kubernetes",
+     "AWS",
+     "MySQL"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "uzaktan",
+   "girisim": false,
+   "yayin": "2026-12-03",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Sezzle",
+   "sehirler": [],
+   "uzaktan": true
+  },
+  {
+   "kimlik": "fd6bae45757e3c05",
+   "firma": "Sezzle (Türkiye, uzaktan)",
+   "baslik": "Junior Software Engineer (Brazil)",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7541127003",
+   "konum": "Brazil, Remote",
+   "kaynak": "greenhouse",
+   "yayin_tarihi": "2026-12-03",
+   "ilk_gorulme": "2026-12-04T15:22:36.069013+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Junior yazılım mühendisi olarak yeni özellik geliştirme, kod yazma ve dokümantasyon işlerinde çalışılacak. Tam zamanlı, uzaktan çalışma modeli.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "0-3 yıl deneyimli junior yazılım mühendisleri",
+    "calisma_modeli": "uzaktan",
+    "ucretli": "evet",
+    "teknolojiler": [
+     "Golang",
+     "React",
+     "React Native",
+     "Kubernetes",
+     "AWS",
+     "MySQL"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "uzaktan",
+   "girisim": false,
+   "yayin": "2026-12-03",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Sezzle",
+   "sehirler": [],
+   "uzaktan": true
+  },
+  {
+   "kimlik": "35e283592583c373",
+   "firma": "Sezzle (Türkiye, uzaktan)",
+   "baslik": "Junior Software Engineer (Chile)",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/6110233003",
+   "konum": "Chile, Remote",
+   "kaynak": "greenhouse",
+   "yayin_tarihi": "2026-12-03",
+   "ilk_gorulme": "2026-12-04T15:22:36.069013+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Junior yazılım mühendisi olarak yazılım çözümlerinin tasarımı, geliştirilmesi ve dokümantasyonu üzerinde çalışılacak. Tam zamanlı, uzaktan çalışma; aylık 1.500-2.700 USD maaş aralığı var.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "0-3 yıl deneyimli junior yazılım geliştiriciler",
+    "calisma_modeli": "uzaktan",
+    "ucretli": "evet",
+    "teknolojiler": [
+     "Golang",
+     "React",
+     "React Native",
+     "Kubernetes",
+     "AWS",
+     "MySQL"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "uzaktan",
+   "girisim": false,
+   "yayin": "2026-12-03",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Sezzle",
+   "sehirler": [],
+   "uzaktan": true
+  },
+  {
+   "kimlik": "74db83cfdf4d0de5",
+   "firma": "Sezzle (Türkiye, uzaktan)",
+   "baslik": "Junior Software Engineer (Colombia)",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/6110238003",
+   "konum": "Colombia, Remote",
+   "kaynak": "greenhouse",
+   "yayin_tarihi": "2026-12-03",
+   "ilk_gorulme": "2026-12-04T15:22:36.069013+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Junior yazılım mühendisi olarak yeni özellik geliştirme, kod yazma ve yazılım dokümantasyonu işi; 0-3 yıl deneyimli adaylar için tam zamanlı, uzaktan çalışma.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "0-3 yıl deneyimli junior yazılım mühendisleri",
+    "calisma_modeli": "uzaktan",
+    "ucretli": "evet",
+    "teknolojiler": [
+     "Golang",
+     "React",
+     "React Native",
+     "Kubernetes",
+     "AWS",
+     "MySQL"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "uzaktan",
+   "girisim": false,
+   "yayin": "2026-12-03",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Sezzle",
+   "sehirler": [],
+   "uzaktan": true
+  },
+  {
+   "kimlik": "99cd576df28b4dcb",
+   "firma": "Sezzle (Türkiye, uzaktan)",
+   "baslik": "Junior Software Engineer (Mexico)",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7598109003",
+   "konum": "Mexico, Remote",
+   "kaynak": "greenhouse",
+   "yayin_tarihi": "2026-12-03",
+   "ilk_gorulme": "2026-12-04T15:22:36.069013+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Junior yazılım mühendisi olarak yazılım geliştirme, kod yazma ve dokümantasyon işlerinde çalışılacak; ilan Meksika odaklı ve maaş aralığı aylık 1.500-2.700 USD. Tam zamanlı, uzaktan çalışma.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "0-3 yıl deneyimli junior yazılım geliştiriciler",
+    "calisma_modeli": "uzaktan",
+    "ucretli": "evet",
+    "teknolojiler": [
+     "Golang",
+     "React",
+     "React Native",
+     "Kubernetes",
+     "AWS",
+     "MySQL"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "uzaktan",
+   "girisim": false,
+   "yayin": "2026-12-03",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Sezzle",
+   "sehirler": [],
+   "uzaktan": true
+  },
+  {
+   "kimlik": "e12ae8ad4d5475fe",
+   "firma": "Sezzle (Türkiye, uzaktan)",
+   "baslik": "Junior Software Engineer (Turkey)",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/6275706003",
+   "konum": "Türkiye, Remote",
+   "kaynak": "greenhouse",
+   "yayin_tarihi": "2026-12-03",
+   "ilk_gorulme": "2026-12-04T15:22:36.069013+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Junior yazılım mühendisi olarak tasarım, geliştirme ve kod yazma, ayrıca işlevselliği dokümante etme görevleri. Yazılım geliştirme yaşam döngüsünde yer alınacak.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "0-3 yıl deneyimli junior geliştiriciler",
+    "calisma_modeli": "uzaktan",
+    "ucretli": "evet",
+    "teknolojiler": [
+     "Golang",
+     "React",
+     "React Native",
+     "Kubernetes",
+     "AWS",
+     "MySQL"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "uzaktan",
+   "girisim": false,
+   "yayin": "2026-12-03",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Sezzle",
+   "sehirler": [],
+   "uzaktan": true
+  },
+  {
+   "kimlik": "aae636cdb9465e47",
+   "firma": "Kariyer Radarı",
+   "baslik": "Data Analyst",
+   "url": "https://kariyerradari.com/listing/634164e4-c933-4678-a5c2-1c6db82391f8",
+   "konum": "Ankara",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "2026-12-03",
+   "ilk_gorulme": "2026-12-04T15:22:36.069013+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "veri",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "Junior (0-2 yıl deneyimli) adaylar",
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim",
+    "veri"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-12-03",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
+   "sehirler": [
+    "ankara"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "743e9c05ad4b0dca",
+   "firma": "Kariyer Radarı",
+   "baslik": "Data Analyst - Mobile Games",
+   "url": "https://kariyerradari.com/listing/d467671a-063b-4cba-a072-e28c8e7bb1ca",
+   "konum": "Ankara",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "2026-12-03",
+   "ilk_gorulme": "2026-12-04T15:22:36.069013+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "veri",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "Junior (0-2 yıl deneyimli) adaylar",
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim",
+    "veri",
+    "oyun"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-12-03",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
+   "sehirler": [
+    "ankara"
+   ],
+   "uzaktan": false
+  },
   {
    "kimlik": "dcfc0d690e8d9186",
    "firma": "Kariyer Radarı",
@@ -15,8 +392,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -61,7 +438,7 @@
    "dogrulama": {
     "durum": "belirsiz",
     "neden": "tek_ilan_basligi_dogrulanamadi",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
     "acik_dogrulama_zamani": null,
     "bayat": false
    },
@@ -112,8 +489,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -155,8 +532,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -200,8 +577,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -236,15 +613,15 @@
    "firma": "Kariyer Radarı",
    "baslik": "Mobile Application Backend Developer (Hybrid)",
    "url": "https://kariyerradari.com/listing/c8da9e8f-aac0-41ff-9c64-916a62ee1723",
-   "konum": "İstanbul, hibrit",
+   "konum": "İstanbul",
    "kaynak": "kariyer_sayfasi",
    "yayin_tarihi": "2026-11-26",
    "ilk_gorulme": "2026-12-02T03:34:09.039006+00:00",
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -275,49 +652,6 @@
    "uzaktan": false
   },
   {
-   "kimlik": "1c7d7135bf9c417b",
-   "firma": "Kariyer Radarı",
-   "baslik": "Full Stack Software Developer",
-   "url": "https://kariyerradari.com/listing/3c728af8-56a4-42e4-96a3-35427ddd7f02",
-   "konum": "İstanbul",
-   "kaynak": "kariyer_sayfasi",
-   "yayin_tarihi": "2026-11-24",
-   "ilk_gorulme": "2026-12-02T03:34:09.039006+00:00",
-   "dogrulama": {
-    "durum": "acik",
-    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "bayat": false
-   },
-   "seviye": "junior",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "Ofiste tam zamanlı çalışılacak, 0-2 yıl deneyimli junior fullstack yazılım geliştirici pozisyonu.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": null,
-    "calisma_modeli": "ofis",
-    "ucretli": "belirsiz",
-    "teknolojiler": []
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "yerinde",
-   "girisim": false,
-   "yayin": "2026-11-24",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Junior",
-   "firma_gorunen": "Kariyer Radarı",
-   "sehirler": [
-    "istanbul"
-   ],
-   "uzaktan": false
-  },
-  {
    "kimlik": "78a5773545307a2a",
    "firma": "Midas",
    "baslik": "New Grad - Engineering",
@@ -329,8 +663,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "yeni_mezun",
@@ -372,8 +706,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -421,8 +755,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -945,8 +1279,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -990,8 +1324,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1038,8 +1372,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1086,8 +1420,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1134,8 +1468,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1182,8 +1516,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1230,8 +1564,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1278,8 +1612,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1325,8 +1659,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1368,7 +1702,7 @@
    "dogrulama": {
     "durum": "belirsiz",
     "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
     "acik_dogrulama_zamani": null,
     "bayat": false
    },
@@ -1412,7 +1746,7 @@
    "dogrulama": {
     "durum": "belirsiz",
     "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
     "acik_dogrulama_zamani": null,
     "bayat": false
    },
@@ -1456,7 +1790,7 @@
    "dogrulama": {
     "durum": "belirsiz",
     "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
     "acik_dogrulama_zamani": null,
     "bayat": false
    },
@@ -1499,7 +1833,7 @@
    "dogrulama": {
     "durum": "belirsiz",
     "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
     "acik_dogrulama_zamani": null,
     "bayat": false
    },
@@ -1538,50 +1872,6 @@
    "uzaktan": false
   },
   {
-   "kimlik": "a25121d5ded93c92",
-   "firma": "Kariyer Radarı",
-   "baslik": "Yapay Zekâ ve Veri Analitiği Uzmanı",
-   "url": "https://kariyerradari.com/is-ilanlari/yazilim-muhendisligi#dfe9e7c4",
-   "konum": "Ankara",
-   "kaynak": "kariyer_sayfasi",
-   "yayin_tarihi": "",
-   "ilk_gorulme": "2026-12-02T03:34:09.039006+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "junior",
-   "rol": "yapay_zeka",
-   "yapay_zeka": "ozunde",
-   "ayrinti": {
-    "ozet": "",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": null,
-    "calisma_modeli": "ofis",
-    "ucretli": "belirsiz",
-    "teknolojiler": []
-   },
-   "alanlar": [
-    "yazilim",
-    "yapay_zeka"
-   ],
-   "calisma_modeli": "yerinde",
-   "girisim": false,
-   "yayin": null,
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Junior",
-   "firma_gorunen": "Kariyer Radarı",
-   "sehirler": [
-    "ankara"
-   ],
-   "uzaktan": false
-  },
-  {
    "kimlik": "608f6bb47890f70a",
    "firma": "Curiosity Tech",
    "baslik": "AI Developer Stajyeri",
@@ -1593,8 +1883,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1637,8 +1927,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1681,8 +1971,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1724,8 +2014,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-03T08:33:11.653114+00:00",
-    "acik_dogrulama_zamani": "2026-12-03T08:33:11.653114+00:00",
+    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
+    "acik_dogrulama_zamani": "2026-12-04T15:32:33.882188+00:00",
     "bayat": false
    },
    "seviye": "staj",
