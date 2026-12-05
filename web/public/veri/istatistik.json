@@ -1,24 +1,24 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-05T11:10:37.506188+03:00",
+ "guncelleme": "2026-12-05T19:08:11.555108+03:00",
  "takip_edilen_firma": 3421,
  "taranan_firma": 1005,
  "firma_faaliyeti": {
-  "faal": 177,
-  "belirsiz": 3242,
+  "faal": 179,
+  "belirsiz": 3240,
   "adres_sorunlu": 2
  },
- "aktif_ilan": 9545,
+ "aktif_ilan": 9448,
  "ogrenci_ilani": 43,
  "sehirler": {
-  "uzaktan": 1445,
-  "istanbul": 805,
-  "ankara": 200,
-  "izmir": 85,
+  "uzaktan": 1439,
+  "istanbul": 803,
+  "ankara": 194,
+  "izmir": 83,
   "kocaeli": 69,
-  "bursa": 63,
+  "bursa": 64,
   "adana": 61,
-  "antalya": 56,
+  "antalya": 55,
   "tekirdag": 53,
   "kayseri": 53,
   "gaziantep": 52,
@@ -211,42 +211,42 @@
    "uygun": false
   },
   {
-   "baslik": "Principal Software Engineer- Observability",
-   "firma": "Hubspot",
+   "baslik": "Software Architect",
+   "firma": "Roofstacks",
    "seviye": "deneyimli",
    "rol": "yazilim",
-   "gerekce": "Principal unvanı, gözlemlenebilirlik yazılım geliştirme",
+   "gerekce": "Yazılım mimarı, en az 10 yıl deneyim",
    "uygun": false
   }
  ],
  "huni": {
-  "aktif": 9545,
-  "konum_disi": 6508,
-  "siniflanmamis": 1,
+  "aktif": 9448,
+  "konum_disi": 6429,
+  "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1565,
-   "deneyimli": 1042,
-   "junior": 163,
-   "staj": 151,
-   "yari_zamanli": 58,
-   "yeni_mezun": 39,
-   "uzun_donem_staj": 18
+   "belirsiz": 1555,
+   "deneyimli": 1032,
+   "junior": 161,
+   "staj": 154,
+   "yari_zamanli": 61,
+   "yeni_mezun": 36,
+   "uzun_donem_staj": 20
   },
   "rol": {
-   "teknik_degil": 1775,
-   "yazilim": 600,
-   "diger_teknik": 500,
+   "teknik_degil": 1780,
+   "yazilim": 589,
+   "diger_teknik": 491,
    "yapay_zeka": 82,
-   "veri": 79
+   "veri": 77
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 65,
+   "basvuru_dogrulanamadi": 63,
    "yayinda": 43,
    "hayalet": 1,
    "son_basvuru_gecti": 1
   },
   "belirsiz_seviye_hedef_rol": 276,
-  "ogrenci_seviye_diger_teknik": 84,
+  "ogrenci_seviye_diger_teknik": 82,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -285,11 +285,11 @@
    "Siemens: Part Time Working Student (Project Engineer)",
    "Siemens: Part Time Working Student (Production Method Engineering)",
    "Analog Devices: Associate Engineer, RF Design Engineering",
-   "Solenis: Associate Scientist - Gebze",
    "Magnum ICC TR MSO/SU: Production Intern",
    "DEMSAY ELEKTRONİK San. ve Tic. A.Ş: Ar-Ge Merkezi Staj Programı",
    "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
-   "BRY BİREY EĞİTİM YAYIN BASIM PAZARLAMA SAN. VE TİC. A.Ş.: Bilgi İşlem ve Grafik Tasarım Stajyeri"
+   "BRY BİREY EĞİTİM YAYIN BASIM PAZARLAMA SAN. VE TİC. A.Ş.: Bilgi İşlem ve Grafik Tasarım Stajyeri",
+   "Analog Devices: RF Design Engineering Intern"
   ]
  }
 }
