@@ -1,7 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-04T18:32:46.978724+03:00",
- "sayi": 45,
+ "guncelleme": "2026-12-05T11:10:37.506188+03:00",
+ "sayi": 43,
  "ilanlar": [
   {
    "kimlik": "cff852083b00afa8",
@@ -423,57 +423,6 @@
    "firma_gorunen": "Kariyer Radarı",
    "sehirler": [
     "istanbul"
-   ],
-   "uzaktan": false
-  },
-  {
-   "kimlik": "8d6a9c78a2e915c6",
-   "firma": "SEMRUG BİLİŞİM TEKNOLOJİ YAZILIM VE DANIŞMANLIK TİCARET LİMİTED ŞİRKETİ",
-   "baslik": "Yazılım ve Yapay Zekâ Bilgisayar Mühendisliği - Uzun Dönem Stajyer",
-   "url": "https://semrug.com/tr/kariyer/bilgisayar-muhendisligi-uzun-donem-stajyer",
-   "konum": "Ofis Ankara, Türkiye",
-   "kaynak": "kariyer_sayfasi",
-   "yayin_tarihi": "2026-11-28",
-   "ilk_gorulme": "2026-12-02T03:34:09.039006+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "tek_ilan_basligi_dogrulanamadi",
-    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "uzun_donem_staj",
-   "rol": "yapay_zeka",
-   "yapay_zeka": "arti",
-   "ayrinti": {
-    "ozet": "Tarlada yabancı otu kültür bitkisinden ayıran görüntü işleme ve yapay zekâ modelini geliştirme, veri hazırlama, gömülü işlemciye uyarlama ve gecikme ölçümü stajı.",
-    "son_basvuru": "2026-12-10",
-    "ilan_tarihi": null,
-    "hedef": "Bilgisayar veya Yazılım Mühendisliği son sınıf öğrencileri; en az 3 ay tam zamanlı uzun dönem staj yapabilecek durumda…",
-    "calisma_modeli": "ofis",
-    "ucretli": "belirsiz",
-    "teknolojiler": [
-     "Python",
-     "NumPy",
-     "OpenCV",
-     "PyTorch",
-     "TensorFlow",
-     "Git"
-    ]
-   },
-   "alanlar": [
-    "yazilim",
-    "yapay_zeka"
-   ],
-   "calisma_modeli": "yerinde",
-   "girisim": false,
-   "yayin": "2026-11-28",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Uzun dönem staj",
-   "firma_gorunen": "SEMRUG",
-   "sehirler": [
-    "ankara"
    ],
    "uzaktan": false
   },
@@ -1818,56 +1767,6 @@
    "firma_gorunen": "Kariyer Radarı",
    "sehirler": [
     "izmir"
-   ],
-   "uzaktan": false
-  },
-  {
-   "kimlik": "ac9b58ca4f9929f2",
-   "firma": "Blitz Teknoloji",
-   "baslik": "Embedded Linux Software Engineer ıntern",
-   "url": "https://blitztechnology.com/careers.php#af501f03",
-   "konum": "Istanbul Technopark",
-   "kaynak": "kariyer_sayfasi",
-   "yayin_tarihi": "",
-   "ilk_gorulme": "2026-12-02T03:34:09.039006+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-12-04T15:32:33.882188+00:00",
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "staj",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "Gimbal ISR sistemleri ve video işleme modüllerinin gömülü Linux tarafında çalışılacak; Yocto ile Linux build'leri, U-Boot ve gömülü hedefler için C++ yazılım geliştirme yapılacak.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": null,
-    "calisma_modeli": "ofis",
-    "ucretli": "belirsiz",
-    "teknolojiler": [
-     "C",
-     "C++",
-     "Linux",
-     "Yocto",
-     "U-Boot",
-     "Buildroot"
-    ]
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "yerinde",
-   "girisim": false,
-   "yayin": null,
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Staj",
-   "firma_gorunen": "Blitz",
-   "sehirler": [
-    "istanbul"
    ],
    "uzaktan": false
   },
