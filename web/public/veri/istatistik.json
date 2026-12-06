@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-05T19:08:11.555108+03:00",
+ "guncelleme": "2026-12-06T11:05:23.497784+03:00",
  "takip_edilen_firma": 3421,
  "taranan_firma": 1005,
  "firma_faaliyeti": {
@@ -8,20 +8,20 @@
   "belirsiz": 3240,
   "adres_sorunlu": 2
  },
- "aktif_ilan": 9448,
- "ogrenci_ilani": 43,
+ "aktif_ilan": 9394,
+ "ogrenci_ilani": 32,
  "sehirler": {
   "uzaktan": 1439,
-  "istanbul": 803,
-  "ankara": 194,
-  "izmir": 83,
+  "istanbul": 787,
+  "ankara": 192,
+  "izmir": 82,
   "kocaeli": 69,
   "bursa": 64,
   "adana": 61,
   "antalya": 55,
   "tekirdag": 53,
-  "kayseri": 53,
-  "gaziantep": 52,
+  "kayseri": 52,
+  "gaziantep": 51,
   "konya": 50,
   "trabzon": 50,
   "samsun": 50,
@@ -220,33 +220,33 @@
   }
  ],
  "huni": {
-  "aktif": 9448,
-  "konum_disi": 6429,
+  "aktif": 9394,
+  "konum_disi": 6399,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1555,
+   "belirsiz": 1552,
    "deneyimli": 1032,
-   "junior": 161,
-   "staj": 154,
-   "yari_zamanli": 61,
+   "junior": 157,
+   "staj": 141,
+   "yari_zamanli": 58,
    "yeni_mezun": 36,
-   "uzun_donem_staj": 20
+   "uzun_donem_staj": 19
   },
   "rol": {
-   "teknik_degil": 1780,
-   "yazilim": 589,
-   "diger_teknik": 491,
-   "yapay_zeka": 82,
+   "teknik_degil": 1771,
+   "yazilim": 579,
+   "diger_teknik": 487,
+   "yapay_zeka": 81,
    "veri": 77
   },
   "ogrenciye_uygun": {
    "basvuru_dogrulanamadi": 63,
-   "yayinda": 43,
+   "yayinda": 32,
    "hayalet": 1,
    "son_basvuru_gecti": 1
   },
   "belirsiz_seviye_hedef_rol": 276,
-  "ogrenci_seviye_diger_teknik": 82,
+  "ogrenci_seviye_diger_teknik": 78,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -271,7 +271,6 @@
   ],
   "ornek_diger_teknik": [
    "Loom Games: Early Talent (All Teams)",
-   "Baykar: 2027 Yaz Dönemi Staj | Kullanıcı Teknik Destek",
    "Oakslab: Junior Finance Specialist (Part-time)",
    "Opsin Elektro Optik: Aday Mühendis Programı",
    "Opsin Elektro Optik: Staj Programı",
@@ -288,8 +287,9 @@
    "Magnum ICC TR MSO/SU: Production Intern",
    "DEMSAY ELEKTRONİK San. ve Tic. A.Ş: Ar-Ge Merkezi Staj Programı",
    "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
-   "BRY BİREY EĞİTİM YAYIN BASIM PAZARLAMA SAN. VE TİC. A.Ş.: Bilgi İşlem ve Grafik Tasarım Stajyeri",
-   "Analog Devices: RF Design Engineering Intern"
+   "Analog Devices: RF Design Engineering Intern",
+   "Kariyer Radarı: IT Helpdesk Specialist",
+   "Valven: New Graduate Program"
   ]
  }
 }
