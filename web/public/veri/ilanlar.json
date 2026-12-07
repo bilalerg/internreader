@@ -1,7 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-07T11:46:54.697840+03:00",
- "sayi": 35,
+ "guncelleme": "2026-12-07T23:41:47.526667+03:00",
+ "sayi": 34,
  "ilanlar": [
   {
    "kimlik": "332819ec716c95ab",
@@ -59,8 +59,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -107,8 +107,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -155,8 +155,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -203,8 +203,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -251,8 +251,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -299,8 +299,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -429,8 +429,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -473,8 +473,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -518,8 +518,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -564,8 +564,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -610,8 +610,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -644,49 +644,6 @@
    "uzaktan": false
   },
   {
-   "kimlik": "37e1585e18571054",
-   "firma": "Kariyer Radarı",
-   "baslik": "Mobile Application Backend Developer (Hybrid)",
-   "url": "https://kariyerradari.com/listing/c8da9e8f-aac0-41ff-9c64-916a62ee1723",
-   "konum": "İstanbul (hibrit)",
-   "kaynak": "kariyer_sayfasi",
-   "yayin_tarihi": "2026-11-26",
-   "ilk_gorulme": "2026-12-02T03:34:09.039006+00:00",
-   "dogrulama": {
-    "durum": "acik",
-    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "bayat": false
-   },
-   "seviye": "junior",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": null,
-    "calisma_modeli": "hibrit",
-    "ucretli": "belirsiz",
-    "teknolojiler": []
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "hibrit",
-   "girisim": false,
-   "yayin": "2026-11-26",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Junior",
-   "firma_gorunen": "Kariyer Radarı",
-   "sehirler": [
-    "istanbul"
-   ],
-   "uzaktan": false
-  },
-  {
    "kimlik": "78a5773545307a2a",
    "firma": "Midas",
    "baslik": "New Grad - Engineering",
@@ -698,8 +655,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "yeni_mezun",
@@ -741,8 +698,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -790,8 +747,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -840,8 +797,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -885,8 +842,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -933,8 +890,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -981,8 +938,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1029,8 +986,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1077,8 +1034,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1125,8 +1082,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1173,8 +1130,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1220,8 +1177,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1262,9 +1219,9 @@
    "ilk_gorulme": "2026-12-07T08:34:41.362690+00:00",
    "dogrulama": {
     "durum": "acik",
-    "neden": "ats_acik_ilan_listesinde",
-    "kontrol_zamani": null,
-    "acik_dogrulama_zamani": "2026-12-07T08:34:41.362690+00:00",
+    "neden": "lever_ilanina_ozel_basvuru_baglantisi",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1300,6 +1257,50 @@
    "uzaktan": false
   },
   {
+   "kimlik": "fbfa9aad2ed705e0",
+   "firma": "Kariyer Radarı",
+   "baslik": "Mobil Siber Güvenlik Uzmanı",
+   "url": "https://kariyerradari.com/is-ilanlari/yazilim-muhendisligi#9acd2d98",
+   "konum": "İstanbul",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "",
+   "ilk_gorulme": "2026-12-07T20:13:49.863953+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "coklu_ilan_sayfasi",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": null,
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim",
+    "savunma"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": null,
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
    "kimlik": "8ce834a447b955ef",
    "firma": "Kariyer Radarı",
    "baslik": "DevOps Engineer (Sistem Mühendisi)",
@@ -1311,7 +1312,7 @@
    "dogrulama": {
     "durum": "belirsiz",
     "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
     "acik_dogrulama_zamani": null,
     "bayat": false
    },
@@ -1354,7 +1355,7 @@
    "dogrulama": {
     "durum": "belirsiz",
     "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
     "acik_dogrulama_zamani": null,
     "bayat": false
    },
@@ -1387,50 +1388,6 @@
    "uzaktan": false
   },
   {
-   "kimlik": "976559d83432ff44",
-   "firma": "Kariyer Radarı",
-   "baslik": "Veri Bilimi Uzmanı – Bireysel Bankacılık Veri Bilimi",
-   "url": "https://kariyerradari.com/is-ilanlari/yazilim-muhendisligi#ebd32bfd",
-   "konum": "İstanbul",
-   "kaynak": "kariyer_sayfasi",
-   "yayin_tarihi": "",
-   "ilk_gorulme": "2026-12-05T15:58:46.917869+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "junior",
-   "rol": "veri",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": null,
-    "calisma_modeli": "ofis",
-    "ucretli": "belirsiz",
-    "teknolojiler": []
-   },
-   "alanlar": [
-    "yazilim",
-    "veri"
-   ],
-   "calisma_modeli": "yerinde",
-   "girisim": false,
-   "yayin": null,
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Junior",
-   "firma_gorunen": "Kariyer Radarı",
-   "sehirler": [
-    "istanbul"
-   ],
-   "uzaktan": false
-  },
-  {
    "kimlik": "608f6bb47890f70a",
    "firma": "Curiosity Tech",
    "baslik": "AI Developer Stajyeri",
@@ -1442,8 +1399,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1486,8 +1443,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1530,8 +1487,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1573,8 +1530,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-06T16:08:28.120873+00:00",
-    "acik_dogrulama_zamani": "2026-12-06T16:08:28.120873+00:00",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
     "bayat": false
    },
    "seviye": "staj",
