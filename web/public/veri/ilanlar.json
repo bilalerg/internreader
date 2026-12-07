@@ -1,7 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-06T19:08:38.294282+03:00",
- "sayi": 34,
+ "guncelleme": "2026-12-07T11:46:54.697840+03:00",
+ "sayi": 35,
  "ilanlar": [
   {
    "kimlik": "332819ec716c95ab",
@@ -1246,6 +1246,54 @@
    "ilan_turu": "is",
    "seviye_etiketi": "Junior",
    "firma_gorunen": "Appnation",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "6cf2ecbeead743aa",
+   "firma": "Commencis",
+   "baslik": "Future Commencer Summer Internship Program",
+   "url": "https://jobs.lever.co/commencis/e41d30bb-82aa-46eb-9c55-a0cce30a5fe0",
+   "konum": "Istanbul, Turkey",
+   "kaynak": "lever",
+   "yayin_tarihi": "2026-10-15",
+   "ilk_gorulme": "2026-12-07T08:34:41.362690+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ats_acik_ilan_listesinde",
+    "kontrol_zamani": null,
+    "acik_dogrulama_zamani": "2026-12-07T08:34:41.362690+00:00",
+    "bayat": false
+   },
+   "seviye": "staj",
+   "rol": "yazilim",
+   "yapay_zeka": "arti",
+   "ayrinti": {
+    "ozet": "Commencis'te 19 Temmuz–27 Ağustos 2027 tarihleri arasında 6 hafta sürecek, İstanbul'da yapılacak bir staj programı. Stajyerler mobil yazılım, web front-end ve sunucu tarafı geliştirme projelerinde çalışır ve sonunda bir vaka çalışması hazırlar.",
+    "son_basvuru": "2027-04-02",
+    "ilan_tarihi": null,
+    "hedef": "3. ve 4. sınıf Bilgisayar Mühendisliği veya ilgili bölüm öğrencileri",
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": [
+     "Java",
+     "Kotlin",
+     "Swift",
+     "React"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-10-15",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Staj",
+   "firma_gorunen": "Commencis",
    "sehirler": [
     "istanbul"
    ],
