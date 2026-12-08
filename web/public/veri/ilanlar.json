@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-07T23:41:47.526667+03:00",
+ "guncelleme": "2026-12-08T05:28:23.422071+03:00",
  "sayi": 34,
  "ilanlar": [
   {
@@ -736,6 +736,51 @@
    "uzaktan": true
   },
   {
+   "kimlik": "3936cb1a8411f8ef",
+   "firma": "Commencis",
+   "baslik": "Commencis Cloud Camp 2027",
+   "url": "https://jobs.lever.co/commencis/a034ff92-231b-4f01-9154-57614a7804e9",
+   "konum": "Istanbul, Turkey",
+   "kaynak": "lever",
+   "yayin_tarihi": "2026-10-26",
+   "ilk_gorulme": "2026-10-29T14:21:09.432121+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "lever_ilanina_ozel_basvuru_baglantisi",
+    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
+    "bayat": false
+   },
+   "seviye": "staj",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "6 haftalık online bulut eğitimi programı; AWS onaylı sertifika, seçilenlere staj ve iş fırsatı sunulur. Ocak-Şubat 2027 arasında salı ve perşembe akşamları yapılır.",
+    "son_basvuru": "2026-12-31",
+    "ilan_tarihi": null,
+    "hedef": "3. sınıf ve üzeri üniversite öğrencileri",
+    "calisma_modeli": "uzaktan",
+    "ucretli": "hayir",
+    "teknolojiler": [
+     "AWS"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "uzaktan",
+   "girisim": false,
+   "yayin": "2026-10-26",
+   "surekli_acik": false,
+   "ilan_turu": "egitim",
+   "seviye_etiketi": "Eğitim programı",
+   "firma_gorunen": "Commencis",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
    "kimlik": "a1071dad2b5da606",
    "firma": "PİXA BİLİŞİM TEKNOLOJİLERİ A.Ş.",
    "baslik": "Yazılım Geliştirici Stajyeri",
@@ -780,51 +825,6 @@
    "ilan_turu": "is",
    "seviye_etiketi": "Staj",
    "firma_gorunen": "PİXA",
-   "sehirler": [
-    "istanbul"
-   ],
-   "uzaktan": false
-  },
-  {
-   "kimlik": "3936cb1a8411f8ef",
-   "firma": "Commencis",
-   "baslik": "Commencis Cloud Camp 2027",
-   "url": "https://jobs.lever.co/commencis/a034ff92-231b-4f01-9154-57614a7804e9",
-   "konum": "Istanbul, Turkey",
-   "kaynak": "lever",
-   "yayin_tarihi": "2026-10-26",
-   "ilk_gorulme": "2026-10-29T14:21:09.432121+00:00",
-   "dogrulama": {
-    "durum": "acik",
-    "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-12-07T20:41:27.091912+00:00",
-    "acik_dogrulama_zamani": "2026-12-07T20:41:27.091912+00:00",
-    "bayat": false
-   },
-   "seviye": "staj",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "6 haftalık online bulut eğitimi programı; AWS onaylı sertifika, seçilenlere staj ve iş fırsatı sunulur. Ocak-Şubat 2027 arasında salı ve perşembe akşamları yapılır.",
-    "son_basvuru": "2026-12-31",
-    "ilan_tarihi": null,
-    "hedef": "3. sınıf ve üzeri üniversite öğrencileri",
-    "calisma_modeli": "uzaktan",
-    "ucretli": "hayir",
-    "teknolojiler": [
-     "AWS"
-    ]
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "uzaktan",
-   "girisim": false,
-   "yayin": "2026-10-26",
-   "surekli_acik": false,
-   "ilan_turu": "egitim",
-   "seviye_etiketi": "Eğitim programı",
-   "firma_gorunen": "Commencis",
    "sehirler": [
     "istanbul"
    ],
