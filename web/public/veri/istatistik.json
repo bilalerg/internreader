@@ -1,24 +1,24 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-08T05:28:23.422071+03:00",
+ "guncelleme": "2026-12-08T21:54:51.810402+03:00",
  "takip_edilen_firma": 3423,
  "taranan_firma": 1007,
  "firma_faaliyeti": {
-  "faal": 180,
-  "belirsiz": 3240,
+  "faal": 182,
+  "belirsiz": 3238,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 9483,
- "ogrenci_ilani": 34,
+ "aktif_ilan": 9856,
+ "ogrenci_ilani": 32,
  "sehirler": {
-  "uzaktan": 1426,
-  "istanbul": 787,
-  "ankara": 190,
+  "uzaktan": 1435,
+  "istanbul": 792,
+  "ankara": 191,
   "izmir": 83,
   "kocaeli": 71,
   "bursa": 65,
   "adana": 62,
-  "antalya": 55,
+  "antalya": 56,
   "tekirdag": 53,
   "kayseri": 52,
   "gaziantep": 51,
@@ -220,32 +220,32 @@
   }
  ],
  "huni": {
-  "aktif": 9483,
-  "konum_disi": 6511,
+  "aktif": 9856,
+  "konum_disi": 6867,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1527,
-   "deneyimli": 1026,
-   "junior": 154,
-   "staj": 146,
+   "belirsiz": 1544,
+   "deneyimli": 1027,
+   "junior": 152,
+   "staj": 147,
    "yari_zamanli": 59,
    "yeni_mezun": 40,
    "uzun_donem_staj": 20
   },
   "rol": {
-   "teknik_degil": 1763,
-   "yazilim": 574,
+   "teknik_degil": 1773,
+   "yazilim": 578,
    "diger_teknik": 482,
-   "yapay_zeka": 81,
-   "veri": 72
+   "yapay_zeka": 83,
+   "veri": 73
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 62,
-   "yayinda": 34,
+   "basvuru_dogrulanamadi": 65,
+   "yayinda": 32,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 270,
+  "belirsiz_seviye_hedef_rol": 276,
   "ogrenci_seviye_diger_teknik": 82,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
@@ -253,6 +253,7 @@
    "Lotus AI Yapay Zeka ve Bilişim Çözümleri A.Ş.: Java Spring Developer",
    "VERİ-SİS VERİ VE İLETİŞİM SİSTEMLERİ SAN.VE TİC.AŞ: Front End Developer",
    "KARTACA BİLİŞİM A.Ş.: Veri Mühendisi",
+   "Pragmatike: Research Engineer, Simulation (Pacific Time)",
    "LOTEC ArGe Yazılım Donanım İthalat İhracat Danışmanlık Teknoloji Savunma ve Tic. A.Ş: Full Stack Uygulama Geliştirici",
    "Teltonika: Network Software Engineer",
    "ENHENCER YAZILIM A.Ş: Full Stack Developer",
@@ -266,8 +267,7 @@
    "Kariyer Radarı: Sistem Mühendisi – Bulut Platform Teknolojileri",
    "ESEN: Software Design Engineer",
    "MAGLAB OYUN TEKNOLOJİLERİ BİLİŞİM YAZILIM TASARIM YAYINCILIK TİCARET ANONİM ŞİRKETİ: Game Developer, On-Site Ankara · Full Time",
-   "SİMOFUN OYUN TEKNOLOJİLERİ ANONİM ŞİRKETİ: Unity Oyun Geliştiricisi",
-   "Pragmatike: Research Engineer, Privacy and Anonymization (Pacific Time)"
+   "SİMOFUN OYUN TEKNOLOJİLERİ ANONİM ŞİRKETİ: Unity Oyun Geliştiricisi"
   ],
   "ornek_diger_teknik": [
    "Loom Games: Early Talent (All Teams)",

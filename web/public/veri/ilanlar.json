@@ -1,52 +1,8 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-08T05:28:23.422071+03:00",
- "sayi": 34,
+ "guncelleme": "2026-12-08T21:54:51.810402+03:00",
+ "sayi": 32,
  "ilanlar": [
-  {
-   "kimlik": "332819ec716c95ab",
-   "firma": "Good Job Games",
-   "baslik": "Junior Game Developer",
-   "url": "https://tr.jooble.org/away/-8626565304074494142?p=1&pos=1&rgn=0&cid=215&ckey=junior+developer&jobAge=17&relb=70&brelb=10&scr=3993.3306000000002&bscr=570.4758&aq=7078115466137237233&elckey=3773290251009474298",
-   "konum": "İstanbul, Fatih",
-   "kaynak": "jooble",
-   "yayin_tarihi": "2026-12-05",
-   "ilk_gorulme": "2026-12-05T15:58:46.917869+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "henuz_kontrol_edilmedi",
-    "kontrol_zamani": null,
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "junior",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "Mobil oyuncular için yeni özellikler tasarlayıp geliştirmek ve mevcut oyunları bakımını yapıp optimize etmek. Diğer geliştiricilerle yakın çalışma ve oyun tasarımına katkı beklenmektedir.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": null,
-    "calisma_modeli": "belirsiz",
-    "ucretli": "belirsiz",
-    "teknolojiler": []
-   },
-   "alanlar": [
-    "yazilim",
-    "oyun"
-   ],
-   "calisma_modeli": "belirsiz",
-   "girisim": true,
-   "yayin": "2026-12-05",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Junior",
-   "firma_gorunen": "Good Job Games",
-   "sehirler": [
-    "istanbul"
-   ],
-   "uzaktan": false
-  },
   {
    "kimlik": "cff852083b00afa8",
    "firma": "Sezzle (Türkiye, uzaktan)",
@@ -336,85 +292,52 @@
    "uzaktan": true
   },
   {
-   "kimlik": "af543087dc8434d0",
-   "firma": "Canonical",
-   "baslik": "Junior Ubuntu Software Engineer",
-   "url": "https://tr.jooble.org/desc/-4731656616552927989?ckey=software+engineering+intern&rgn=0&pos=23&elckey=8881404904352422939&p=1&aq=-281924638670785819&cid=215&jobAge=17&relb=100&brelb=100&bscr=4707.7334&scr=4707.7334",
-   "konum": "Evden çalışmak",
-   "kaynak": "jooble",
-   "yayin_tarihi": "2026-12-05",
-   "ilk_gorulme": "2026-12-05T15:58:46.917869+00:00",
+   "kimlik": "dd527a15897e1d1d",
+   "firma": "Dfdsturkey",
+   "baslik": "Android Developer Intern",
+   "url": "https://dfdsturkey.teamtailor.com/jobs/8852666-android-developer-intern",
+   "konum": "Ataşehir​, İstanbul, Nidakule Ataşehir, 34746, Ataşehir, Turkiye, Careers in technology (hibrit)",
+   "kaynak": "teamtailor",
+   "yayin_tarihi": "2026-12-08",
+   "ilk_gorulme": "2026-12-08T18:46:55.050133+00:00",
    "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "henuz_kontrol_edilmedi",
+    "durum": "acik",
+    "neden": "ats_acik_ilan_listesinde",
     "kontrol_zamani": null,
-    "acik_dogrulama_zamani": null,
+    "acik_dogrulama_zamani": "2026-12-08T18:46:55.050133+00:00",
     "bayat": false
    },
-   "seviye": "junior",
+   "seviye": "staj",
    "rol": "yazilim",
-   "yapay_zeka": "yok",
+   "yapay_zeka": "arti",
    "ayrinti": {
-    "ozet": "",
+    "ozet": "Android Developer stajı: mobil ekipte gerçek uygulama özellikleri geliştirilecek, Kotlin ve Jetpack Compose kullanılacak, kod incelemeleri ve AI destekli geliştirme araçları öğrenilecek. Süre 6 ay, haftada en az 3 gün.",
     "son_basvuru": null,
     "ilan_tarihi": null,
-    "hedef": null,
+    "hedef": "3. veya 4. sınıf Bilgisayar Mühendisliği, Yazılım Mühendisliği veya ilgili bölüm öğrencileri",
     "calisma_modeli": "belirsiz",
     "ucretli": "belirsiz",
-    "teknolojiler": []
+    "teknolojiler": [
+     "Kotlin",
+     "Jetpack Compose",
+     "Retrofit",
+     "Room",
+     "Android Navigation"
+    ]
    },
    "alanlar": [
     "yazilim"
    ],
-   "calisma_modeli": "belirsiz",
+   "calisma_modeli": "hibrit",
    "girisim": false,
-   "yayin": "2026-12-05",
+   "yayin": "2026-12-08",
    "surekli_acik": false,
    "ilan_turu": "is",
-   "seviye_etiketi": "Junior",
-   "firma_gorunen": "Canonical",
-   "sehirler": [],
-   "uzaktan": false
-  },
-  {
-   "kimlik": "fdc8398c5d8e8949",
-   "firma": "Canonical",
-   "baslik": "Junior Linux Kernel Engineer - Ubuntu",
-   "url": "https://tr.jooble.org/desc/110159225368132606?ckey=junior+software+developer&rgn=0&pos=6&elckey=-1799721161163108092&p=1&aq=7963364482336651082&cid=215&jobAge=65&relb=100&brelb=100&bscr=3421.8162&scr=3421.8161999999998",
-   "konum": "Evden çalışmak",
-   "kaynak": "jooble",
-   "yayin_tarihi": "2026-12-03",
-   "ilk_gorulme": "2026-12-05T15:58:46.917869+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "henuz_kontrol_edilmedi",
-    "kontrol_zamani": null,
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "junior",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": null,
-    "calisma_modeli": "belirsiz",
-    "ucretli": "belirsiz",
-    "teknolojiler": []
-   },
-   "alanlar": [
-    "yazilim"
+   "seviye_etiketi": "Staj",
+   "firma_gorunen": "Dfdsturkey",
+   "sehirler": [
+    "istanbul"
    ],
-   "calisma_modeli": "belirsiz",
-   "girisim": false,
-   "yayin": "2026-12-03",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Junior",
-   "firma_gorunen": "Canonical",
-   "sehirler": [],
    "uzaktan": false
   },
   {
