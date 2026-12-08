@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-08T21:54:51.810402+03:00",
+ "guncelleme": "2026-12-08T22:18:03.934490+03:00",
  "takip_edilen_firma": 3423,
  "taranan_firma": 1007,
  "firma_faaliyeti": {
@@ -8,15 +8,15 @@
   "belirsiz": 3238,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 9856,
- "ogrenci_ilani": 32,
+ "aktif_ilan": 9367,
+ "ogrenci_ilani": 37,
  "sehirler": {
-  "uzaktan": 1435,
-  "istanbul": 792,
-  "ankara": 191,
+  "uzaktan": 1413,
+  "istanbul": 791,
+  "ankara": 194,
   "izmir": 83,
-  "kocaeli": 71,
-  "bursa": 65,
+  "kocaeli": 70,
+  "bursa": 64,
   "adana": 62,
   "antalya": 56,
   "tekirdag": 53,
@@ -99,14 +99,6 @@
    "uygun": true
   },
   {
-   "baslik": "Research Engineer, Synthetic Data (Pacific Time)",
-   "firma": "Pragmatike",
-   "seviye": "junior",
-   "rol": "yapay_zeka",
-   "gerekce": "Sentetik veri araştırması, öğrenme potansiyeli yıldan önemli",
-   "uygun": true
-  },
-  {
    "baslik": "Junior Veri Bilimci",
    "firma": "Skillbourg",
    "seviye": "junior",
@@ -136,6 +128,14 @@
    "seviye": "yari_zamanli",
    "rol": "veri",
    "gerekce": "Yarı zamanlı veri bilimci, canlı proje tercihi",
+   "uygun": true
+  },
+  {
+   "baslik": "Software Development Intern",
+   "firma": "Werover",
+   "seviye": "staj",
+   "rol": "yazilim",
+   "gerekce": "Yazılım geliştirme stajı",
    "uygun": true
   },
   {
@@ -211,42 +211,42 @@
    "uygun": false
   },
   {
-   "baslik": "Software Architect",
-   "firma": "Roofstacks",
+   "baslik": "Principal Software Engineer- Observability",
+   "firma": "Hubspot",
    "seviye": "deneyimli",
    "rol": "yazilim",
-   "gerekce": "Yazılım mimarı, en az 10 yıl deneyim",
+   "gerekce": "Principal unvanı, gözlemlenebilirlik yazılım geliştirme",
    "uygun": false
   }
  ],
  "huni": {
-  "aktif": 9856,
-  "konum_disi": 6867,
+  "aktif": 9367,
+  "konum_disi": 6397,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1544,
-   "deneyimli": 1027,
-   "junior": 152,
-   "staj": 147,
-   "yari_zamanli": 59,
-   "yeni_mezun": 40,
+   "belirsiz": 1531,
+   "deneyimli": 1016,
+   "junior": 155,
+   "staj": 145,
+   "yari_zamanli": 57,
+   "yeni_mezun": 46,
    "uzun_donem_staj": 20
   },
   "rol": {
-   "teknik_degil": 1773,
-   "yazilim": 578,
-   "diger_teknik": 482,
-   "yapay_zeka": 83,
-   "veri": 73
+   "teknik_degil": 1751,
+   "yazilim": 588,
+   "diger_teknik": 481,
+   "yapay_zeka": 78,
+   "veri": 72
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 65,
-   "yayinda": 32,
+   "basvuru_dogrulanamadi": 63,
+   "yayinda": 38,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 276,
-  "ogrenci_seviye_diger_teknik": 82,
+  "belirsiz_seviye_hedef_rol": 272,
+  "ogrenci_seviye_diger_teknik": 80,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -281,7 +281,6 @@
    "Information Technology: Long Term IT Intern, AI & Power Platform",
    "Analog Devices: RF Design Engineering Summer Intern",
    "Siemens: Part Time Working Student (Project Engineer)",
-   "Siemens: Part Time Working Student (Production Method Engineering)",
    "Analog Devices: Associate Engineer, RF Design Engineering",
    "Magnum ICC TR MSO/SU: Production Intern",
    "DEMSAY ELEKTRONİK San. ve Tic. A.Ş: Ar-Ge Merkezi Staj Programı",
@@ -289,7 +288,8 @@
    "Analog Devices: RF Design Engineering Intern",
    "Kariyer Radarı: IT Helpdesk Specialist",
    "Valven: New Graduate Program",
-   "Triomobil: Long Term Hardware R&D Intern"
+   "Triomobil: Long Term Hardware R&D Intern",
+   "Kariyer Radarı: IT Support Specialist"
   ]
  }
 }
