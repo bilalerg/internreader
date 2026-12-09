@@ -1,22 +1,22 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-08T22:18:03.934490+03:00",
+ "guncelleme": "2026-12-10T01:08:15.607930+03:00",
  "takip_edilen_firma": 3423,
  "taranan_firma": 1007,
  "firma_faaliyeti": {
-  "faal": 182,
-  "belirsiz": 3238,
+  "faal": 181,
+  "belirsiz": 3239,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 9367,
- "ogrenci_ilani": 37,
+ "aktif_ilan": 9816,
+ "ogrenci_ilani": 36,
  "sehirler": {
-  "uzaktan": 1413,
-  "istanbul": 791,
-  "ankara": 194,
+  "uzaktan": 1434,
+  "istanbul": 794,
+  "ankara": 196,
   "izmir": 83,
-  "kocaeli": 70,
-  "bursa": 64,
+  "kocaeli": 69,
+  "bursa": 66,
   "adana": 62,
   "antalya": 56,
   "tekirdag": 53,
@@ -220,39 +220,40 @@
   }
  ],
  "huni": {
-  "aktif": 9367,
-  "konum_disi": 6397,
+  "aktif": 9816,
+  "konum_disi": 6814,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1531,
-   "deneyimli": 1016,
-   "junior": 155,
-   "staj": 145,
-   "yari_zamanli": 57,
-   "yeni_mezun": 46,
+   "belirsiz": 1557,
+   "deneyimli": 1026,
+   "junior": 154,
+   "staj": 147,
+   "yari_zamanli": 58,
+   "yeni_mezun": 40,
    "uzun_donem_staj": 20
   },
   "rol": {
-   "teknik_degil": 1751,
-   "yazilim": 588,
-   "diger_teknik": 481,
-   "yapay_zeka": 78,
-   "veri": 72
+   "teknik_degil": 1770,
+   "yazilim": 590,
+   "diger_teknik": 488,
+   "yapay_zeka": 80,
+   "veri": 74
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 63,
-   "yayinda": 38,
+   "basvuru_dogrulanamadi": 62,
+   "yayinda": 36,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 272,
-  "ogrenci_seviye_diger_teknik": 80,
+  "belirsiz_seviye_hedef_rol": 281,
+  "ogrenci_seviye_diger_teknik": 75,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
    "Lotus AI Yapay Zeka ve Bilişim Çözümleri A.Ş.: Java Spring Developer",
    "VERİ-SİS VERİ VE İLETİŞİM SİSTEMLERİ SAN.VE TİC.AŞ: Front End Developer",
    "KARTACA BİLİŞİM A.Ş.: Veri Mühendisi",
+   "Vertigo Games: AI Engineer",
    "Pragmatike: Research Engineer, Simulation (Pacific Time)",
    "LOTEC ArGe Yazılım Donanım İthalat İhracat Danışmanlık Teknoloji Savunma ve Tic. A.Ş: Full Stack Uygulama Geliştirici",
    "Teltonika: Network Software Engineer",
@@ -264,7 +265,6 @@
    "Lucida AI: Flutter Developer(Fullstack)",
    "Valven: Linux System Engineer",
    "MULTİGOO BİLİŞİM ANONİM ŞİRKETİ: Frontend (React) Developer",
-   "Kariyer Radarı: Sistem Mühendisi – Bulut Platform Teknolojileri",
    "ESEN: Software Design Engineer",
    "MAGLAB OYUN TEKNOLOJİLERİ BİLİŞİM YAZILIM TASARIM YAYINCILIK TİCARET ANONİM ŞİRKETİ: Game Developer, On-Site Ankara · Full Time",
    "SİMOFUN OYUN TEKNOLOJİLERİ ANONİM ŞİRKETİ: Unity Oyun Geliştiricisi"
@@ -285,11 +285,11 @@
    "Magnum ICC TR MSO/SU: Production Intern",
    "DEMSAY ELEKTRONİK San. ve Tic. A.Ş: Ar-Ge Merkezi Staj Programı",
    "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
+   "Kariyer Radarı: IT Application Operation Engineer",
    "Analog Devices: RF Design Engineering Intern",
    "Kariyer Radarı: IT Helpdesk Specialist",
    "Valven: New Graduate Program",
-   "Triomobil: Long Term Hardware R&D Intern",
-   "Kariyer Radarı: IT Support Specialist"
+   "Triomobil: Long Term Hardware R&D Intern"
   ]
  }
 }
