@@ -1,23 +1,23 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-10T01:08:15.607930+03:00",
+ "guncelleme": "2026-12-11T02:14:32.790147+03:00",
  "takip_edilen_firma": 3423,
  "taranan_firma": 1007,
  "firma_faaliyeti": {
-  "faal": 181,
-  "belirsiz": 3239,
+  "faal": 179,
+  "belirsiz": 3241,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 9816,
+ "aktif_ilan": 9791,
  "ogrenci_ilani": 36,
  "sehirler": {
-  "uzaktan": 1434,
-  "istanbul": 794,
+  "uzaktan": 1415,
+  "istanbul": 781,
   "ankara": 196,
   "izmir": 83,
   "kocaeli": 69,
   "bursa": 66,
-  "adana": 62,
+  "adana": 63,
   "antalya": 56,
   "tekirdag": 53,
   "kayseri": 52,
@@ -220,24 +220,24 @@
   }
  ],
  "huni": {
-  "aktif": 9816,
-  "konum_disi": 6814,
+  "aktif": 9791,
+  "konum_disi": 6823,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1557,
-   "deneyimli": 1026,
-   "junior": 154,
-   "staj": 147,
-   "yari_zamanli": 58,
+   "belirsiz": 1544,
+   "deneyimli": 1009,
+   "junior": 153,
+   "staj": 145,
+   "yari_zamanli": 57,
    "yeni_mezun": 40,
    "uzun_donem_staj": 20
   },
   "rol": {
-   "teknik_degil": 1770,
-   "yazilim": 590,
-   "diger_teknik": 488,
-   "yapay_zeka": 80,
-   "veri": 74
+   "teknik_degil": 1742,
+   "yazilim": 589,
+   "diger_teknik": 487,
+   "yapay_zeka": 78,
+   "veri": 72
   },
   "ogrenciye_uygun": {
    "basvuru_dogrulanamadi": 62,
@@ -245,7 +245,7 @@
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 281,
+  "belirsiz_seviye_hedef_rol": 277,
   "ogrenci_seviye_diger_teknik": 75,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
