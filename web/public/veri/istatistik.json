@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-11T02:14:32.790147+03:00",
+ "guncelleme": "2026-12-11T03:04:05.132465+03:00",
  "takip_edilen_firma": 3423,
  "taranan_firma": 1007,
  "firma_faaliyeti": {
@@ -8,16 +8,16 @@
   "belirsiz": 3241,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 9791,
- "ogrenci_ilani": 36,
+ "aktif_ilan": 9204,
+ "ogrenci_ilani": 32,
  "sehirler": {
-  "uzaktan": 1415,
-  "istanbul": 781,
-  "ankara": 196,
-  "izmir": 83,
-  "kocaeli": 69,
-  "bursa": 66,
-  "adana": 63,
+  "uzaktan": 1374,
+  "istanbul": 760,
+  "ankara": 191,
+  "izmir": 82,
+  "kocaeli": 67,
+  "bursa": 64,
+  "adana": 60,
   "antalya": 56,
   "tekirdag": 53,
   "kayseri": 52,
@@ -220,33 +220,33 @@
   }
  ],
  "huni": {
-  "aktif": 9791,
-  "konum_disi": 6823,
+  "aktif": 9204,
+  "konum_disi": 6328,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1544,
-   "deneyimli": 1009,
-   "junior": 153,
-   "staj": 145,
-   "yari_zamanli": 57,
-   "yeni_mezun": 40,
-   "uzun_donem_staj": 20
+   "belirsiz": 1517,
+   "deneyimli": 968,
+   "junior": 148,
+   "staj": 137,
+   "yari_zamanli": 56,
+   "yeni_mezun": 31,
+   "uzun_donem_staj": 19
   },
   "rol": {
-   "teknik_degil": 1742,
-   "yazilim": 589,
-   "diger_teknik": 487,
-   "yapay_zeka": 78,
-   "veri": 72
+   "teknik_degil": 1687,
+   "yazilim": 572,
+   "diger_teknik": 474,
+   "yapay_zeka": 77,
+   "veri": 66
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 62,
-   "yayinda": 36,
+   "basvuru_dogrulanamadi": 60,
+   "yayinda": 32,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 277,
-  "ogrenci_seviye_diger_teknik": 75,
+  "belirsiz_seviye_hedef_rol": 267,
+  "ogrenci_seviye_diger_teknik": 68,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -255,7 +255,6 @@
    "KARTACA BİLİŞİM A.Ş.: Veri Mühendisi",
    "Vertigo Games: AI Engineer",
    "Pragmatike: Research Engineer, Simulation (Pacific Time)",
-   "LOTEC ArGe Yazılım Donanım İthalat İhracat Danışmanlık Teknoloji Savunma ve Tic. A.Ş: Full Stack Uygulama Geliştirici",
    "Teltonika: Network Software Engineer",
    "ENHENCER YAZILIM A.Ş: Full Stack Developer",
    "C-Prot: Database Administrator",
@@ -267,29 +266,30 @@
    "MULTİGOO BİLİŞİM ANONİM ŞİRKETİ: Frontend (React) Developer",
    "ESEN: Software Design Engineer",
    "MAGLAB OYUN TEKNOLOJİLERİ BİLİŞİM YAZILIM TASARIM YAYINCILIK TİCARET ANONİM ŞİRKETİ: Game Developer, On-Site Ankara · Full Time",
-   "SİMOFUN OYUN TEKNOLOJİLERİ ANONİM ŞİRKETİ: Unity Oyun Geliştiricisi"
+   "SİMOFUN OYUN TEKNOLOJİLERİ ANONİM ŞİRKETİ: Unity Oyun Geliştiricisi",
+   "Pragmatike: Research Engineer, Privacy and Anonymization (Pacific Time)"
   ],
   "ornek_diger_teknik": [
    "Loom Games: Early Talent (All Teams)",
    "Oakslab: Junior Finance Specialist (Part-time)",
-   "Opsin Elektro Optik: Aday Mühendis Programı",
-   "Opsin Elektro Optik: Staj Programı",
-   "Kariyer Radarı: Network Security Specialist",
    "BİLGİKURUMSAL YAZILIM TEKNOLOJİLERİ A.Ş.: Stajyer",
    "RENA MEKATRONİK SİSTEMLERİ SAN. VE TİC. LTD.ŞTİ: Stajyer Mühendis (Tüm Bölümler)",
    "Siemens: Part-Time Working Student – Talents with Disabilities",
    "Information Technology: Long Term IT Intern, AI & Power Platform",
    "Analog Devices: RF Design Engineering Summer Intern",
-   "Siemens: Part Time Working Student (Project Engineer)",
    "Analog Devices: Associate Engineer, RF Design Engineering",
    "Magnum ICC TR MSO/SU: Production Intern",
    "DEMSAY ELEKTRONİK San. ve Tic. A.Ş: Ar-Ge Merkezi Staj Programı",
    "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
    "Kariyer Radarı: IT Application Operation Engineer",
    "Analog Devices: RF Design Engineering Intern",
-   "Kariyer Radarı: IT Helpdesk Specialist",
    "Valven: New Graduate Program",
-   "Triomobil: Long Term Hardware R&D Intern"
+   "Triomobil: Long Term Hardware R&D Intern",
+   "TÜBİTAK SAGE: Bursiyer",
+   "SEMRUG BİLİŞİM TEKNOLOJİ YAZILIM VE DANIŞMANLIK TİCARET LİMİTED ŞİRKETİ: Mekanik Tasarım Makine Mühendisliği - Uzun Dönem Stajyer",
+   "Analog Devices: Associate Designer, Layout",
+   "Analog Devices: Analog/Mixed Signal Engineering Intern",
+   "KoçSistem: KoçSistem Level Up"
   ]
  }
 }
