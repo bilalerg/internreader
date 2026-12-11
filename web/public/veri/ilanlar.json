@@ -1,7 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-11T03:04:05.132465+03:00",
- "sayi": 32,
+ "guncelleme": "2026-12-11T18:30:59.509233+03:00",
+ "sayi": 33,
  "ilanlar": [
   {
    "kimlik": "cff852083b00afa8",
@@ -823,6 +823,56 @@
    "firma_gorunen": "Sezzle",
    "sehirler": [],
    "uzaktan": true
+  },
+  {
+   "kimlik": "b22e254a68552828",
+   "firma": "Siemens",
+   "baslik": "Part-Time Working Student (Software Engineer)",
+   "url": "https://jobs.siemens.com/externaljobs/JobDetail/Part-Time-Working-Student-Software-Engineer/528487",
+   "konum": "Kocaeli, Kocaeli, Türkiye (Hibrit)",
+   "kaynak": "avature",
+   "yayin_tarihi": "2026-11-09",
+   "ilk_gorulme": "2026-12-11T15:24:38.380092+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ats_acik_ilan_listesinde",
+    "kontrol_zamani": null,
+    "acik_dogrulama_zamani": "2026-12-11T15:24:38.380092+00:00",
+    "bayat": false
+   },
+   "seviye": "yari_zamanli",
+   "rol": "yazilim",
+   "yapay_zeka": "arti",
+   "ayrinti": {
+    "ozet": "Siemens SI EA biriminde part-time çalışan öğrenci olarak yazılım ve otomasyon araçları geliştirme, web uygulamaları, API ve veritabanı entegrasyonları, yapay zekâ tabanlı çözümlere katkı verme işi.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "3. sınıf ve üzeri lisans öğrencileri veya mühendislik alanında yüksek lisans öğrencileri",
+    "calisma_modeli": "hibrit",
+    "ucretli": "belirsiz",
+    "teknolojiler": [
+     "Python",
+     "JavaScript",
+     "TypeScript",
+     "React",
+     "SQL",
+     "MySQL"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "hibrit",
+   "girisim": false,
+   "yayin": "2026-11-09",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Yarı zamanlı",
+   "firma_gorunen": "Siemens",
+   "sehirler": [
+    "kocaeli"
+   ],
+   "uzaktan": false
   },
   {
    "kimlik": "a1071dad2b5da606",
