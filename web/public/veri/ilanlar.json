@@ -1,7 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-11T18:30:59.509233+03:00",
- "sayi": 33,
+ "guncelleme": "2026-12-12T03:08:59.546433+03:00",
+ "sayi": 38,
  "ilanlar": [
   {
    "kimlik": "cff852083b00afa8",
@@ -15,8 +15,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -63,8 +63,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -111,8 +111,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -159,8 +159,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -207,8 +207,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -255,8 +255,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -292,6 +292,95 @@
    "uzaktan": true
   },
   {
+   "kimlik": "9d27eb1a3173685a",
+   "firma": "Kariyer Radarı",
+   "baslik": "Backend Developer (Golang)",
+   "url": "https://kariyerradari.com/listing/ec91c65a-3675-4bd9-a492-f27efacb03a4",
+   "konum": "İzmir",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "2026-12-10",
+   "ilk_gorulme": "2026-12-11T23:59:44.872162+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "Junior (0-2 yıl deneyimli) adaylar",
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": [
+     "Golang"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-12-10",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
+   "sehirler": [
+    "izmir"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "7dc201c6072744d6",
+   "firma": "Kariyer Radarı",
+   "baslik": "Elementary Change Team Member-Data Analyst",
+   "url": "https://kariyerradari.com/listing/3f68fa0b-d3db-4baa-9d80-9fdbc05e36d4",
+   "konum": "İstanbul",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "2026-12-10",
+   "ilk_gorulme": "2026-12-11T23:59:44.872162+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "veri",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Allianz İstanbul'da ofiste çalışılacak tam zamanlı Data Analyst pozisyonu; deneyim seviyesi junior (0-2 yıl).",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": null,
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim",
+    "veri"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-12-10",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
    "kimlik": "95c1ecddd91ea71b",
    "firma": "Kariyer Radarı",
    "baslik": "Data Analyst",
@@ -303,8 +392,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -347,8 +436,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -380,49 +469,88 @@
    "uzaktan": false
   },
   {
-   "kimlik": "dd527a15897e1d1d",
-   "firma": "Dfdsturkey",
-   "baslik": "Android Developer Intern",
-   "url": "https://dfdsturkey.teamtailor.com/jobs/8852666-android-developer-intern",
-   "konum": "Ataşehir​, İstanbul, Nidakule Ataşehir, 34746, Ataşehir, Turkiye, Careers in technology (hibrit)",
-   "kaynak": "teamtailor",
+   "kimlik": "c59d6e44dda13f25",
+   "firma": "Kariyer Radarı",
+   "baslik": "AI-Native Software Developer",
+   "url": "https://kariyerradari.com/listing/4c8c101f-e424-4245-8d20-e1d5ccb89f01",
+   "konum": "İstanbul",
+   "kaynak": "kariyer_sayfasi",
    "yayin_tarihi": "2026-12-08",
-   "ilk_gorulme": "2026-12-08T18:46:55.050133+00:00",
+   "ilk_gorulme": "2026-12-11T23:59:44.872162+00:00",
    "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "tek_ilan_basligi_dogrulanamadi",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-08T19:04:35.069807+00:00",
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
-   "seviye": "staj",
+   "seviye": "junior",
    "rol": "yazilim",
    "yapay_zeka": "arti",
    "ayrinti": {
-    "ozet": "Android Developer stajı: mobil ekipte gerçek uygulama özellikleri geliştirilecek, Kotlin ve Jetpack Compose kullanılacak, kod incelemeleri ve AI destekli geliştirme araçları öğrenilecek. Süre 6 ay, haftada en az 3 gün.",
+    "ozet": "",
     "son_basvuru": null,
     "ilan_tarihi": null,
-    "hedef": "3. veya 4. sınıf Bilgisayar Mühendisliği, Yazılım Mühendisliği veya ilgili bölüm öğrencileri",
-    "calisma_modeli": "belirsiz",
+    "hedef": "Junior (0-2 yıl deneyimli) adaylar",
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-12-08",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "4e64540d3d4225a0",
+   "firma": "Kariyer Radarı",
+   "baslik": "Java Full Stack Developer",
+   "url": "https://kariyerradari.com/listing/78a50061-5159-42b3-8dc9-7ddf3427ecb4",
+   "konum": "İstanbul",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "2026-12-08",
+   "ilk_gorulme": "2026-12-11T23:59:44.872162+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Java ile fullstack geliştirme yapılacak tam zamanlı bir pozisyon. İstanbul'da ofiste çalışılacak, junior (0-2 yıl deneyim) adaylar aranıyor.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "0-2 yıl deneyimli junior adaylar",
+    "calisma_modeli": "ofis",
     "ucretli": "belirsiz",
     "teknolojiler": [
-     "Kotlin",
-     "Jetpack Compose",
-     "Retrofit",
-     "Room",
-     "Android Navigation"
+     "Java"
     ]
    },
    "alanlar": [
     "yazilim"
    ],
-   "calisma_modeli": "hibrit",
+   "calisma_modeli": "yerinde",
    "girisim": false,
    "yayin": "2026-12-08",
    "surekli_acik": false,
    "ilan_turu": "is",
-   "seviye_etiketi": "Staj",
-   "firma_gorunen": "Dfdsturkey",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
    "sehirler": [
     "istanbul"
    ],
@@ -440,8 +568,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -483,8 +611,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -526,8 +654,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -559,6 +687,95 @@
    "uzaktan": false
   },
   {
+   "kimlik": "138985e101415d7b",
+   "firma": "Kariyer Radarı",
+   "baslik": "Backend & AI Engineer (AWS)",
+   "url": "https://kariyerradari.com/listing/55ef54bf-9183-42e7-945b-e47764b5679d",
+   "konum": "İstanbul",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "2026-12-05",
+   "ilk_gorulme": "2026-12-11T23:59:44.872162+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "ozunde",
+   "ayrinti": {
+    "ozet": "",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "0-2 yıl deneyimli junior adaylar",
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": [
+     "AWS"
+    ]
+   },
+   "alanlar": [
+    "yazilim",
+    "yapay_zeka"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-12-05",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "2f2b358a426ec03c",
+   "firma": "Kariyer Radarı",
+   "baslik": ".NET Full Stack Developer",
+   "url": "https://kariyerradari.com/listing/399b46c0-498e-4c56-b5b3-fffb2f2198c9",
+   "konum": "Türkiye",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "2026-12-04",
+   "ilk_gorulme": "2026-12-11T23:59:44.872162+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Tam zamanlı, ofiste çalışılacak full stack .NET geliştirici pozisyonu. Junior seviyede (0-2 yıl deneyim) aday aranıyor.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "Junior (0-2 yıl deneyimli) adaylar",
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": [
+     ".NET"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-12-04",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
+   "sehirler": [],
+   "uzaktan": false
+  },
+  {
    "kimlik": "32faebb7c7b1b423",
    "firma": "Kariyer Radarı",
    "baslik": "Fullstack .Net Developer",
@@ -570,8 +787,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -615,8 +832,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -658,8 +875,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -701,8 +918,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -744,8 +961,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "yeni_mezun",
@@ -787,8 +1004,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -834,10 +1051,10 @@
    "yayin_tarihi": "2026-11-09",
    "ilk_gorulme": "2026-12-11T15:24:38.380092+00:00",
    "dogrulama": {
-    "durum": "acik",
-    "neden": "ats_acik_ilan_listesinde",
-    "kontrol_zamani": null,
-    "acik_dogrulama_zamani": "2026-12-11T15:24:38.380092+00:00",
+    "durum": "belirsiz",
+    "neden": "baska_sayfaya_yonlendi",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-11T23:59:44.872162+00:00",
     "bayat": false
    },
    "seviye": "yari_zamanli",
@@ -886,8 +1103,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -936,8 +1153,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -984,8 +1201,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1032,8 +1249,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1080,8 +1297,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1128,8 +1345,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1176,8 +1393,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1224,8 +1441,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1271,8 +1488,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1319,8 +1536,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1357,15 +1574,15 @@
    "firma": "Curiosity Tech",
    "baslik": "AI Developer Stajyeri",
    "url": "https://curiosity.tech/tr/careers/apply?title=AI+Developer+Stajyeri&type=internship&workType=hybrid",
-   "konum": "Vadistanbul / İstanbul",
+   "konum": "Vadistanbul / İstanbul · Hibrit",
    "kaynak": "kariyer_sayfasi",
    "yayin_tarihi": "",
    "ilk_gorulme": "2026-11-01T13:47:11.926314+00:00",
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1401,15 +1618,15 @@
    "firma": "Curiosity Tech",
    "baslik": "AI Engineer Stajyeri",
    "url": "https://curiosity.tech/tr/careers/apply?title=AI+Engineer+Stajyeri&type=internship&workType=hybrid",
-   "konum": "Vadistanbul / İstanbul",
+   "konum": "Vadistanbul / İstanbul · Hibrit",
    "kaynak": "kariyer_sayfasi",
    "yayin_tarihi": "",
    "ilk_gorulme": "2026-11-01T13:47:11.926314+00:00",
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1445,15 +1662,15 @@
    "firma": "Curiosity Tech",
    "baslik": "UI/UX Developer Stajyeri",
    "url": "https://curiosity.tech/tr/careers/apply?title=UI%2FUX+Developer+Stajyeri&type=internship&workType=hybrid",
-   "konum": "Vadistanbul / İstanbul",
+   "konum": "Vadistanbul / İstanbul · Hibrit",
    "kaynak": "kariyer_sayfasi",
    "yayin_tarihi": "",
    "ilk_gorulme": "2026-11-01T13:47:11.926314+00:00",
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1488,15 +1705,15 @@
    "firma": "Curiosity Tech",
    "baslik": "Veri Analisti Stajyeri",
    "url": "https://curiosity.tech/tr/careers/apply?title=Veri+Analisti+Stajyeri&type=internship&workType=hybrid",
-   "konum": "Vadistanbul / İstanbul",
+   "konum": "Vadistanbul / İstanbul · Hibrit",
    "kaynak": "kariyer_sayfasi",
    "yayin_tarihi": "",
    "ilk_gorulme": "2026-11-01T13:47:11.926314+00:00",
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-11T00:03:43.990772+00:00",
-    "acik_dogrulama_zamani": "2026-12-11T00:03:43.990772+00:00",
+    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
     "bayat": false
    },
    "seviye": "staj",

@@ -1,24 +1,24 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-11T18:30:59.509233+03:00",
+ "guncelleme": "2026-12-12T03:08:59.546433+03:00",
  "takip_edilen_firma": 3423,
  "taranan_firma": 1007,
  "firma_faaliyeti": {
-  "faal": 179,
-  "belirsiz": 3241,
+  "faal": 178,
+  "belirsiz": 3242,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 9823,
- "ogrenci_ilani": 33,
+ "aktif_ilan": 9421,
+ "ogrenci_ilani": 38,
  "sehirler": {
-  "uzaktan": 1384,
-  "istanbul": 765,
-  "ankara": 191,
-  "izmir": 82,
-  "kocaeli": 68,
+  "uzaktan": 1376,
+  "istanbul": 773,
+  "ankara": 195,
+  "izmir": 84,
+  "kocaeli": 66,
   "bursa": 64,
   "adana": 60,
-  "antalya": 56,
+  "antalya": 55,
   "tekirdag": 53,
   "kayseri": 52,
   "gaziantep": 51,
@@ -211,42 +211,42 @@
    "uygun": false
   },
   {
-   "baslik": "Principal Software Engineer- Observability",
-   "firma": "Hubspot",
+   "baslik": "Software Architect",
+   "firma": "Roofstacks",
    "seviye": "deneyimli",
    "rol": "yazilim",
-   "gerekce": "Principal unvanı, gözlemlenebilirlik yazılım geliştirme",
+   "gerekce": "Yazılım mimarı, en az 10 yıl deneyim",
    "uygun": false
   }
  ],
  "huni": {
-  "aktif": 9823,
-  "konum_disi": 6932,
+  "aktif": 9421,
+  "konum_disi": 6530,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1526,
-   "deneyimli": 971,
-   "junior": 150,
+   "belirsiz": 1513,
+   "deneyimli": 979,
+   "junior": 157,
    "staj": 137,
-   "yari_zamanli": 57,
-   "yeni_mezun": 31,
-   "uzun_donem_staj": 19
+   "yari_zamanli": 55,
+   "yeni_mezun": 32,
+   "uzun_donem_staj": 18
   },
   "rol": {
-   "teknik_degil": 1702,
+   "teknik_degil": 1703,
    "yazilim": 572,
-   "diger_teknik": 474,
-   "yapay_zeka": 77,
-   "veri": 66
+   "diger_teknik": 473,
+   "yapay_zeka": 76,
+   "veri": 67
   },
   "ogrenciye_uygun": {
    "basvuru_dogrulanamadi": 60,
-   "yayinda": 33,
+   "yayinda": 38,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 267,
-  "ogrenci_seviye_diger_teknik": 68,
+  "belirsiz_seviye_hedef_rol": 264,
+  "ogrenci_seviye_diger_teknik": 69,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -271,6 +271,7 @@
   ],
   "ornek_diger_teknik": [
    "Loom Games: Early Talent (All Teams)",
+   "Kariyer Radarı: System & Database Administrator",
    "Oakslab: Junior Finance Specialist (Part-time)",
    "BİLGİKURUMSAL YAZILIM TEKNOLOJİLERİ A.Ş.: Stajyer",
    "RENA MEKATRONİK SİSTEMLERİ SAN. VE TİC. LTD.ŞTİ: Stajyer Mühendis (Tüm Bölümler)",
@@ -285,7 +286,6 @@
    "Analog Devices: RF Design Engineering Intern",
    "Valven: New Graduate Program",
    "Triomobil: Long Term Hardware R&D Intern",
-   "TÜBİTAK SAGE: Bursiyer",
    "SEMRUG BİLİŞİM TEKNOLOJİ YAZILIM VE DANIŞMANLIK TİCARET LİMİTED ŞİRKETİ: Mekanik Tasarım Makine Mühendisliği - Uzun Dönem Stajyer",
    "Analog Devices: Associate Designer, Layout",
    "Analog Devices: Analog/Mixed Signal Engineering Intern",
