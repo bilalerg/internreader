@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-13T01:53:41.737715+03:00",
+ "guncelleme": "2026-12-14T01:33:29.868125+03:00",
  "sayi": 37,
  "ilanlar": [
   {
@@ -15,8 +15,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -63,8 +63,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -111,8 +111,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -159,8 +159,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -207,8 +207,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -255,8 +255,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -344,8 +344,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -387,10 +387,10 @@
    "yayin_tarihi": "2026-12-10",
    "ilk_gorulme": "2026-12-11T23:59:44.872162+00:00",
    "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "ilk_basarili_listede_gorulmedi",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -433,8 +433,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -477,8 +477,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -566,8 +566,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -609,8 +609,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -700,8 +700,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -743,8 +743,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -789,8 +789,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -832,8 +832,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -875,8 +875,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "yeni_mezun",
@@ -918,8 +918,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1011,7 +1011,7 @@
    "dogrulama": {
     "durum": "belirsiz",
     "neden": "baska_sayfaya_yonlendi",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
     "acik_dogrulama_zamani": "2026-12-11T23:59:44.872162+00:00",
     "bayat": false
    },
@@ -1061,8 +1061,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1111,8 +1111,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1159,8 +1159,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1207,8 +1207,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1255,8 +1255,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1303,8 +1303,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1351,8 +1351,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -1399,8 +1399,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1446,8 +1446,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1494,8 +1494,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1539,8 +1539,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1583,8 +1583,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1627,8 +1627,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -1670,8 +1670,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-12T00:08:47.782441+00:00",
-    "acik_dogrulama_zamani": "2026-12-12T00:08:47.782441+00:00",
+    "kontrol_zamani": "2026-12-13T22:33:11.812027+00:00",
+    "acik_dogrulama_zamani": "2026-12-13T22:33:11.812027+00:00",
     "bayat": false
    },
    "seviye": "staj",
