@@ -1,23 +1,23 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-14T01:33:29.868125+03:00",
- "takip_edilen_firma": 3423,
- "taranan_firma": 1007,
+ "guncelleme": "2026-12-15T05:54:02.868013+03:00",
+ "takip_edilen_firma": 3429,
+ "taranan_firma": 1014,
  "firma_faaliyeti": {
-  "faal": 177,
-  "belirsiz": 3243,
+  "faal": 179,
+  "belirsiz": 3247,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 9285,
- "ogrenci_ilani": 37,
+ "aktif_ilan": 9570,
+ "ogrenci_ilani": 35,
  "sehirler": {
-  "uzaktan": 1375,
-  "istanbul": 768,
-  "ankara": 185,
-  "izmir": 82,
-  "kocaeli": 68,
-  "bursa": 64,
-  "adana": 59,
+  "uzaktan": 1352,
+  "istanbul": 772,
+  "ankara": 187,
+  "izmir": 98,
+  "kocaeli": 67,
+  "bursa": 66,
+  "adana": 58,
   "antalya": 55,
   "tekirdag": 53,
   "kayseri": 52,
@@ -220,33 +220,33 @@
   }
  ],
  "huni": {
-  "aktif": 9285,
-  "konum_disi": 6420,
+  "aktif": 9570,
+  "konum_disi": 6700,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1504,
-   "deneyimli": 974,
-   "junior": 152,
-   "staj": 137,
+   "belirsiz": 1519,
+   "deneyimli": 952,
+   "junior": 151,
+   "staj": 143,
    "yari_zamanli": 52,
-   "yeni_mezun": 29,
+   "yeni_mezun": 36,
    "uzun_donem_staj": 17
   },
   "rol": {
-   "teknik_degil": 1697,
-   "yazilim": 564,
-   "diger_teknik": 457,
-   "yapay_zeka": 76,
-   "veri": 71
+   "teknik_degil": 1692,
+   "yazilim": 562,
+   "diger_teknik": 469,
+   "yapay_zeka": 75,
+   "veri": 72
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 55,
-   "yayinda": 37,
+   "basvuru_dogrulanamadi": 58,
+   "yayinda": 35,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 266,
-  "ogrenci_seviye_diger_teknik": 64,
+  "belirsiz_seviye_hedef_rol": 263,
+  "ogrenci_seviye_diger_teknik": 70,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -272,6 +272,7 @@
   "ornek_diger_teknik": [
    "Loom Games: Early Talent (All Teams)",
    "Kariyer Radarı: System & Database Administrator",
+   "Bosch: Smart Start Preventive Quality Engineer",
    "Oakslab: Junior Finance Specialist (Part-time)",
    "BİLGİKURUMSAL YAZILIM TEKNOLOJİLERİ A.Ş.: Stajyer",
    "RENA MEKATRONİK SİSTEMLERİ SAN. VE TİC. LTD.ŞTİ: Stajyer Mühendis (Tüm Bölümler)",
@@ -288,8 +289,7 @@
    "Triomobil: Long Term Hardware R&D Intern",
    "SEMRUG BİLİŞİM TEKNOLOJİ YAZILIM VE DANIŞMANLIK TİCARET LİMİTED ŞİRKETİ: Mekanik Tasarım Makine Mühendisliği - Uzun Dönem Stajyer",
    "Analog Devices: Associate Designer, Layout",
-   "Analog Devices: Analog/Mixed Signal Engineering Intern",
-   "KoçSistem: KoçSistem Level Up"
+   "Analog Devices: Analog/Mixed Signal Engineering Intern"
   ]
  }
 }
