@@ -1,22 +1,22 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-15T05:54:02.868013+03:00",
+ "guncelleme": "2026-12-16T06:09:34.828838+03:00",
  "takip_edilen_firma": 3429,
  "taranan_firma": 1014,
  "firma_faaliyeti": {
-  "faal": 179,
-  "belirsiz": 3247,
+  "faal": 183,
+  "belirsiz": 3243,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 9570,
- "ogrenci_ilani": 35,
+ "aktif_ilan": 9842,
+ "ogrenci_ilani": 40,
  "sehirler": {
-  "uzaktan": 1352,
-  "istanbul": 772,
-  "ankara": 187,
+  "uzaktan": 1358,
+  "istanbul": 787,
+  "ankara": 188,
   "izmir": 98,
-  "kocaeli": 67,
-  "bursa": 66,
+  "kocaeli": 69,
+  "bursa": 64,
   "adana": 58,
   "antalya": 55,
   "tekirdag": 53,
@@ -195,6 +195,14 @@
    "uygun": false
   },
   {
+   "baslik": "Senior Full Stack Software Engineer",
+   "firma": "Kariyer Radarı",
+   "seviye": "deneyimli",
+   "rol": "yazilim",
+   "gerekce": "Kıdemli full stack yazılım geliştirme",
+   "uygun": false
+  },
+  {
    "baslik": "Back-End Engineer",
    "firma": "Rapsodo",
    "seviye": "belirsiz",
@@ -209,44 +217,36 @@
    "rol": "yapay_zeka",
    "gerekce": "Senior seviye generative AI ve LLM uzmanlığı",
    "uygun": false
-  },
-  {
-   "baslik": "Software Architect",
-   "firma": "Roofstacks",
-   "seviye": "deneyimli",
-   "rol": "yazilim",
-   "gerekce": "Yazılım mimarı, en az 10 yıl deneyim",
-   "uygun": false
   }
  ],
  "huni": {
-  "aktif": 9570,
-  "konum_disi": 6700,
+  "aktif": 9842,
+  "konum_disi": 6944,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1519,
-   "deneyimli": 952,
-   "junior": 151,
-   "staj": 143,
-   "yari_zamanli": 52,
-   "yeni_mezun": 36,
+   "belirsiz": 1535,
+   "deneyimli": 954,
+   "junior": 164,
+   "staj": 139,
+   "yari_zamanli": 54,
+   "yeni_mezun": 35,
    "uzun_donem_staj": 17
   },
   "rol": {
-   "teknik_degil": 1692,
-   "yazilim": 562,
-   "diger_teknik": 469,
+   "teknik_degil": 1698,
+   "yazilim": 577,
+   "diger_teknik": 474,
    "yapay_zeka": 75,
-   "veri": 72
+   "veri": 74
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 58,
-   "yayinda": 35,
+   "basvuru_dogrulanamadi": 62,
+   "yayinda": 40,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 263,
-  "ogrenci_seviye_diger_teknik": 70,
+  "belirsiz_seviye_hedef_rol": 273,
+  "ogrenci_seviye_diger_teknik": 71,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -272,24 +272,24 @@
   "ornek_diger_teknik": [
    "Loom Games: Early Talent (All Teams)",
    "Kariyer Radarı: System & Database Administrator",
-   "Bosch: Smart Start Preventive Quality Engineer",
    "Oakslab: Junior Finance Specialist (Part-time)",
+   "Kariyer Radarı: Bilgi Teknolojileri Uzmanı",
    "BİLGİKURUMSAL YAZILIM TEKNOLOJİLERİ A.Ş.: Stajyer",
+   "Kariyer Radarı: IT Field Operations Engineer",
    "RENA MEKATRONİK SİSTEMLERİ SAN. VE TİC. LTD.ŞTİ: Stajyer Mühendis (Tüm Bölümler)",
    "Siemens: Part-Time Working Student – Talents with Disabilities",
    "Information Technology: Long Term IT Intern, AI & Power Platform",
    "Analog Devices: RF Design Engineering Summer Intern",
    "Analog Devices: Associate Engineer, RF Design Engineering",
    "Magnum ICC TR MSO/SU: Production Intern",
-   "DEMSAY ELEKTRONİK San. ve Tic. A.Ş: Ar-Ge Merkezi Staj Programı",
    "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
    "Kariyer Radarı: IT Application Operation Engineer",
    "Analog Devices: RF Design Engineering Intern",
    "Valven: New Graduate Program",
    "Triomobil: Long Term Hardware R&D Intern",
+   "TÜBİTAK SAGE: Bursiyer",
    "SEMRUG BİLİŞİM TEKNOLOJİ YAZILIM VE DANIŞMANLIK TİCARET LİMİTED ŞİRKETİ: Mekanik Tasarım Makine Mühendisliği - Uzun Dönem Stajyer",
-   "Analog Devices: Associate Designer, Layout",
-   "Analog Devices: Analog/Mixed Signal Engineering Intern"
+   "Analog Devices: Associate Designer, Layout"
   ]
  }
 }
