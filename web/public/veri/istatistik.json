@@ -1,21 +1,21 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-16T06:09:34.828838+03:00",
+ "guncelleme": "2026-12-17T17:21:26.305768+03:00",
  "takip_edilen_firma": 3429,
  "taranan_firma": 1014,
  "firma_faaliyeti": {
-  "faal": 183,
-  "belirsiz": 3243,
+  "faal": 182,
+  "belirsiz": 3244,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 9842,
- "ogrenci_ilani": 40,
+ "aktif_ilan": 9426,
+ "ogrenci_ilani": 35,
  "sehirler": {
-  "uzaktan": 1358,
-  "istanbul": 787,
-  "ankara": 188,
-  "izmir": 98,
-  "kocaeli": 69,
+  "uzaktan": 1353,
+  "istanbul": 793,
+  "ankara": 186,
+  "izmir": 97,
+  "kocaeli": 66,
   "bursa": 64,
   "adana": 58,
   "antalya": 55,
@@ -179,6 +179,14 @@
    "uygun": false
   },
   {
+   "baslik": "İnsan Kaynakları Departmanı | Engelli Çalışan (Yeni Mezun)",
+   "firma": "Insiderone",
+   "seviye": "yeni_mezun",
+   "rol": "teknik_degil",
+   "gerekce": "İK departmanı, engelli çalışan yeni mezun programı",
+   "uygun": false
+  },
+  {
    "baslik": "Mekanik Tekniker / Montaj Ustası",
    "firma": "Novatek Endüstriyel Sistemler",
    "seviye": "belirsiz",
@@ -209,51 +217,42 @@
    "rol": "yazilim",
    "gerekce": "Back-end geliştirme, seviye belirtilmemiş",
    "uygun": false
-  },
-  {
-   "baslik": "Senior Specialist, Generative AI & LLM",
-   "firma": "Etiya",
-   "seviye": "deneyimli",
-   "rol": "yapay_zeka",
-   "gerekce": "Senior seviye generative AI ve LLM uzmanlığı",
-   "uygun": false
   }
  ],
  "huni": {
-  "aktif": 9842,
-  "konum_disi": 6944,
+  "aktif": 9426,
+  "konum_disi": 6552,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1535,
-   "deneyimli": 954,
-   "junior": 164,
-   "staj": 139,
-   "yari_zamanli": 54,
-   "yeni_mezun": 35,
-   "uzun_donem_staj": 17
+   "belirsiz": 1528,
+   "deneyimli": 956,
+   "junior": 156,
+   "staj": 137,
+   "yari_zamanli": 53,
+   "yeni_mezun": 29,
+   "uzun_donem_staj": 15
   },
   "rol": {
-   "teknik_degil": 1698,
-   "yazilim": 577,
-   "diger_teknik": 474,
-   "yapay_zeka": 75,
-   "veri": 74
+   "teknik_degil": 1688,
+   "yazilim": 572,
+   "diger_teknik": 469,
+   "yapay_zeka": 76,
+   "veri": 69
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 62,
-   "yayinda": 40,
+   "basvuru_dogrulanamadi": 59,
+   "yayinda": 35,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 273,
-  "ogrenci_seviye_diger_teknik": 71,
+  "belirsiz_seviye_hedef_rol": 267,
+  "ogrenci_seviye_diger_teknik": 65,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
    "Lotus AI Yapay Zeka ve Bilişim Çözümleri A.Ş.: Java Spring Developer",
    "VERİ-SİS VERİ VE İLETİŞİM SİSTEMLERİ SAN.VE TİC.AŞ: Front End Developer",
    "KARTACA BİLİŞİM A.Ş.: Veri Mühendisi",
-   "Vertigo Games: AI Engineer",
    "Pragmatike: Research Engineer, Simulation (Pacific Time)",
    "Teltonika: Network Software Engineer",
    "ENHENCER YAZILIM A.Ş: Full Stack Developer",
@@ -267,11 +266,11 @@
    "ESEN: Software Design Engineer",
    "MAGLAB OYUN TEKNOLOJİLERİ BİLİŞİM YAZILIM TASARIM YAYINCILIK TİCARET ANONİM ŞİRKETİ: Game Developer, On-Site Ankara · Full Time",
    "SİMOFUN OYUN TEKNOLOJİLERİ ANONİM ŞİRKETİ: Unity Oyun Geliştiricisi",
-   "Pragmatike: Research Engineer, Privacy and Anonymization (Pacific Time)"
+   "Pragmatike: Research Engineer, Privacy and Anonymization (Pacific Time)",
+   "Cypher Games: Software Engineer(Backend)"
   ],
   "ornek_diger_teknik": [
    "Loom Games: Early Talent (All Teams)",
-   "Kariyer Radarı: System & Database Administrator",
    "Oakslab: Junior Finance Specialist (Part-time)",
    "Kariyer Radarı: Bilgi Teknolojileri Uzmanı",
    "BİLGİKURUMSAL YAZILIM TEKNOLOJİLERİ A.Ş.: Stajyer",
@@ -283,13 +282,14 @@
    "Analog Devices: Associate Engineer, RF Design Engineering",
    "Magnum ICC TR MSO/SU: Production Intern",
    "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
-   "Kariyer Radarı: IT Application Operation Engineer",
    "Analog Devices: RF Design Engineering Intern",
    "Valven: New Graduate Program",
-   "Triomobil: Long Term Hardware R&D Intern",
    "TÜBİTAK SAGE: Bursiyer",
-   "SEMRUG BİLİŞİM TEKNOLOJİ YAZILIM VE DANIŞMANLIK TİCARET LİMİTED ŞİRKETİ: Mekanik Tasarım Makine Mühendisliği - Uzun Dönem Stajyer",
-   "Analog Devices: Associate Designer, Layout"
+   "Analog Devices: Associate Designer, Layout",
+   "Analog Devices: Analog/Mixed Signal Engineering Intern",
+   "KoçSistem: KoçSistem Level Up",
+   "TÜBİTAK BİLGEM: Part-Time Candidate Researcher",
+   "MİKROELEKTRONİK ARAŞTIRMA GELİŞTİRME TASARIM VE TİCARET LTD. ŞTİ: Junior Linux System Engineer"
   ]
  }
 }
