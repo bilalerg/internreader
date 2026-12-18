@@ -1,8 +1,94 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-18T01:24:20.111551+03:00",
- "sayi": 29,
+ "guncelleme": "2026-12-18T16:50:18.406884+03:00",
+ "sayi": 28,
  "ilanlar": [
+  {
+   "kimlik": "efce422cbe43917a",
+   "firma": "Kariyer Radarı",
+   "baslik": "Associate Software Developer (Frontend)",
+   "url": "https://kariyerradari.com/listing/0e54f43b-7741-4167-983c-70e858b80174",
+   "konum": "İstanbul",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "2026-12-17",
+   "ilk_gorulme": "2026-12-18T13:26:20.735606+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-18T13:50:17.029704+00:00",
+    "acik_dogrulama_zamani": "2026-12-18T13:50:17.029704+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Amadeus İstanbul'da ofiste çalışacak tam zamanlı junior frontend geliştirici pozisyonu.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "0-2 yıl deneyimli junior adaylar",
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-12-17",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "2723ccd57dd438fa",
+   "firma": "Kariyer Radarı",
+   "baslik": "Backend ve Gömülü Yazılım Geliştirme Mühendisi",
+   "url": "https://kariyerradari.com/listing/05b79666-354f-47e5-8490-f19de42d5d5d",
+   "konum": "Ankara",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "2026-12-14",
+   "ilk_gorulme": "2026-12-18T13:26:20.735606+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "kontrol_zamani": "2026-12-18T13:50:17.029704+00:00",
+    "acik_dogrulama_zamani": "2026-12-18T13:50:17.029704+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "Junior (0-2 yıl deneyimli) adaylar",
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-12-14",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Kariyer Radarı",
+   "sehirler": [
+    "ankara"
+   ],
+   "uzaktan": false
+  },
   {
    "kimlik": "bb4d6a392ca2f8eb",
    "firma": "Kariyer Radarı",
@@ -55,8 +141,8 @@
    "yayin_tarihi": "2026-12-14",
    "ilk_gorulme": "2026-12-16T02:42:02.545017+00:00",
    "dogrulama": {
-    "durum": "acik",
-    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "durum": "belirsiz",
+    "neden": "ilk_basarili_listede_gorulmedi",
     "kontrol_zamani": "2026-12-17T14:21:02.120984+00:00",
     "acik_dogrulama_zamani": "2026-12-17T14:21:02.120984+00:00",
     "bayat": false
@@ -141,8 +227,8 @@
    "yayin_tarihi": "2026-12-10",
    "ilk_gorulme": "2026-12-11T23:59:44.872162+00:00",
    "dogrulama": {
-    "durum": "acik",
-    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "durum": "belirsiz",
+    "neden": "ilk_basarili_listede_gorulmedi",
     "kontrol_zamani": "2026-12-17T14:21:02.120984+00:00",
     "acik_dogrulama_zamani": "2026-12-17T14:21:02.120984+00:00",
     "bayat": false
@@ -186,8 +272,8 @@
    "yayin_tarihi": "2026-12-08",
    "ilk_gorulme": "2026-12-11T23:59:44.872162+00:00",
    "dogrulama": {
-    "durum": "acik",
-    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "durum": "belirsiz",
+    "neden": "ilk_basarili_listede_gorulmedi",
     "kontrol_zamani": "2026-12-17T14:21:02.120984+00:00",
     "acik_dogrulama_zamani": "2026-12-17T14:21:02.120984+00:00",
     "bayat": false
@@ -231,8 +317,8 @@
    "yayin_tarihi": "2026-12-05",
    "ilk_gorulme": "2026-12-11T23:59:44.872162+00:00",
    "dogrulama": {
-    "durum": "acik",
-    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "durum": "belirsiz",
+    "neden": "ilk_basarili_listede_gorulmedi",
     "kontrol_zamani": "2026-12-17T14:21:02.120984+00:00",
     "acik_dogrulama_zamani": "2026-12-17T14:21:02.120984+00:00",
     "bayat": false
@@ -277,8 +363,8 @@
    "yayin_tarihi": "2026-12-04",
    "ilk_gorulme": "2026-12-11T23:59:44.872162+00:00",
    "dogrulama": {
-    "durum": "acik",
-    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "durum": "belirsiz",
+    "neden": "ilk_basarili_listede_gorulmedi",
     "kontrol_zamani": "2026-12-17T14:21:02.120984+00:00",
     "acik_dogrulama_zamani": "2026-12-17T14:21:02.120984+00:00",
     "bayat": false
@@ -412,8 +498,8 @@
    "yayin_tarihi": "2026-12-03",
    "ilk_gorulme": "2026-12-16T02:42:02.545017+00:00",
    "dogrulama": {
-    "durum": "acik",
-    "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
+    "durum": "belirsiz",
+    "neden": "ilk_basarili_listede_gorulmedi",
     "kontrol_zamani": "2026-12-17T14:21:02.120984+00:00",
     "acik_dogrulama_zamani": "2026-12-17T14:21:02.120984+00:00",
     "bayat": false
@@ -974,147 +1060,18 @@
    "uzaktan": false
   },
   {
-   "kimlik": "b14e6b5288b946b0",
+   "kimlik": "250d54fb9988cd5b",
    "firma": "Kariyer Radarı",
-   "baslik": "Backend ve Gömülü Yazılım Geliştirme Mühendisi",
-   "url": "https://kariyerradari.com/is-ilanlari/yazilim-muhendisligi#72512734",
-   "konum": "Ankara",
+   "baslik": "Junior .NET Backend Yazılım Geliştirme Uzmanı",
+   "url": "https://kariyerradari.com/is-ilanlari/yazilim-muhendisligi#3824900d",
+   "konum": "İstanbul",
    "kaynak": "kariyer_sayfasi",
    "yayin_tarihi": "",
-   "ilk_gorulme": "2026-12-16T02:42:02.545017+00:00",
+   "ilk_gorulme": "2026-12-18T13:26:20.735606+00:00",
    "dogrulama": {
     "durum": "belirsiz",
     "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-12-17T14:21:02.120984+00:00",
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "junior",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": null,
-    "calisma_modeli": "ofis",
-    "ucretli": "belirsiz",
-    "teknolojiler": []
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "yerinde",
-   "girisim": false,
-   "yayin": null,
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Junior",
-   "firma_gorunen": "Kariyer Radarı",
-   "sehirler": [
-    "ankara"
-   ],
-   "uzaktan": false
-  },
-  {
-   "kimlik": "1674bfb2343010c6",
-   "firma": "Kariyer Radarı",
-   "baslik": "Full Stack Engineer",
-   "url": "https://kariyerradari.com/is-ilanlari/yazilim-muhendisligi#a5d30e85",
-   "konum": "Ankara",
-   "kaynak": "kariyer_sayfasi",
-   "yayin_tarihi": "",
-   "ilk_gorulme": "2026-12-16T02:42:02.545017+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-12-17T14:21:02.120984+00:00",
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "junior",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": null,
-    "calisma_modeli": "ofis",
-    "ucretli": "belirsiz",
-    "teknolojiler": []
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "yerinde",
-   "girisim": false,
-   "yayin": null,
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Junior",
-   "firma_gorunen": "Kariyer Radarı",
-   "sehirler": [
-    "ankara"
-   ],
-   "uzaktan": false
-  },
-  {
-   "kimlik": "3ffcd96b9f0c332a",
-   "firma": "Kariyer Radarı",
-   "baslik": "Fullstack Developer (Hybrid)",
-   "url": "https://kariyerradari.com/is-ilanlari/yazilim-muhendisligi#bc30f8fa",
-   "konum": "Ankara",
-   "kaynak": "kariyer_sayfasi",
-   "yayin_tarihi": "",
-   "ilk_gorulme": "2026-12-16T02:42:02.545017+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-12-17T14:21:02.120984+00:00",
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "junior",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": null,
-    "calisma_modeli": "hibrit",
-    "ucretli": "belirsiz",
-    "teknolojiler": []
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "hibrit",
-   "girisim": false,
-   "yayin": null,
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Junior",
-   "firma_gorunen": "Kariyer Radarı",
-   "sehirler": [
-    "ankara"
-   ],
-   "uzaktan": false
-  },
-  {
-   "kimlik": "3b5cf6b0b5d95810",
-   "firma": "Kariyer Radarı",
-   "baslik": "Software Engineer, Full-stack (React / TypeScript + Java)",
-   "url": "https://kariyerradari.com/is-ilanlari/yazilim-muhendisligi#d6c43826",
-   "konum": "Türkiye",
-   "kaynak": "kariyer_sayfasi",
-   "yayin_tarihi": "",
-   "ilk_gorulme": "2026-12-16T02:42:02.545017+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-12-17T14:21:02.120984+00:00",
+    "kontrol_zamani": "2026-12-18T13:50:17.029704+00:00",
     "acik_dogrulama_zamani": null,
     "bayat": false
    },
@@ -1129,9 +1086,7 @@
     "calisma_modeli": "ofis",
     "ucretli": "belirsiz",
     "teknolojiler": [
-     "React",
-     "TypeScript",
-     "Java"
+     ".NET"
     ]
    },
    "alanlar": [
@@ -1144,7 +1099,9 @@
    "ilan_turu": "is",
    "seviye_etiketi": "Junior",
    "firma_gorunen": "Kariyer Radarı",
-   "sehirler": [],
+   "sehirler": [
+    "istanbul"
+   ],
    "uzaktan": false
   },
   {

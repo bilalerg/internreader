@@ -1,20 +1,20 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-18T01:24:20.111551+03:00",
+ "guncelleme": "2026-12-18T16:50:18.406884+03:00",
  "takip_edilen_firma": 3429,
  "taranan_firma": 1014,
  "firma_faaliyeti": {
-  "faal": 182,
-  "belirsiz": 3244,
+  "faal": 179,
+  "belirsiz": 3247,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 9634,
- "ogrenci_ilani": 29,
+ "aktif_ilan": 9186,
+ "ogrenci_ilani": 28,
  "sehirler": {
-  "uzaktan": 1357,
-  "istanbul": 796,
-  "ankara": 186,
-  "izmir": 97,
+  "uzaktan": 1346,
+  "istanbul": 787,
+  "ankara": 187,
+  "izmir": 94,
   "kocaeli": 66,
   "bursa": 64,
   "adana": 58,
@@ -220,37 +220,36 @@
   }
  ],
  "huni": {
-  "aktif": 9634,
-  "konum_disi": 6753,
+  "aktif": 9186,
+  "konum_disi": 6339,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1533,
-   "deneyimli": 963,
+   "belirsiz": 1511,
+   "deneyimli": 955,
    "junior": 151,
-   "staj": 137,
+   "staj": 134,
    "yari_zamanli": 53,
-   "yeni_mezun": 29,
+   "yeni_mezun": 28,
    "uzun_donem_staj": 15
   },
   "rol": {
-   "teknik_degil": 1697,
-   "yazilim": 567,
-   "diger_teknik": 471,
-   "yapay_zeka": 77,
-   "veri": 69
+   "teknik_degil": 1673,
+   "yazilim": 566,
+   "diger_teknik": 465,
+   "yapay_zeka": 75,
+   "veri": 68
   },
   "ogrenciye_uygun": {
    "basvuru_dogrulanamadi": 59,
-   "yayinda": 29,
+   "yayinda": 28,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 268,
+  "belirsiz_seviye_hedef_rol": 269,
   "ogrenci_seviye_diger_teknik": 65,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
-   "Lotus AI Yapay Zeka ve Bilişim Çözümleri A.Ş.: Java Spring Developer",
    "VERİ-SİS VERİ VE İLETİŞİM SİSTEMLERİ SAN.VE TİC.AŞ: Front End Developer",
    "KARTACA BİLİŞİM A.Ş.: Veri Mühendisi",
    "Pragmatike: Research Engineer, Simulation (Pacific Time)",
@@ -259,6 +258,8 @@
    "C-Prot: Database Administrator",
    "Analog Devices: Engineer, Firmware Engineering",
    "Algocor Teknoloji A.Ş.: Software Engineer C++",
+   "Labor Bilişim: Front-End Developer",
+   "Kariyer Radarı: Full Stack Engineer (React & Python) - Remote Work",
    "Özgür Yazılım A.Ş.: DevOps & Linux Sistem Yöneticisi (S38)",
    "Lucida AI: Flutter Developer(Fullstack)",
    "Valven: Linux System Engineer",
@@ -266,8 +267,7 @@
    "ESEN: Software Design Engineer",
    "MAGLAB OYUN TEKNOLOJİLERİ BİLİŞİM YAZILIM TASARIM YAYINCILIK TİCARET ANONİM ŞİRKETİ: Game Developer, On-Site Ankara · Full Time",
    "SİMOFUN OYUN TEKNOLOJİLERİ ANONİM ŞİRKETİ: Unity Oyun Geliştiricisi",
-   "Pragmatike: Research Engineer, Privacy and Anonymization (Pacific Time)",
-   "Cypher Games: Software Engineer(Backend)"
+   "Pragmatike: Research Engineer, Privacy and Anonymization (Pacific Time)"
   ],
   "ornek_diger_teknik": [
    "Loom Games: Early Talent (All Teams)",
@@ -287,9 +287,9 @@
    "TÜBİTAK SAGE: Bursiyer",
    "Analog Devices: Associate Designer, Layout",
    "Analog Devices: Analog/Mixed Signal Engineering Intern",
+   "Kariyer Radarı: Sistem Mühendisi",
    "KoçSistem: KoçSistem Level Up",
-   "TÜBİTAK BİLGEM: Part-Time Candidate Researcher",
-   "MİKROELEKTRONİK ARAŞTIRMA GELİŞTİRME TASARIM VE TİCARET LTD. ŞTİ: Junior Linux System Engineer"
+   "TÜBİTAK BİLGEM: Part-Time Candidate Researcher"
   ]
  }
 }
