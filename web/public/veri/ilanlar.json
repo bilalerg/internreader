@@ -1,7 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-19T01:19:37.457629+03:00",
- "sayi": 28,
+ "guncelleme": "2026-12-19T15:39:50.142204+03:00",
+ "sayi": 27,
  "ilanlar": [
   {
    "kimlik": "efce422cbe43917a",
@@ -528,56 +528,6 @@
    "firma_gorunen": "Kariyer Radarı",
    "sehirler": [
     "istanbul"
-   ],
-   "uzaktan": false
-  },
-  {
-   "kimlik": "f4d467734cc5d3b0",
-   "firma": "Siemens",
-   "baslik": "Part-Time Working Student (Quality Control Full Stack Developer)",
-   "url": "https://jobs.siemens.com/externaljobs/JobDetail/Part-Time-Working-Student-Quality-Control-Full-Stack-Developer/528809",
-   "konum": "Kocaeli, Kocaeli, Türkiye (Ofiste)",
-   "kaynak": "avature",
-   "yayin_tarihi": "2026-11-09",
-   "ilk_gorulme": "2026-12-16T02:42:02.545017+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "baska_sayfaya_yonlendi",
-    "kontrol_zamani": "2026-12-17T14:21:02.120984+00:00",
-    "acik_dogrulama_zamani": "2026-12-16T02:42:02.545017+00:00",
-    "bayat": false
-   },
-   "seviye": "yari_zamanli",
-   "rol": "yazilim",
-   "yapay_zeka": "arti",
-   "ayrinti": {
-    "ozet": "Siemens Kalite Kontrol ekibinde web uygulamaları, yapay zekâ çözümleri ve Power BI raporları geliştirilecek; uygulamalar veritabanı ve iç sistemlere bağlanacak. Part-time çalışan öğrenci pozisyonu.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": "3. veya 4. sınıfta okuyan Bilgisayar Mühendisliği, Yazılım Mühendisliği veya ilgili bölüm öğrencileri",
-    "calisma_modeli": "belirsiz",
-    "ucretli": "belirsiz",
-    "teknolojiler": [
-     "JavaScript",
-     "TypeScript",
-     "React",
-     "Angular",
-     "Vue.js",
-     "SQL"
-    ]
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "yerinde",
-   "girisim": false,
-   "yayin": "2026-11-09",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Yarı zamanlı",
-   "firma_gorunen": "Siemens",
-   "sehirler": [
-    "kocaeli"
    ],
    "uzaktan": false
   },

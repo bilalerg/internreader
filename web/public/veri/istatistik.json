@@ -1,18 +1,18 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-19T01:19:37.457629+03:00",
+ "guncelleme": "2026-12-19T15:39:50.142204+03:00",
  "takip_edilen_firma": 3429,
  "taranan_firma": 1014,
  "firma_faaliyeti": {
-  "faal": 179,
-  "belirsiz": 3247,
+  "faal": 178,
+  "belirsiz": 3248,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 9549,
- "ogrenci_ilani": 28,
+ "aktif_ilan": 9482,
+ "ogrenci_ilani": 27,
  "sehirler": {
-  "uzaktan": 1350,
-  "istanbul": 789,
+  "uzaktan": 1342,
+  "istanbul": 786,
   "ankara": 187,
   "izmir": 97,
   "kocaeli": 66,
@@ -155,19 +155,11 @@
    "uygun": false
   },
   {
-   "baslik": "Compliance Officer/MLRO",
-   "firma": "Bybit",
+   "baslik": "Become a Luxury Brand Evaluator in Palm Beach Gardens, US",
+   "firma": "Cxg",
    "seviye": "belirsiz",
    "rol": "teknik_degil",
-   "gerekce": "Uyum görevlisi ve MLRO, mevzuat ağırlıklı",
-   "uygun": false
-  },
-  {
-   "baslik": "Product Management Intern ",
-   "firma": "Sezzle",
-   "seviye": "staj",
-   "rol": "teknik_degil",
-   "gerekce": "Ürün yönetimi stajı, kod yazımı yok",
+   "gerekce": "Lüks marka değerlendirme, deneyim şartı belirtilmemiş freelance iş",
    "uygun": false
   },
   {
@@ -217,31 +209,39 @@
    "rol": "yazilim",
    "gerekce": "Back-end geliştirme, seviye belirtilmemiş",
    "uygun": false
+  },
+  {
+   "baslik": "Senior Specialist, Generative AI & LLM",
+   "firma": "Etiya",
+   "seviye": "deneyimli",
+   "rol": "yapay_zeka",
+   "gerekce": "Senior seviye generative AI ve LLM uzmanlığı",
+   "uygun": false
   }
  ],
  "huni": {
-  "aktif": 9549,
-  "konum_disi": 6693,
+  "aktif": 9482,
+  "konum_disi": 6636,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1515,
-   "deneyimli": 959,
+   "belirsiz": 1513,
+   "deneyimli": 956,
    "junior": 152,
-   "staj": 134,
+   "staj": 129,
    "yari_zamanli": 53,
    "yeni_mezun": 28,
    "uzun_donem_staj": 15
   },
   "rol": {
-   "teknik_degil": 1681,
+   "teknik_degil": 1672,
    "yazilim": 566,
-   "diger_teknik": 466,
+   "diger_teknik": 465,
    "yapay_zeka": 75,
    "veri": 68
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 59,
-   "yayinda": 28,
+   "basvuru_dogrulanamadi": 60,
+   "yayinda": 27,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
