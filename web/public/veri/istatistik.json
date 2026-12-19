@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-19T15:39:50.142204+03:00",
+ "guncelleme": "2026-12-19T16:08:25.133323+03:00",
  "takip_edilen_firma": 3429,
  "taranan_firma": 1014,
  "firma_faaliyeti": {
@@ -8,24 +8,24 @@
   "belirsiz": 3248,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 9482,
- "ogrenci_ilani": 27,
+ "aktif_ilan": 9401,
+ "ogrenci_ilani": 26,
  "sehirler": {
-  "uzaktan": 1342,
-  "istanbul": 786,
-  "ankara": 187,
-  "izmir": 97,
-  "kocaeli": 66,
+  "uzaktan": 1352,
+  "istanbul": 787,
+  "ankara": 186,
+  "izmir": 96,
+  "kocaeli": 67,
   "bursa": 64,
   "adana": 58,
-  "antalya": 55,
+  "antalya": 56,
   "tekirdag": 53,
   "kayseri": 52,
   "gaziantep": 51,
   "konya": 50,
   "trabzon": 50,
   "samsun": 50,
-  "sakarya": 2
+  "sakarya": 3
  },
  "firmalar": [
   "Analog Devices",
@@ -123,19 +123,19 @@
    "uygun": true
   },
   {
+   "baslik": "QA Intern",
+   "firma": "Roamless",
+   "seviye": "staj",
+   "rol": "yazilim",
+   "gerekce": "QA stajı, uygulama test etme, yazılım kalite",
+   "uygun": true
+  },
+  {
    "baslik": "Veri Bilimci",
    "firma": "Skillbourg",
    "seviye": "yari_zamanli",
    "rol": "veri",
    "gerekce": "Yarı zamanlı veri bilimci, canlı proje tercihi",
-   "uygun": true
-  },
-  {
-   "baslik": "Software Development Intern",
-   "firma": "Werover",
-   "seviye": "staj",
-   "rol": "yazilim",
-   "gerekce": "Yazılım geliştirme stajı",
    "uygun": true
   },
   {
@@ -195,19 +195,19 @@
    "uygun": false
   },
   {
-   "baslik": "Senior Full Stack Software Engineer",
-   "firma": "Kariyer Radarı",
-   "seviye": "deneyimli",
-   "rol": "yazilim",
-   "gerekce": "Kıdemli full stack yazılım geliştirme",
-   "uygun": false
-  },
-  {
    "baslik": "Back-End Engineer",
    "firma": "Rapsodo",
    "seviye": "belirsiz",
    "rol": "yazilim",
    "gerekce": "Back-end geliştirme, seviye belirtilmemiş",
+   "uygun": false
+  },
+  {
+   "baslik": "Senior Full Stack Engineer (React & Python) - Remote Work",
+   "firma": "Kariyer Radarı",
+   "seviye": "deneyimli",
+   "rol": "yazilim",
+   "gerekce": "Senior unvanı, React ve Python full stack geliştirme",
    "uygun": false
   },
   {
@@ -220,33 +220,33 @@
   }
  ],
  "huni": {
-  "aktif": 9482,
-  "konum_disi": 6636,
+  "aktif": 9401,
+  "konum_disi": 6539,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1513,
-   "deneyimli": 956,
-   "junior": 152,
-   "staj": 129,
+   "belirsiz": 1511,
+   "deneyimli": 960,
+   "junior": 148,
+   "staj": 137,
    "yari_zamanli": 53,
-   "yeni_mezun": 28,
-   "uzun_donem_staj": 15
+   "yeni_mezun": 37,
+   "uzun_donem_staj": 16
   },
   "rol": {
-   "teknik_degil": 1672,
-   "yazilim": 566,
-   "diger_teknik": 465,
-   "yapay_zeka": 75,
+   "teknik_degil": 1685,
+   "yazilim": 557,
+   "diger_teknik": 475,
+   "yapay_zeka": 77,
    "veri": 68
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 60,
-   "yayinda": 27,
+   "basvuru_dogrulanamadi": 62,
+   "yayinda": 26,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 269,
-  "ogrenci_seviye_diger_teknik": 65,
+  "belirsiz_seviye_hedef_rol": 264,
+  "ogrenci_seviye_diger_teknik": 68,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -281,6 +281,7 @@
    "Analog Devices: RF Design Engineering Summer Intern",
    "Analog Devices: Associate Engineer, RF Design Engineering",
    "Magnum ICC TR MSO/SU: Production Intern",
+   "DEMSAY ELEKTRONİK San. ve Tic. A.Ş: Ar-Ge Merkezi Staj Programı",
    "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
    "Analog Devices: RF Design Engineering Intern",
    "Valven: New Graduate Program",
@@ -288,8 +289,7 @@
    "Analog Devices: Associate Designer, Layout",
    "Analog Devices: Analog/Mixed Signal Engineering Intern",
    "Kariyer Radarı: Sistem Mühendisi",
-   "KoçSistem: KoçSistem Level Up",
-   "TÜBİTAK BİLGEM: Part-Time Candidate Researcher"
+   "KoçSistem: KoçSistem Level Up"
   ]
  }
 }
