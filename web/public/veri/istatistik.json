@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-20T15:47:42.795530+03:00",
+ "guncelleme": "2026-12-21T00:56:31.622655+03:00",
  "takip_edilen_firma": 3429,
  "taranan_firma": 1014,
  "firma_faaliyeti": {
@@ -8,14 +8,14 @@
   "belirsiz": 3245,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 9448,
- "ogrenci_ilani": 26,
+ "aktif_ilan": 9399,
+ "ogrenci_ilani": 31,
  "sehirler": {
-  "uzaktan": 1355,
-  "istanbul": 788,
-  "ankara": 186,
-  "izmir": 96,
-  "kocaeli": 67,
+  "uzaktan": 1347,
+  "istanbul": 781,
+  "ankara": 185,
+  "izmir": 95,
+  "kocaeli": 66,
   "bursa": 64,
   "adana": 58,
   "antalya": 56,
@@ -220,33 +220,33 @@
   }
  ],
  "huni": {
-  "aktif": 9448,
-  "konum_disi": 6582,
+  "aktif": 9399,
+  "konum_disi": 6554,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1513,
-   "deneyimli": 962,
-   "junior": 148,
-   "staj": 137,
-   "yari_zamanli": 53,
+   "belirsiz": 1505,
+   "deneyimli": 955,
+   "junior": 152,
+   "staj": 131,
+   "yari_zamanli": 51,
    "yeni_mezun": 37,
-   "uzun_donem_staj": 16
+   "uzun_donem_staj": 14
   },
   "rol": {
-   "teknik_degil": 1689,
-   "yazilim": 557,
-   "diger_teknik": 475,
-   "yapay_zeka": 77,
-   "veri": 68
+   "teknik_degil": 1679,
+   "yazilim": 555,
+   "diger_teknik": 467,
+   "yapay_zeka": 75,
+   "veri": 69
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 62,
-   "yayinda": 26,
+   "basvuru_dogrulanamadi": 60,
+   "yayinda": 31,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 264,
-  "ogrenci_seviye_diger_teknik": 68,
+  "belirsiz_seviye_hedef_rol": 263,
+  "ogrenci_seviye_diger_teknik": 65,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -259,7 +259,6 @@
    "Analog Devices: Engineer, Firmware Engineering",
    "Algocor Teknoloji A.Ş.: Software Engineer C++",
    "Labor Bilişim: Front-End Developer",
-   "Kariyer Radarı: Full Stack Engineer (React & Python) - Remote Work",
    "Özgür Yazılım A.Ş.: DevOps & Linux Sistem Yöneticisi (S38)",
    "Lucida AI: Flutter Developer(Fullstack)",
    "Valven: Linux System Engineer",
@@ -267,7 +266,8 @@
    "ESEN: Software Design Engineer",
    "MAGLAB OYUN TEKNOLOJİLERİ BİLİŞİM YAZILIM TASARIM YAYINCILIK TİCARET ANONİM ŞİRKETİ: Game Developer, On-Site Ankara · Full Time",
    "SİMOFUN OYUN TEKNOLOJİLERİ ANONİM ŞİRKETİ: Unity Oyun Geliştiricisi",
-   "Pragmatike: Research Engineer, Privacy and Anonymization (Pacific Time)"
+   "Pragmatike: Research Engineer, Privacy and Anonymization (Pacific Time)",
+   "MULTİGOO BİLİŞİM ANONİM ŞİRKETİ: Backend (.Net) Developer"
   ],
   "ornek_diger_teknik": [
    "Loom Games: Early Talent (All Teams)",
