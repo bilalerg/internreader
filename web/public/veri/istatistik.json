@@ -1,18 +1,18 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-19T16:08:25.133323+03:00",
+ "guncelleme": "2026-12-20T15:47:42.795530+03:00",
  "takip_edilen_firma": 3429,
  "taranan_firma": 1014,
  "firma_faaliyeti": {
-  "faal": 178,
-  "belirsiz": 3248,
+  "faal": 181,
+  "belirsiz": 3245,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 9401,
+ "aktif_ilan": 9448,
  "ogrenci_ilani": 26,
  "sehirler": {
-  "uzaktan": 1352,
-  "istanbul": 787,
+  "uzaktan": 1355,
+  "istanbul": 788,
   "ankara": 186,
   "izmir": 96,
   "kocaeli": 67,
@@ -220,12 +220,12 @@
   }
  ],
  "huni": {
-  "aktif": 9401,
-  "konum_disi": 6539,
+  "aktif": 9448,
+  "konum_disi": 6582,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1511,
-   "deneyimli": 960,
+   "belirsiz": 1513,
+   "deneyimli": 962,
    "junior": 148,
    "staj": 137,
    "yari_zamanli": 53,
@@ -233,7 +233,7 @@
    "uzun_donem_staj": 16
   },
   "rol": {
-   "teknik_degil": 1685,
+   "teknik_degil": 1689,
    "yazilim": 557,
    "diger_teknik": 475,
    "yapay_zeka": 77,

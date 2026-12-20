@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-19T16:08:25.133323+03:00",
+ "guncelleme": "2026-12-20T15:47:42.795530+03:00",
  "sayi": 26,
  "ilanlar": [
   {
@@ -347,50 +347,6 @@
    "firma_gorunen": "Sezzle",
    "sehirler": [],
    "uzaktan": true
-  },
-  {
-   "kimlik": "450c6a987c3b71cf",
-   "firma": "TR01 (FCRS = TR001) Novartis Sağlık, Gıda ve Tarım Ürünleri ...",
-   "baslik": "Long Term IT Intern, AI & Power Platform",
-   "url": "https://tr.jooble.org/desc/4212678374451381798?ckey=software+intern&rgn=0&pos=70&elckey=-8255290340507185677&p=1&aq=-1330196106544775311&cid=215&jobAge=1094&relb=100&brelb=100&bscr=2051.3013&scr=2051.3013",
-   "konum": "İstanbul",
-   "kaynak": "jooble",
-   "yayin_tarihi": "2026-11-04",
-   "ilk_gorulme": "2026-12-19T12:48:28.142481+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "henuz_kontrol_edilmedi",
-    "kontrol_zamani": null,
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "uzun_donem_staj",
-   "rol": "yapay_zeka",
-   "yapay_zeka": "arti",
-   "ayrinti": {
-    "ozet": "Novartis Türkiye IT/OT ekibinde, yapay zekâ ve Power Platform alanlarında uzun dönemli IT stajyeri olarak çalışılacak.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği veya Yönetim Bilişim Sistemleri…",
-    "calisma_modeli": "ofis",
-    "ucretli": "belirsiz",
-    "teknolojiler": []
-   },
-   "alanlar": [
-    "yazilim",
-    "yapay_zeka"
-   ],
-   "calisma_modeli": "yerinde",
-   "girisim": false,
-   "yayin": "2026-11-04",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Uzun dönem staj",
-   "firma_gorunen": "TR01 Novartis Sağlık, Gıda ve Tarım Ürünleri ",
-   "sehirler": [
-    "istanbul"
-   ],
-   "uzaktan": false
   },
   {
    "kimlik": "a1071dad2b5da606",
@@ -776,6 +732,50 @@
    "firma_gorunen": "Sezzle",
    "sehirler": [],
    "uzaktan": true
+  },
+  {
+   "kimlik": "450c6a987c3b71cf",
+   "firma": "TR01 (FCRS = TR001) Novartis Sağlık, Gıda ve Tarım Ürünleri ...",
+   "baslik": "Long Term IT Intern, AI & Power Platform",
+   "url": "https://tr.jooble.org/desc/4212678374451381798?ckey=software+intern&rgn=0&pos=70&elckey=-8255290340507185677&p=1&aq=-1330196106544775311&cid=215&jobAge=1094&relb=100&brelb=100&bscr=2051.3013&scr=2051.3013",
+   "konum": "İstanbul",
+   "kaynak": "jooble",
+   "yayin_tarihi": "2026-11-04",
+   "ilk_gorulme": "2026-12-19T12:48:28.142481+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "henuz_kontrol_edilmedi",
+    "kontrol_zamani": null,
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "uzun_donem_staj",
+   "rol": "yapay_zeka",
+   "yapay_zeka": "arti",
+   "ayrinti": {
+    "ozet": "Novartis Türkiye IT/OT ekibinde, yapay zekâ ve Power Platform alanlarında uzun dönemli IT stajyeri olarak çalışılacak.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği veya Yönetim Bilişim Sistemleri…",
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim",
+    "yapay_zeka"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-11-04",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Uzun dönem staj",
+   "firma_gorunen": "TR01 Novartis Sağlık, Gıda ve Tarım Ürünleri ",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
   },
   {
    "kimlik": "6cf2ecbeead743aa",
