@@ -1,19 +1,19 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-21T00:56:31.622655+03:00",
- "takip_edilen_firma": 3429,
- "taranan_firma": 1014,
+ "guncelleme": "2026-12-21T19:43:27.088784+03:00",
+ "takip_edilen_firma": 3442,
+ "taranan_firma": 1022,
  "firma_faaliyeti": {
   "faal": 181,
-  "belirsiz": 3245,
+  "belirsiz": 3258,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 9399,
- "ogrenci_ilani": 31,
+ "aktif_ilan": 10147,
+ "ogrenci_ilani": 30,
  "sehirler": {
-  "uzaktan": 1347,
-  "istanbul": 781,
-  "ankara": 185,
+  "uzaktan": 1449,
+  "istanbul": 799,
+  "ankara": 182,
   "izmir": 95,
   "kocaeli": 66,
   "bursa": 64,
@@ -21,8 +21,8 @@
   "antalya": 56,
   "tekirdag": 53,
   "kayseri": 52,
-  "gaziantep": 51,
   "konya": 50,
+  "gaziantep": 50,
   "trabzon": 50,
   "samsun": 50,
   "sakarya": 3
@@ -203,55 +203,56 @@
    "uygun": false
   },
   {
-   "baslik": "Senior Full Stack Engineer (React & Python) - Remote Work",
-   "firma": "Kariyer Radarı",
-   "seviye": "deneyimli",
-   "rol": "yazilim",
-   "gerekce": "Senior unvanı, React ve Python full stack geliştirme",
-   "uygun": false
-  },
-  {
    "baslik": "Senior Specialist, Generative AI & LLM",
    "firma": "Etiya",
    "seviye": "deneyimli",
    "rol": "yapay_zeka",
    "gerekce": "Senior seviye generative AI ve LLM uzmanlığı",
    "uygun": false
+  },
+  {
+   "baslik": "Principal Software Engineer- Observability",
+   "firma": "Hubspot",
+   "seviye": "deneyimli",
+   "rol": "yazilim",
+   "gerekce": "Principal unvanı, gözlemlenebilirlik yazılım geliştirme",
+   "uygun": false
   }
  ],
  "huni": {
-  "aktif": 9399,
-  "konum_disi": 6554,
+  "aktif": 10147,
+  "konum_disi": 7154,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1505,
-   "deneyimli": 955,
-   "junior": 152,
-   "staj": 131,
-   "yari_zamanli": 51,
+   "belirsiz": 1587,
+   "deneyimli": 1025,
+   "junior": 144,
+   "staj": 132,
+   "yari_zamanli": 54,
    "yeni_mezun": 37,
    "uzun_donem_staj": 14
   },
   "rol": {
-   "teknik_degil": 1679,
-   "yazilim": 555,
-   "diger_teknik": 467,
-   "yapay_zeka": 75,
-   "veri": 69
+   "teknik_degil": 1783,
+   "yazilim": 571,
+   "diger_teknik": 482,
+   "veri": 79,
+   "yapay_zeka": 78
   },
   "ogrenciye_uygun": {
    "basvuru_dogrulanamadi": 60,
-   "yayinda": 31,
+   "yayinda": 30,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 263,
-  "ogrenci_seviye_diger_teknik": 65,
+  "belirsiz_seviye_hedef_rol": 280,
+  "ogrenci_seviye_diger_teknik": 63,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
    "VERİ-SİS VERİ VE İLETİŞİM SİSTEMLERİ SAN.VE TİC.AŞ: Front End Developer",
    "KARTACA BİLİŞİM A.Ş.: Veri Mühendisi",
+   "JobsPipe: Integration Engineer (Metronome) ",
    "Pragmatike: Research Engineer, Simulation (Pacific Time)",
    "Teltonika: Network Software Engineer",
    "ENHENCER YAZILIM A.Ş: Full Stack Developer",
@@ -265,16 +266,13 @@
    "MULTİGOO BİLİŞİM ANONİM ŞİRKETİ: Frontend (React) Developer",
    "ESEN: Software Design Engineer",
    "MAGLAB OYUN TEKNOLOJİLERİ BİLİŞİM YAZILIM TASARIM YAYINCILIK TİCARET ANONİM ŞİRKETİ: Game Developer, On-Site Ankara · Full Time",
-   "SİMOFUN OYUN TEKNOLOJİLERİ ANONİM ŞİRKETİ: Unity Oyun Geliştiricisi",
-   "Pragmatike: Research Engineer, Privacy and Anonymization (Pacific Time)",
-   "MULTİGOO BİLİŞİM ANONİM ŞİRKETİ: Backend (.Net) Developer"
+   "Kariyer Radarı: Data Engineer",
+   "SİMOFUN OYUN TEKNOLOJİLERİ ANONİM ŞİRKETİ: Unity Oyun Geliştiricisi"
   ],
   "ornek_diger_teknik": [
    "Loom Games: Early Talent (All Teams)",
    "Oakslab: Junior Finance Specialist (Part-time)",
-   "Kariyer Radarı: Bilgi Teknolojileri Uzmanı",
    "BİLGİKURUMSAL YAZILIM TEKNOLOJİLERİ A.Ş.: Stajyer",
-   "Kariyer Radarı: IT Field Operations Engineer",
    "RENA MEKATRONİK SİSTEMLERİ SAN. VE TİC. LTD.ŞTİ: Stajyer Mühendis (Tüm Bölümler)",
    "Siemens: Part-Time Working Student – Talents with Disabilities",
    "Information Technology: Long Term IT Intern, AI & Power Platform",
@@ -285,11 +283,13 @@
    "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
    "Analog Devices: RF Design Engineering Intern",
    "Valven: New Graduate Program",
+   "Bosch: Development Engineer Smart Start",
    "TÜBİTAK SAGE: Bursiyer",
    "Analog Devices: Associate Designer, Layout",
    "Analog Devices: Analog/Mixed Signal Engineering Intern",
    "Kariyer Radarı: Sistem Mühendisi",
-   "KoçSistem: KoçSistem Level Up"
+   "KoçSistem: KoçSistem Level Up",
+   "TÜBİTAK BİLGEM: Part-Time Candidate Researcher"
   ]
  }
 }
