@@ -1,7 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-21T19:43:27.088784+03:00",
- "sayi": 30,
+ "guncelleme": "2026-12-22T17:40:34.224271+03:00",
+ "sayi": 26,
  "ilanlar": [
   {
    "kimlik": "e56c70459b4cb89f",
@@ -44,47 +44,6 @@
    "sehirler": [
     "ankara"
    ],
-   "uzaktan": false
-  },
-  {
-   "kimlik": "9ff6678743f80d3f",
-   "firma": "Sezzle",
-   "baslik": "Junior Software Engineer (Turkey)",
-   "url": "https://tr.jooble.org/away/-2444479496168663508?p=1&pos=41&rgn=0&cid=215&ckey=junior+developer&jobAge=62&relb=70&brelb=10&scr=2340.1041999999998&bscr=334.3006&aq=-2716569085571137827&elckey=7921950696964620491",
-   "konum": "Türkiye",
-   "kaynak": "jooble",
-   "yayin_tarihi": "2026-12-17",
-   "ilk_gorulme": "2026-12-19T12:48:28.142481+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "henuz_kontrol_edilmedi",
-    "kontrol_zamani": null,
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "junior",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "Junior Software Engineer olarak yazılım çözümleri tasarlama, geliştirme ve kurma; kod yazma ve işlevselliği dokümante etme görevleri.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": "0-3 yıl deneyimi olanlar",
-    "calisma_modeli": "belirsiz",
-    "ucretli": "belirsiz",
-    "teknolojiler": []
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "belirsiz",
-   "girisim": false,
-   "yayin": "2026-12-17",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Junior",
-   "firma_gorunen": "Sezzle",
-   "sehirler": [],
    "uzaktan": false
   },
   {
@@ -213,47 +172,6 @@
    "ilan_turu": "is",
    "seviye_etiketi": "Junior",
    "firma_gorunen": "Kariyer Radarı",
-   "sehirler": [],
-   "uzaktan": false
-  },
-  {
-   "kimlik": "135f3819cbac66c5",
-   "firma": "Roamless",
-   "baslik": "QA Intern",
-   "url": "https://tr.jooble.org/desc/4678334060626705932?ckey=software+engineering+intern&rgn=0&pos=25&elckey=-5416678723401982484&p=1&aq=3665660595473640358&cid=215&jobAge=110&relb=100&brelb=100&bscr=3982.818&scr=3982.8180000000007",
-   "konum": "Türkiye",
-   "kaynak": "jooble",
-   "yayin_tarihi": "2026-12-15",
-   "ilk_gorulme": "2026-12-19T12:48:28.142481+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "henuz_kontrol_edilmedi",
-    "kontrol_zamani": null,
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "staj",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "Roamless uygulamasını test etmek için bir QA stajyeri aranıyor; ekip, uygulamanın kalitesini kontrol edecek bir staj pozisyonu sunuyor.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": "Bilgisayar mühendisliği, yazılım mühendisliği veya ilgili alanlardan yeni mezun olanlar",
-    "calisma_modeli": "belirsiz",
-    "ucretli": "belirsiz",
-    "teknolojiler": []
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "belirsiz",
-   "girisim": false,
-   "yayin": "2026-12-15",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Staj",
-   "firma_gorunen": "Roamless",
    "sehirler": [],
    "uzaktan": false
   },
@@ -861,50 +779,6 @@
    "uzaktan": true
   },
   {
-   "kimlik": "450c6a987c3b71cf",
-   "firma": "TR01 (FCRS = TR001) Novartis Sağlık, Gıda ve Tarım Ürünleri ...",
-   "baslik": "Long Term IT Intern, AI & Power Platform",
-   "url": "https://tr.jooble.org/desc/4212678374451381798?ckey=software+intern&rgn=0&pos=70&elckey=-8255290340507185677&p=1&aq=-1330196106544775311&cid=215&jobAge=1094&relb=100&brelb=100&bscr=2051.3013&scr=2051.3013",
-   "konum": "İstanbul",
-   "kaynak": "jooble",
-   "yayin_tarihi": "2026-11-04",
-   "ilk_gorulme": "2026-12-19T12:48:28.142481+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "henuz_kontrol_edilmedi",
-    "kontrol_zamani": null,
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "uzun_donem_staj",
-   "rol": "yapay_zeka",
-   "yapay_zeka": "arti",
-   "ayrinti": {
-    "ozet": "Novartis Türkiye IT/OT ekibinde, yapay zekâ ve Power Platform alanlarında uzun dönemli IT stajyeri olarak çalışılacak.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği veya Yönetim Bilişim Sistemleri…",
-    "calisma_modeli": "ofis",
-    "ucretli": "belirsiz",
-    "teknolojiler": []
-   },
-   "alanlar": [
-    "yazilim",
-    "yapay_zeka"
-   ],
-   "calisma_modeli": "yerinde",
-   "girisim": false,
-   "yayin": "2026-11-04",
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Uzun dönem staj",
-   "firma_gorunen": "TR01 Novartis Sağlık, Gıda ve Tarım Ürünleri ",
-   "sehirler": [
-    "istanbul"
-   ],
-   "uzaktan": false
-  },
-  {
    "kimlik": "6cf2ecbeead743aa",
    "firma": "Commencis",
    "baslik": "Future Commencer Summer Internship Program",
@@ -1277,50 +1151,6 @@
    "sehirler": [
     "istanbul"
    ],
-   "uzaktan": false
-  },
-  {
-   "kimlik": "c7dbdd75f988c18f",
-   "firma": "SMARTİN BİLGİ TEKNOLOJİLERİ HİZM. TİC. LTD. ŞTİ.",
-   "baslik": "Next.js Fullstack Typescript bootcamp",
-   "url": "https://smartin.com.tr/career.html#5fa8d53a",
-   "konum": "",
-   "kaynak": "kariyer_sayfasi",
-   "yayin_tarihi": "",
-   "ilk_gorulme": "2026-12-19T12:48:28.142481+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-12-21T16:42:48.834820+00:00",
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "yeni_mezun",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "Next.js framework'ünü mentörler eşliğinde öğrenmeyi hedefleyen bir bootcamp programıdır. Katılım için firmayla yapılan ön görüşmenin olumlu tamamlanması gerekir.",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": "Next.js konusunda derinleşmemiş ve firmayla ön görüşmeyi olumlu tamamlamış adaylar",
-    "calisma_modeli": "belirsiz",
-    "ucretli": "belirsiz",
-    "teknolojiler": [
-     "Next.js",
-     "TypeScript"
-    ]
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "belirsiz",
-   "girisim": false,
-   "yayin": null,
-   "surekli_acik": false,
-   "ilan_turu": "egitim",
-   "seviye_etiketi": "Eğitim programı",
-   "firma_gorunen": "SMARTİN BİLGİ",
-   "sehirler": [],
    "uzaktan": false
   }
  ]

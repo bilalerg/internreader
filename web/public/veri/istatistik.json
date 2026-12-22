@@ -1,19 +1,19 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-21T19:43:27.088784+03:00",
+ "guncelleme": "2026-12-22T17:40:34.224271+03:00",
  "takip_edilen_firma": 3442,
  "taranan_firma": 1022,
  "firma_faaliyeti": {
-  "faal": 181,
-  "belirsiz": 3258,
+  "faal": 183,
+  "belirsiz": 3256,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 10147,
- "ogrenci_ilani": 30,
+ "aktif_ilan": 10537,
+ "ogrenci_ilani": 26,
  "sehirler": {
-  "uzaktan": 1449,
-  "istanbul": 799,
-  "ankara": 182,
+  "uzaktan": 1460,
+  "istanbul": 806,
+  "ankara": 183,
   "izmir": 95,
   "kocaeli": 66,
   "bursa": 64,
@@ -155,19 +155,19 @@
    "uygun": false
   },
   {
+   "baslik": "SAP Process Expert - Intralogistics to Demand (I2D)",
+   "firma": "Bosch",
+   "seviye": "deneyimli",
+   "rol": "diger_teknik",
+   "gerekce": "SAP süreç uzmanı; ERP danışmanlığı ve uyarlama",
+   "uygun": false
+  },
+  {
    "baslik": "Become a Luxury Brand Evaluator in Palm Beach Gardens, US",
    "firma": "Cxg",
    "seviye": "belirsiz",
    "rol": "teknik_degil",
    "gerekce": "Lüks marka değerlendirme, deneyim şartı belirtilmemiş freelance iş",
-   "uygun": false
-  },
-  {
-   "baslik": "ServiceNow Technical Delivery Lead & PMO Consultant",
-   "firma": "Bilge Adam",
-   "seviye": "deneyimli",
-   "rol": "diger_teknik",
-   "gerekce": "Kıdemli ServiceNow teslimat lideri ve PMO danışmanlığı",
    "uygun": false
   },
   {
@@ -220,28 +220,28 @@
   }
  ],
  "huni": {
-  "aktif": 10147,
-  "konum_disi": 7154,
+  "aktif": 10537,
+  "konum_disi": 7522,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1587,
-   "deneyimli": 1025,
+   "belirsiz": 1591,
+   "deneyimli": 1041,
    "junior": 144,
-   "staj": 132,
+   "staj": 133,
    "yari_zamanli": 54,
-   "yeni_mezun": 37,
+   "yeni_mezun": 38,
    "uzun_donem_staj": 14
   },
   "rol": {
-   "teknik_degil": 1783,
-   "yazilim": 571,
-   "diger_teknik": 482,
+   "teknik_degil": 1797,
+   "yazilim": 575,
+   "diger_teknik": 486,
    "veri": 79,
    "yapay_zeka": 78
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 60,
-   "yayinda": 30,
+   "basvuru_dogrulanamadi": 64,
+   "yayinda": 26,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
