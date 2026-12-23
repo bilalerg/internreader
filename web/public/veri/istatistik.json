@@ -1,29 +1,29 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-22T17:40:34.224271+03:00",
+ "guncelleme": "2026-12-23T17:40:20.272375+03:00",
  "takip_edilen_firma": 3442,
  "taranan_firma": 1022,
  "firma_faaliyeti": {
-  "faal": 183,
-  "belirsiz": 3256,
+  "faal": 180,
+  "belirsiz": 3259,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 10537,
- "ogrenci_ilani": 26,
+ "aktif_ilan": 10514,
+ "ogrenci_ilani": 24,
  "sehirler": {
-  "uzaktan": 1460,
-  "istanbul": 806,
-  "ankara": 183,
-  "izmir": 95,
+  "uzaktan": 1457,
+  "istanbul": 824,
+  "ankara": 189,
+  "izmir": 98,
   "kocaeli": 66,
   "bursa": 64,
   "adana": 58,
   "antalya": 56,
   "tekirdag": 53,
   "kayseri": 52,
-  "konya": 50,
+  "konya": 51,
+  "trabzon": 51,
   "gaziantep": 50,
-  "trabzon": 50,
   "samsun": 50,
   "sakarya": 3
  },
@@ -155,6 +155,14 @@
    "uygun": false
   },
   {
+   "baslik": "Veritabanı Uzmanı",
+   "firma": "Kariyer Radarı",
+   "seviye": "deneyimli",
+   "rol": "veri",
+   "gerekce": "Unvanda uzman geçiyor, veritabanı işi veri alanında",
+   "uygun": false
+  },
+  {
    "baslik": "SAP Process Expert - Intralogistics to Demand (I2D)",
    "firma": "Bosch",
    "seviye": "deneyimli",
@@ -209,43 +217,35 @@
    "rol": "yapay_zeka",
    "gerekce": "Senior seviye generative AI ve LLM uzmanlığı",
    "uygun": false
-  },
-  {
-   "baslik": "Principal Software Engineer- Observability",
-   "firma": "Hubspot",
-   "seviye": "deneyimli",
-   "rol": "yazilim",
-   "gerekce": "Principal unvanı, gözlemlenebilirlik yazılım geliştirme",
-   "uygun": false
   }
  ],
  "huni": {
-  "aktif": 10537,
-  "konum_disi": 7522,
+  "aktif": 10514,
+  "konum_disi": 7500,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1591,
-   "deneyimli": 1041,
-   "junior": 144,
-   "staj": 133,
-   "yari_zamanli": 54,
-   "yeni_mezun": 38,
+   "belirsiz": 1596,
+   "deneyimli": 1034,
+   "junior": 143,
+   "staj": 136,
+   "yari_zamanli": 52,
+   "yeni_mezun": 39,
    "uzun_donem_staj": 14
   },
   "rol": {
-   "teknik_degil": 1797,
-   "yazilim": 575,
-   "diger_teknik": 486,
-   "veri": 79,
-   "yapay_zeka": 78
+   "teknik_degil": 1815,
+   "yazilim": 573,
+   "diger_teknik": 472,
+   "yapay_zeka": 79,
+   "veri": 75
   },
   "ogrenciye_uygun": {
    "basvuru_dogrulanamadi": 64,
-   "yayinda": 26,
+   "yayinda": 24,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 280,
+  "belirsiz_seviye_hedef_rol": 276,
   "ogrenci_seviye_diger_teknik": 63,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
@@ -278,18 +278,18 @@
    "Information Technology: Long Term IT Intern, AI & Power Platform",
    "Analog Devices: RF Design Engineering Summer Intern",
    "Analog Devices: Associate Engineer, RF Design Engineering",
+   "Kariyer Radarı: SAP İş Analisti (Finans)",
+   "Softtech: Yetenek Kuşağı",
    "Magnum ICC TR MSO/SU: Production Intern",
    "DEMSAY ELEKTRONİK San. ve Tic. A.Ş: Ar-Ge Merkezi Staj Programı",
    "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
    "Analog Devices: RF Design Engineering Intern",
    "Valven: New Graduate Program",
-   "Bosch: Development Engineer Smart Start",
    "TÜBİTAK SAGE: Bursiyer",
-   "Analog Devices: Associate Designer, Layout",
-   "Analog Devices: Analog/Mixed Signal Engineering Intern",
-   "Kariyer Radarı: Sistem Mühendisi",
    "KoçSistem: KoçSistem Level Up",
-   "TÜBİTAK BİLGEM: Part-Time Candidate Researcher"
+   "TÜBİTAK BİLGEM: Part-Time Candidate Researcher",
+   "MİKROELEKTRONİK ARAŞTIRMA GELİŞTİRME TASARIM VE TİCARET LTD. ŞTİ: Junior Linux System Engineer",
+   "Softtech: Road to Tech Stajyer"
   ]
  }
 }
