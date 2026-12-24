@@ -1,28 +1,28 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-23T17:40:20.272375+03:00",
+ "guncelleme": "2026-12-24T17:44:53.997133+03:00",
  "takip_edilen_firma": 3442,
  "taranan_firma": 1022,
  "firma_faaliyeti": {
-  "faal": 180,
-  "belirsiz": 3259,
+  "faal": 179,
+  "belirsiz": 3260,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 10514,
- "ogrenci_ilani": 24,
+ "aktif_ilan": 10214,
+ "ogrenci_ilani": 27,
  "sehirler": {
-  "uzaktan": 1457,
-  "istanbul": 824,
-  "ankara": 189,
-  "izmir": 98,
-  "kocaeli": 66,
-  "bursa": 64,
+  "uzaktan": 1430,
+  "istanbul": 808,
+  "ankara": 187,
+  "izmir": 95,
+  "kocaeli": 67,
+  "bursa": 65,
   "adana": 58,
   "antalya": 56,
   "tekirdag": 53,
-  "kayseri": 52,
-  "konya": 51,
   "trabzon": 51,
+  "konya": 51,
+  "kayseri": 51,
   "gaziantep": 50,
   "samsun": 50,
   "sakarya": 3
@@ -163,19 +163,19 @@
    "uygun": false
   },
   {
-   "baslik": "SAP Process Expert - Intralogistics to Demand (I2D)",
-   "firma": "Bosch",
-   "seviye": "deneyimli",
-   "rol": "diger_teknik",
-   "gerekce": "SAP süreç uzmanı; ERP danışmanlığı ve uyarlama",
-   "uygun": false
-  },
-  {
    "baslik": "Become a Luxury Brand Evaluator in Palm Beach Gardens, US",
    "firma": "Cxg",
    "seviye": "belirsiz",
    "rol": "teknik_degil",
    "gerekce": "Lüks marka değerlendirme, deneyim şartı belirtilmemiş freelance iş",
+   "uygun": false
+  },
+  {
+   "baslik": "ServiceNow Technical Delivery Lead & PMO Consultant",
+   "firma": "Bilge Adam",
+   "seviye": "deneyimli",
+   "rol": "diger_teknik",
+   "gerekce": "Kıdemli ServiceNow teslimat lideri ve PMO danışmanlığı",
    "uygun": false
   },
   {
@@ -220,33 +220,33 @@
   }
  ],
  "huni": {
-  "aktif": 10514,
-  "konum_disi": 7500,
+  "aktif": 10214,
+  "konum_disi": 7245,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1596,
-   "deneyimli": 1034,
-   "junior": 143,
-   "staj": 136,
-   "yari_zamanli": 52,
+   "belirsiz": 1582,
+   "deneyimli": 1001,
+   "junior": 147,
+   "staj": 132,
+   "yari_zamanli": 54,
    "yeni_mezun": 39,
    "uzun_donem_staj": 14
   },
   "rol": {
-   "teknik_degil": 1815,
-   "yazilim": 573,
-   "diger_teknik": 472,
-   "yapay_zeka": 79,
-   "veri": 75
+   "teknik_degil": 1791,
+   "yazilim": 565,
+   "diger_teknik": 469,
+   "yapay_zeka": 76,
+   "veri": 68
   },
   "ogrenciye_uygun": {
    "basvuru_dogrulanamadi": 64,
-   "yayinda": 24,
+   "yayinda": 27,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 276,
-  "ogrenci_seviye_diger_teknik": 63,
+  "belirsiz_seviye_hedef_rol": 272,
+  "ogrenci_seviye_diger_teknik": 65,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -266,8 +266,8 @@
    "MULTİGOO BİLİŞİM ANONİM ŞİRKETİ: Frontend (React) Developer",
    "ESEN: Software Design Engineer",
    "MAGLAB OYUN TEKNOLOJİLERİ BİLİŞİM YAZILIM TASARIM YAYINCILIK TİCARET ANONİM ŞİRKETİ: Game Developer, On-Site Ankara · Full Time",
-   "Kariyer Radarı: Data Engineer",
-   "SİMOFUN OYUN TEKNOLOJİLERİ ANONİM ŞİRKETİ: Unity Oyun Geliştiricisi"
+   "SİMOFUN OYUN TEKNOLOJİLERİ ANONİM ŞİRKETİ: Unity Oyun Geliştiricisi",
+   "Pragmatike: Research Engineer, Privacy and Anonymization (Pacific Time)"
   ],
   "ornek_diger_teknik": [
    "Loom Games: Early Talent (All Teams)",
@@ -285,11 +285,11 @@
    "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
    "Analog Devices: RF Design Engineering Intern",
    "Valven: New Graduate Program",
+   "Siemens: Part Time Working Student (Automation Engineer)",
    "TÜBİTAK SAGE: Bursiyer",
    "KoçSistem: KoçSistem Level Up",
    "TÜBİTAK BİLGEM: Part-Time Candidate Researcher",
-   "MİKROELEKTRONİK ARAŞTIRMA GELİŞTİRME TASARIM VE TİCARET LTD. ŞTİ: Junior Linux System Engineer",
-   "Softtech: Road to Tech Stajyer"
+   "MİKROELEKTRONİK ARAŞTIRMA GELİŞTİRME TASARIM VE TİCARET LTD. ŞTİ: Junior Linux System Engineer"
   ]
  }
 }
