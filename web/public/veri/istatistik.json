@@ -1,22 +1,22 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-24T17:44:53.997133+03:00",
+ "guncelleme": "2026-12-25T17:40:19.328151+03:00",
  "takip_edilen_firma": 3442,
  "taranan_firma": 1022,
  "firma_faaliyeti": {
-  "faal": 179,
-  "belirsiz": 3260,
+  "faal": 177,
+  "belirsiz": 3262,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 10214,
- "ogrenci_ilani": 27,
+ "aktif_ilan": 9952,
+ "ogrenci_ilani": 28,
  "sehirler": {
-  "uzaktan": 1430,
-  "istanbul": 808,
-  "ankara": 187,
-  "izmir": 95,
+  "uzaktan": 1424,
+  "istanbul": 816,
+  "ankara": 186,
+  "izmir": 96,
   "kocaeli": 67,
-  "bursa": 65,
+  "bursa": 67,
   "adana": 58,
   "antalya": 56,
   "tekirdag": 53,
@@ -155,14 +155,6 @@
    "uygun": false
   },
   {
-   "baslik": "Veritabanı Uzmanı",
-   "firma": "Kariyer Radarı",
-   "seviye": "deneyimli",
-   "rol": "veri",
-   "gerekce": "Unvanda uzman geçiyor, veritabanı işi veri alanında",
-   "uygun": false
-  },
-  {
    "baslik": "Become a Luxury Brand Evaluator in Palm Beach Gardens, US",
    "firma": "Cxg",
    "seviye": "belirsiz",
@@ -217,36 +209,44 @@
    "rol": "yapay_zeka",
    "gerekce": "Senior seviye generative AI ve LLM uzmanlığı",
    "uygun": false
+  },
+  {
+   "baslik": "Software Architect",
+   "firma": "Roofstacks",
+   "seviye": "deneyimli",
+   "rol": "yazilim",
+   "gerekce": "Yazılım mimarı, en az 10 yıl deneyim",
+   "uygun": false
   }
  ],
  "huni": {
-  "aktif": 10214,
-  "konum_disi": 7245,
+  "aktif": 9952,
+  "konum_disi": 6978,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1582,
-   "deneyimli": 1001,
-   "junior": 147,
-   "staj": 132,
-   "yari_zamanli": 54,
+   "belirsiz": 1581,
+   "deneyimli": 1003,
+   "junior": 154,
+   "staj": 130,
+   "yari_zamanli": 53,
    "yeni_mezun": 39,
    "uzun_donem_staj": 14
   },
   "rol": {
-   "teknik_degil": 1791,
-   "yazilim": 565,
-   "diger_teknik": 469,
+   "teknik_degil": 1784,
+   "yazilim": 567,
+   "diger_teknik": 478,
    "yapay_zeka": 76,
-   "veri": 68
+   "veri": 69
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 64,
-   "yayinda": 27,
+   "basvuru_dogrulanamadi": 63,
+   "yayinda": 28,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
   "belirsiz_seviye_hedef_rol": 272,
-  "ogrenci_seviye_diger_teknik": 65,
+  "ogrenci_seviye_diger_teknik": 69,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -283,13 +283,13 @@
    "Magnum ICC TR MSO/SU: Production Intern",
    "DEMSAY ELEKTRONİK San. ve Tic. A.Ş: Ar-Ge Merkezi Staj Programı",
    "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
+   "Kariyer Radarı: BT Sistem Uzmanı",
    "Analog Devices: RF Design Engineering Intern",
    "Valven: New Graduate Program",
    "Siemens: Part Time Working Student (Automation Engineer)",
    "TÜBİTAK SAGE: Bursiyer",
    "KoçSistem: KoçSistem Level Up",
-   "TÜBİTAK BİLGEM: Part-Time Candidate Researcher",
-   "MİKROELEKTRONİK ARAŞTIRMA GELİŞTİRME TASARIM VE TİCARET LTD. ŞTİ: Junior Linux System Engineer"
+   "TÜBİTAK BİLGEM: Part-Time Candidate Researcher"
   ]
  }
 }
