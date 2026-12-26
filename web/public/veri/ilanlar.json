@@ -1,7 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-26T17:12:38.333803+03:00",
- "sayi": 26,
+ "guncelleme": "2026-12-27T01:12:16.808724+03:00",
+ "sayi": 25,
  "ilanlar": [
   {
    "kimlik": "c9185427d3a6b086",
@@ -941,49 +941,6 @@
    "surekli_acik": false,
    "ilan_turu": "is",
    "seviye_etiketi": "Junior",
-   "firma_gorunen": "Yuogsoftware",
-   "sehirler": [
-    "istanbul"
-   ],
-   "uzaktan": false
-  },
-  {
-   "kimlik": "f4cba0c18cdc0549",
-   "firma": "Yuogsoftware",
-   "baslik": "Stajyer",
-   "url": "https://yuogsoftware.com/kariyer#da0db493",
-   "konum": "Zaim Teknopark, İstanbul",
-   "kaynak": "kariyer_sayfasi",
-   "yayin_tarihi": "",
-   "ilk_gorulme": "2026-12-23T14:27:23.850430+00:00",
-   "dogrulama": {
-    "durum": "belirsiz",
-    "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-12-26T14:12:18.828136+00:00",
-    "acik_dogrulama_zamani": null,
-    "bayat": false
-   },
-   "seviye": "staj",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "",
-    "son_basvuru": null,
-    "ilan_tarihi": null,
-    "hedef": null,
-    "calisma_modeli": "belirsiz",
-    "ucretli": "belirsiz",
-    "teknolojiler": []
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "belirsiz",
-   "girisim": false,
-   "yayin": null,
-   "surekli_acik": false,
-   "ilan_turu": "is",
-   "seviye_etiketi": "Staj",
    "firma_gorunen": "Yuogsoftware",
    "sehirler": [
     "istanbul"

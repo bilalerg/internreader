@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-26T17:12:38.333803+03:00",
+ "guncelleme": "2026-12-27T01:12:16.808724+03:00",
  "takip_edilen_firma": 3442,
  "taranan_firma": 1022,
  "firma_faaliyeti": {
@@ -8,11 +8,11 @@
   "belirsiz": 3264,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 10044,
- "ogrenci_ilani": 26,
+ "aktif_ilan": 10086,
+ "ogrenci_ilani": 25,
  "sehirler": {
-  "uzaktan": 1424,
-  "istanbul": 809,
+  "uzaktan": 1423,
+  "istanbul": 808,
   "ankara": 182,
   "izmir": 97,
   "kocaeli": 67,
@@ -220,33 +220,33 @@
   }
  ],
  "huni": {
-  "aktif": 10044,
-  "konum_disi": 7084,
+  "aktif": 10086,
+  "konum_disi": 7124,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1570,
-   "deneyimli": 993,
-   "junior": 148,
+   "belirsiz": 1571,
+   "deneyimli": 992,
+   "junior": 150,
    "staj": 138,
    "yari_zamanli": 56,
    "yeni_mezun": 40,
    "uzun_donem_staj": 15
   },
   "rol": {
-   "teknik_degil": 1779,
+   "teknik_degil": 1780,
    "yazilim": 556,
-   "diger_teknik": 481,
+   "diger_teknik": 482,
    "yapay_zeka": 77,
    "veri": 67
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 63,
-   "yayinda": 27,
+   "basvuru_dogrulanamadi": 64,
+   "yayinda": 26,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
   "belirsiz_seviye_hedef_rol": 271,
-  "ogrenci_seviye_diger_teknik": 70,
+  "ogrenci_seviye_diger_teknik": 71,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
