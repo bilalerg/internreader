@@ -1,28 +1,28 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-25T17:40:19.328151+03:00",
+ "guncelleme": "2026-12-26T17:12:38.333803+03:00",
  "takip_edilen_firma": 3442,
  "taranan_firma": 1022,
  "firma_faaliyeti": {
-  "faal": 177,
-  "belirsiz": 3262,
+  "faal": 175,
+  "belirsiz": 3264,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 9952,
- "ogrenci_ilani": 28,
+ "aktif_ilan": 10044,
+ "ogrenci_ilani": 26,
  "sehirler": {
   "uzaktan": 1424,
-  "istanbul": 816,
-  "ankara": 186,
-  "izmir": 96,
+  "istanbul": 809,
+  "ankara": 182,
+  "izmir": 97,
   "kocaeli": 67,
-  "bursa": 67,
+  "bursa": 66,
   "adana": 58,
-  "antalya": 56,
-  "tekirdag": 53,
+  "antalya": 57,
+  "tekirdag": 54,
   "trabzon": 51,
-  "konya": 51,
   "kayseri": 51,
+  "konya": 50,
   "gaziantep": 50,
   "samsun": 50,
   "sakarya": 3
@@ -220,33 +220,33 @@
   }
  ],
  "huni": {
-  "aktif": 9952,
-  "konum_disi": 6978,
+  "aktif": 10044,
+  "konum_disi": 7084,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1581,
-   "deneyimli": 1003,
-   "junior": 154,
-   "staj": 130,
-   "yari_zamanli": 53,
-   "yeni_mezun": 39,
-   "uzun_donem_staj": 14
+   "belirsiz": 1570,
+   "deneyimli": 993,
+   "junior": 148,
+   "staj": 138,
+   "yari_zamanli": 56,
+   "yeni_mezun": 40,
+   "uzun_donem_staj": 15
   },
   "rol": {
-   "teknik_degil": 1784,
-   "yazilim": 567,
-   "diger_teknik": 478,
-   "yapay_zeka": 76,
-   "veri": 69
+   "teknik_degil": 1779,
+   "yazilim": 556,
+   "diger_teknik": 481,
+   "yapay_zeka": 77,
+   "veri": 67
   },
   "ogrenciye_uygun": {
    "basvuru_dogrulanamadi": 63,
-   "yayinda": 28,
+   "yayinda": 27,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 272,
-  "ogrenci_seviye_diger_teknik": 69,
+  "belirsiz_seviye_hedef_rol": 271,
+  "ogrenci_seviye_diger_teknik": 70,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -278,7 +278,6 @@
    "Information Technology: Long Term IT Intern, AI & Power Platform",
    "Analog Devices: RF Design Engineering Summer Intern",
    "Analog Devices: Associate Engineer, RF Design Engineering",
-   "Kariyer Radarı: SAP İş Analisti (Finans)",
    "Softtech: Yetenek Kuşağı",
    "Magnum ICC TR MSO/SU: Production Intern",
    "DEMSAY ELEKTRONİK San. ve Tic. A.Ş: Ar-Ge Merkezi Staj Programı",
@@ -289,7 +288,8 @@
    "Siemens: Part Time Working Student (Automation Engineer)",
    "TÜBİTAK SAGE: Bursiyer",
    "KoçSistem: KoçSistem Level Up",
-   "TÜBİTAK BİLGEM: Part-Time Candidate Researcher"
+   "TÜBİTAK BİLGEM: Part-Time Candidate Researcher",
+   "MİKROELEKTRONİK ARAŞTIRMA GELİŞTİRME TASARIM VE TİCARET LTD. ŞTİ: Junior Linux System Engineer"
   ]
  }
 }
