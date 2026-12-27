@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-27T01:12:16.808724+03:00",
+ "guncelleme": "2026-12-27T17:06:08.930210+03:00",
  "sayi": 25,
  "ilanlar": [
   {
@@ -867,7 +867,7 @@
    "dogrulama": {
     "durum": "belirsiz",
     "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2026-12-25T14:40:18.201091+00:00",
+    "kontrol_zamani": "2026-12-27T14:06:07.845297+00:00",
     "acik_dogrulama_zamani": null,
     "bayat": false
    },
@@ -909,8 +909,8 @@
    "ilk_gorulme": "2026-12-25T14:19:45.486866+00:00",
    "dogrulama": {
     "durum": "belirsiz",
-    "neden": "ilk_basarili_listede_gorulmedi",
-    "kontrol_zamani": "2026-12-25T14:40:18.201091+00:00",
+    "neden": "coklu_ilan_sayfasi",
+    "kontrol_zamani": "2026-12-27T14:06:07.845297+00:00",
     "acik_dogrulama_zamani": null,
     "bayat": false
    },
