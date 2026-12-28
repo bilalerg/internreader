@@ -1,29 +1,29 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-27T17:06:08.930210+03:00",
- "takip_edilen_firma": 3442,
- "taranan_firma": 1022,
+ "guncelleme": "2026-12-28T20:46:51.024455+03:00",
+ "takip_edilen_firma": 3451,
+ "taranan_firma": 1035,
  "firma_faaliyeti": {
-  "faal": 176,
-  "belirsiz": 3263,
+  "faal": 179,
+  "belirsiz": 3269,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 10036,
- "ogrenci_ilani": 25,
+ "aktif_ilan": 10887,
+ "ogrenci_ilani": 23,
  "sehirler": {
-  "uzaktan": 1422,
-  "istanbul": 811,
-  "ankara": 182,
-  "izmir": 97,
-  "kocaeli": 67,
-  "bursa": 66,
+  "uzaktan": 1428,
+  "istanbul": 823,
+  "ankara": 179,
+  "izmir": 100,
+  "kocaeli": 66,
+  "bursa": 63,
   "adana": 58,
-  "antalya": 57,
-  "tekirdag": 54,
+  "antalya": 56,
+  "tekirdag": 53,
   "trabzon": 51,
   "kayseri": 51,
+  "gaziantep": 51,
   "konya": 50,
-  "gaziantep": 50,
   "samsun": 50,
   "sakarya": 3
  },
@@ -99,14 +99,6 @@
    "uygun": true
   },
   {
-   "baslik": "Junior Veri Bilimci",
-   "firma": "Skillbourg",
-   "seviye": "junior",
-   "rol": "veri",
-   "gerekce": "Junior veri bilimci pozisyonu",
-   "uygun": true
-  },
-  {
    "baslik": "Game Developer - New Grad",
    "firma": "Vertigo Games",
    "seviye": "yeni_mezun",
@@ -131,11 +123,19 @@
    "uygun": true
   },
   {
-   "baslik": "Veri Bilimci",
-   "firma": "Skillbourg",
-   "seviye": "yari_zamanli",
+   "baslik": "Long Term IT Intern, AI & Power Platform",
+   "firma": "TR01 Novartis Sağlık, Gıda ve Tarım Ürünleri ",
+   "seviye": "uzun_donem_staj",
+   "rol": "yapay_zeka",
+   "gerekce": "Uzun dönem BT stajı, AI ve Power Platform, AI bilgisi tercih",
+   "uygun": true
+  },
+  {
+   "baslik": "Junior Data Analyst - Turkey",
+   "firma": "Remote Labs SRL",
+   "seviye": "junior",
    "rol": "veri",
-   "gerekce": "Yarı zamanlı veri bilimci, canlı proje tercihi",
+   "gerekce": "Junior veri analisti, SQL ve raporlama işi",
    "uygun": true
   },
   {
@@ -220,33 +220,33 @@
   }
  ],
  "huni": {
-  "aktif": 10036,
-  "konum_disi": 7077,
+  "aktif": 10887,
+  "konum_disi": 7908,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1572,
-   "deneyimli": 990,
-   "junior": 149,
-   "staj": 137,
-   "yari_zamanli": 56,
+   "belirsiz": 1613,
+   "deneyimli": 988,
+   "junior": 143,
+   "staj": 131,
+   "yari_zamanli": 50,
    "yeni_mezun": 40,
-   "uzun_donem_staj": 15
+   "uzun_donem_staj": 14
   },
   "rol": {
-   "teknik_degil": 1776,
-   "yazilim": 556,
-   "diger_teknik": 483,
+   "teknik_degil": 1766,
+   "yazilim": 552,
+   "diger_teknik": 517,
    "yapay_zeka": 77,
    "veri": 67
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 64,
-   "yayinda": 26,
+   "basvuru_dogrulanamadi": 57,
+   "yayinda": 24,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 271,
-  "ogrenci_seviye_diger_teknik": 70,
+  "belirsiz_seviye_hedef_rol": 276,
+  "ogrenci_seviye_diger_teknik": 67,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -279,9 +279,7 @@
    "Analog Devices: RF Design Engineering Summer Intern",
    "Analog Devices: Associate Engineer, RF Design Engineering",
    "Softtech: Yetenek Kuşağı",
-   "Magnum ICC TR MSO/SU: Production Intern",
    "DEMSAY ELEKTRONİK San. ve Tic. A.Ş: Ar-Ge Merkezi Staj Programı",
-   "MESUT BİLGİSAYAR SAN.TİC.LTD.ŞTİ: Ağ İşletmenliği Stajyeri",
    "Kariyer Radarı: BT Sistem Uzmanı",
    "Analog Devices: RF Design Engineering Intern",
    "Valven: New Graduate Program",
@@ -289,7 +287,9 @@
    "TÜBİTAK SAGE: Bursiyer",
    "KoçSistem: KoçSistem Level Up",
    "TÜBİTAK BİLGEM: Part-Time Candidate Researcher",
-   "MİKROELEKTRONİK ARAŞTIRMA GELİŞTİRME TASARIM VE TİCARET LTD. ŞTİ: Junior Linux System Engineer"
+   "MİKROELEKTRONİK ARAŞTIRMA GELİŞTİRME TASARIM VE TİCARET LTD. ŞTİ: Junior Linux System Engineer",
+   "Softtech: Road to Tech Stajyer",
+   "Modanisa: Stajyer"
   ]
  }
 }
