@@ -1,20 +1,20 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-28T20:46:51.024455+03:00",
+ "guncelleme": "2026-12-29T18:57:43.556037+03:00",
  "takip_edilen_firma": 3451,
  "taranan_firma": 1035,
  "firma_faaliyeti": {
-  "faal": 179,
-  "belirsiz": 3269,
+  "faal": 186,
+  "belirsiz": 3262,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 10887,
- "ogrenci_ilani": 23,
+ "aktif_ilan": 10689,
+ "ogrenci_ilani": 16,
  "sehirler": {
-  "uzaktan": 1428,
-  "istanbul": 823,
+  "uzaktan": 1427,
+  "istanbul": 824,
   "ankara": 179,
-  "izmir": 100,
+  "izmir": 99,
   "kocaeli": 66,
   "bursa": 63,
   "adana": 58,
@@ -22,8 +22,8 @@
   "tekirdag": 53,
   "trabzon": 51,
   "kayseri": 51,
-  "gaziantep": 51,
   "konya": 50,
+  "gaziantep": 50,
   "samsun": 50,
   "sakarya": 3
  },
@@ -220,33 +220,33 @@
   }
  ],
  "huni": {
-  "aktif": 10887,
-  "konum_disi": 7908,
+  "aktif": 10689,
+  "konum_disi": 7715,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1613,
-   "deneyimli": 988,
-   "junior": 143,
-   "staj": 131,
-   "yari_zamanli": 50,
+   "belirsiz": 1607,
+   "deneyimli": 990,
+   "junior": 142,
+   "staj": 130,
+   "yari_zamanli": 51,
    "yeni_mezun": 40,
    "uzun_donem_staj": 14
   },
   "rol": {
-   "teknik_degil": 1766,
-   "yazilim": 552,
-   "diger_teknik": 517,
-   "yapay_zeka": 77,
-   "veri": 67
+   "teknik_degil": 1750,
+   "yazilim": 555,
+   "diger_teknik": 527,
+   "yapay_zeka": 76,
+   "veri": 66
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 57,
-   "yayinda": 24,
+   "basvuru_dogrulanamadi": 64,
+   "yayinda": 17,
    "hayalet": 2,
    "son_basvuru_gecti": 1
   },
-  "belirsiz_seviye_hedef_rol": 276,
-  "ogrenci_seviye_diger_teknik": 67,
+  "belirsiz_seviye_hedef_rol": 271,
+  "ogrenci_seviye_diger_teknik": 68,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -270,6 +270,7 @@
    "Pragmatike: Research Engineer, Privacy and Anonymization (Pacific Time)"
   ],
   "ornek_diger_teknik": [
+   "Secfix: Talent Partner (GTM)",
    "Loom Games: Early Talent (All Teams)",
    "Oakslab: Junior Finance Specialist (Part-time)",
    "BİLGİKURUMSAL YAZILIM TEKNOLOJİLERİ A.Ş.: Stajyer",
@@ -288,8 +289,7 @@
    "KoçSistem: KoçSistem Level Up",
    "TÜBİTAK BİLGEM: Part-Time Candidate Researcher",
    "MİKROELEKTRONİK ARAŞTIRMA GELİŞTİRME TASARIM VE TİCARET LTD. ŞTİ: Junior Linux System Engineer",
-   "Softtech: Road to Tech Stajyer",
-   "Modanisa: Stajyer"
+   "Softtech: Road to Tech Stajyer"
   ]
  }
 }
