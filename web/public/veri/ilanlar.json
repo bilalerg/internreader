@@ -1,8 +1,42 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-31T18:08:58.397050+03:00",
- "sayi": 16,
+ "guncelleme": "2026-12-31T23:05:12.244340+03:00",
+ "sayi": 17,
  "ilanlar": [
+  {
+   "kimlik": "e897785fa3506250",
+   "firma": "Voodoo",
+   "baslik": "Game Developer - Junior profile (0-2 years experience) ",
+   "url": "https://jobs.ashbyhq.com/voodoo/34817351-561c-4758-bad9-30d07f8cbdb0",
+   "konum": "Paris (uzaktan)",
+   "kaynak": "ashby",
+   "yayin_tarihi": "2026-12-31",
+   "ilk_gorulme": "2026-12-31T19:59:46.420606+00:00",
+   "dogrulama": {
+    "durum": "acik",
+    "neden": "ats_acik_ilan_listesinde",
+    "kontrol_zamani": null,
+    "acik_dogrulama_zamani": "2026-12-31T19:59:46.420606+00:00",
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": null,
+   "alanlar": [
+    "yazilim",
+    "oyun"
+   ],
+   "calisma_modeli": "uzaktan",
+   "girisim": false,
+   "yayin": "2026-12-31",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Voodoo",
+   "sehirler": [],
+   "uzaktan": true
+  },
   {
    "kimlik": "78a5773545307a2a",
    "firma": "Midas",
