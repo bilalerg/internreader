@@ -1,7 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-31T23:05:12.244340+03:00",
- "sayi": 17,
+ "guncelleme": "2027-01-01T10:21:24.342565+03:00",
+ "sayi": 16,
  "ilanlar": [
   {
    "kimlik": "e897785fa3506250",
@@ -16,13 +16,24 @@
     "durum": "acik",
     "neden": "ats_acik_ilan_listesinde",
     "kontrol_zamani": null,
-    "acik_dogrulama_zamani": "2026-12-31T19:59:46.420606+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T07:15:38.558532+00:00",
     "bayat": false
    },
    "seviye": "junior",
    "rol": "yazilim",
    "yapay_zeka": "yok",
-   "ayrinti": null,
+   "ayrinti": {
+    "ozet": "Voodoo'nun yeni kurulan dahili stüdyosunda, puzzle veya midcore bir oyunun geliştirilmesinde Unity ve C# ile oyun mantığı ve sistemleri yazılacak; mevcut kod tabanı iyileştirilecek.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "0-2 yıl deneyimli, iyi bir mühendislik okulundan yeni mezun adaylar",
+    "calisma_modeli": "ofis",
+    "ucretli": "evet",
+    "teknolojiler": [
+     "Unity",
+     "C#"
+    ]
+   },
    "alanlar": [
     "yazilim",
     "oyun"
@@ -556,51 +567,6 @@
    "surekli_acik": false,
    "ilan_turu": "is",
    "seviye_etiketi": "Staj",
-   "firma_gorunen": "Commencis",
-   "sehirler": [
-    "istanbul"
-   ],
-   "uzaktan": false
-  },
-  {
-   "kimlik": "3936cb1a8411f8ef",
-   "firma": "Commencis",
-   "baslik": "Commencis Cloud Camp 2027",
-   "url": "https://jobs.lever.co/commencis/a034ff92-231b-4f01-9154-57614a7804e9",
-   "konum": "Istanbul, Turkey",
-   "kaynak": "lever",
-   "yayin_tarihi": "2026-10-26",
-   "ilk_gorulme": "2026-10-29T14:21:09.432121+00:00",
-   "dogrulama": {
-    "durum": "acik",
-    "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "acik_dogrulama_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "bayat": false
-   },
-   "seviye": "staj",
-   "rol": "yazilim",
-   "yapay_zeka": "yok",
-   "ayrinti": {
-    "ozet": "6 haftalık online bulut eğitimi programı; AWS onaylı sertifika, seçilenlere staj ve iş fırsatı sunulur. Ocak-Şubat 2027 arasında salı ve perşembe akşamları yapılır.",
-    "son_basvuru": "2026-12-31",
-    "ilan_tarihi": null,
-    "hedef": "3. sınıf ve üzeri üniversite öğrencileri",
-    "calisma_modeli": "uzaktan",
-    "ucretli": "hayir",
-    "teknolojiler": [
-     "AWS"
-    ]
-   },
-   "alanlar": [
-    "yazilim"
-   ],
-   "calisma_modeli": "uzaktan",
-   "girisim": false,
-   "yayin": "2026-10-26",
-   "surekli_acik": false,
-   "ilan_turu": "egitim",
-   "seviye_etiketi": "Eğitim programı",
    "firma_gorunen": "Commencis",
    "sehirler": [
     "istanbul"

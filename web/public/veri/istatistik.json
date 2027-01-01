@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-31T23:05:12.244340+03:00",
+ "guncelleme": "2027-01-01T10:21:24.342565+03:00",
  "takip_edilen_firma": 3451,
  "taranan_firma": 1034,
  "firma_faaliyeti": {
@@ -8,14 +8,14 @@
   "belirsiz": 3265,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 10441,
- "ogrenci_ilani": 17,
+ "aktif_ilan": 10312,
+ "ogrenci_ilani": 16,
  "sehirler": {
-  "uzaktan": 1404,
-  "istanbul": 814,
+  "uzaktan": 1403,
+  "istanbul": 815,
   "ankara": 178,
-  "izmir": 83,
-  "kocaeli": 67,
+  "izmir": 82,
+  "kocaeli": 68,
   "bursa": 63,
   "adana": 58,
   "antalya": 56,
@@ -139,19 +139,19 @@
    "uygun": true
   },
   {
+   "baslik": "Talent Partner (GTM)",
+   "firma": "Secfix",
+   "seviye": "deneyimli",
+   "rol": "teknik_degil",
+   "gerekce": "4+ yıl GTM işe alım deneyimi isteniyor",
+   "uygun": false
+  },
+  {
    "baslik": "Education Strategy & Development Analyst / Associate",
    "firma": "Constructor Tech",
    "seviye": "junior",
    "rol": "teknik_degil",
    "gerekce": "Eğitim stratejisi analisti, strateji ve kurumsal gelişim ağırlıklı",
-   "uygun": false
-  },
-  {
-   "baslik": "Founding Recruiter (tech freelance) ",
-   "firma": "Pragmatike",
-   "seviye": "deneyimli",
-   "rol": "teknik_degil",
-   "gerekce": "5+ yıl teknik işe alım deneyimi isteniyor",
    "uygun": false
   },
   {
@@ -220,33 +220,33 @@
   }
  ],
  "huni": {
-  "aktif": 10441,
-  "konum_disi": 7513,
+  "aktif": 10312,
+  "konum_disi": 7386,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1600,
-   "deneyimli": 953,
+   "belirsiz": 1566,
+   "deneyimli": 984,
    "junior": 140,
    "staj": 130,
-   "yari_zamanli": 51,
-   "yeni_mezun": 40,
+   "yari_zamanli": 50,
+   "yeni_mezun": 42,
    "uzun_donem_staj": 14
   },
   "rol": {
-   "teknik_degil": 1716,
-   "yazilim": 545,
-   "diger_teknik": 530,
+   "teknik_degil": 1780,
+   "yazilim": 543,
+   "diger_teknik": 465,
    "yapay_zeka": 73,
-   "veri": 64
+   "veri": 65
   },
   "ogrenciye_uygun": {
    "basvuru_dogrulanamadi": 64,
-   "yayinda": 18,
+   "yayinda": 17,
    "hayalet": 2,
-   "son_basvuru_gecti": 1
+   "son_basvuru_gecti": 2
   },
-  "belirsiz_seviye_hedef_rol": 267,
-  "ogrenci_seviye_diger_teknik": 69,
+  "belirsiz_seviye_hedef_rol": 263,
+  "ogrenci_seviye_diger_teknik": 65,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -270,7 +270,6 @@
    "Pragmatike: Research Engineer, Privacy and Anonymization (Pacific Time)"
   ],
   "ornek_diger_teknik": [
-   "Secfix: Talent Partner (GTM)",
    "Loom Games: Early Talent (All Teams)",
    "Oakslab: Junior Finance Specialist (Part-time)",
    "BİLGİKURUMSAL YAZILIM TEKNOLOJİLERİ A.Ş.: Stajyer",
@@ -289,7 +288,8 @@
    "KoçSistem: KoçSistem Level Up",
    "TÜBİTAK BİLGEM: Part-Time Candidate Researcher",
    "MİKROELEKTRONİK ARAŞTIRMA GELİŞTİRME TASARIM VE TİCARET LTD. ŞTİ: Junior Linux System Engineer",
-   "Softtech: Road to Tech Stajyer"
+   "Softtech: Road to Tech Stajyer",
+   "Modanisa: Stajyer"
   ]
  }
 }
