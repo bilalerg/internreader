@@ -1,21 +1,21 @@
 {
  "surum": 1,
- "guncelleme": "2027-01-01T10:21:24.342565+03:00",
+ "guncelleme": "2027-01-01T18:35:14.216736+03:00",
  "takip_edilen_firma": 3451,
- "taranan_firma": 1034,
+ "taranan_firma": 1042,
  "firma_faaliyeti": {
   "faal": 183,
   "belirsiz": 3265,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 10312,
- "ogrenci_ilani": 16,
+ "aktif_ilan": 10385,
+ "ogrenci_ilani": 19,
  "sehirler": {
-  "uzaktan": 1403,
-  "istanbul": 815,
-  "ankara": 178,
-  "izmir": 82,
-  "kocaeli": 68,
+  "uzaktan": 1416,
+  "istanbul": 817,
+  "ankara": 191,
+  "izmir": 81,
+  "kocaeli": 69,
   "bursa": 63,
   "adana": 58,
   "antalya": 56,
@@ -187,6 +187,14 @@
    "uygun": false
   },
   {
+   "baslik": "Staj",
+   "firma": "AYDIN",
+   "seviye": "staj",
+   "rol": "diger_teknik",
+   "gerekce": "Elektronik sanayi stajı, görev detayı yok",
+   "uygun": false
+  },
+  {
    "baslik": "Early Talent (All Teams)",
    "firma": "Loom Games",
    "seviye": "yeni_mezun",
@@ -209,44 +217,36 @@
    "rol": "yapay_zeka",
    "gerekce": "Senior seviye generative AI ve LLM uzmanlığı",
    "uygun": false
-  },
-  {
-   "baslik": "Software Architect",
-   "firma": "Roofstacks",
-   "seviye": "deneyimli",
-   "rol": "yazilim",
-   "gerekce": "Yazılım mimarı, en az 10 yıl deneyim",
-   "uygun": false
   }
  ],
  "huni": {
-  "aktif": 10312,
-  "konum_disi": 7386,
+  "aktif": 10385,
+  "konum_disi": 7377,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1566,
-   "deneyimli": 984,
+   "belirsiz": 1604,
+   "deneyimli": 1005,
+   "staj": 143,
    "junior": 140,
-   "staj": 130,
+   "yeni_mezun": 51,
    "yari_zamanli": 50,
-   "yeni_mezun": 42,
-   "uzun_donem_staj": 14
+   "uzun_donem_staj": 15
   },
   "rol": {
-   "teknik_degil": 1780,
-   "yazilim": 543,
-   "diger_teknik": 465,
-   "yapay_zeka": 73,
-   "veri": 65
+   "teknik_degil": 1812,
+   "yazilim": 561,
+   "diger_teknik": 493,
+   "yapay_zeka": 76,
+   "veri": 66
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 64,
-   "yayinda": 17,
+   "basvuru_dogrulanamadi": 63,
+   "yayinda": 20,
    "hayalet": 2,
    "son_basvuru_gecti": 2
   },
-  "belirsiz_seviye_hedef_rol": 263,
-  "ogrenci_seviye_diger_teknik": 65,
+  "belirsiz_seviye_hedef_rol": 274,
+  "ogrenci_seviye_diger_teknik": 77,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -270,10 +270,13 @@
    "Pragmatike: Research Engineer, Privacy and Anonymization (Pacific Time)"
   ],
   "ornek_diger_teknik": [
+   "AYDIN YAZILIM VE ELEKTRONİK SANAYİ ANONİM ŞİRKETİ: Staj",
    "Loom Games: Early Talent (All Teams)",
+   "GÖRSENTAM TARIM TEKNOLOJİLERİ: Elektronik Donanım Stajyeri",
    "Oakslab: Junior Finance Specialist (Part-time)",
    "BİLGİKURUMSAL YAZILIM TEKNOLOJİLERİ A.Ş.: Stajyer",
    "RENA MEKATRONİK SİSTEMLERİ SAN. VE TİC. LTD.ŞTİ: Stajyer Mühendis (Tüm Bölümler)",
+   "KORDSA: Future Reinforcers Long Term Internship Program",
    "Siemens: Part-Time Working Student – Talents with Disabilities",
    "Information Technology: Long Term IT Intern, AI & Power Platform",
    "Analog Devices: RF Design Engineering Summer Intern",
@@ -286,10 +289,7 @@
    "Siemens: Part Time Working Student (Automation Engineer)",
    "TÜBİTAK SAGE: Bursiyer",
    "KoçSistem: KoçSistem Level Up",
-   "TÜBİTAK BİLGEM: Part-Time Candidate Researcher",
-   "MİKROELEKTRONİK ARAŞTIRMA GELİŞTİRME TASARIM VE TİCARET LTD. ŞTİ: Junior Linux System Engineer",
-   "Softtech: Road to Tech Stajyer",
-   "Modanisa: Stajyer"
+   "TÜBİTAK BİLGEM: Part-Time Candidate Researcher"
   ]
  }
 }

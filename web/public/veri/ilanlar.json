@@ -1,7 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2027-01-01T10:21:24.342565+03:00",
- "sayi": 16,
+ "guncelleme": "2027-01-01T18:35:14.216736+03:00",
+ "sayi": 19,
  "ilanlar": [
   {
    "kimlik": "e897785fa3506250",
@@ -13,10 +13,10 @@
    "yayin_tarihi": "2026-12-31",
    "ilk_gorulme": "2026-12-31T19:59:46.420606+00:00",
    "dogrulama": {
-    "durum": "acik",
-    "neden": "ats_acik_ilan_listesinde",
-    "kontrol_zamani": null,
-    "acik_dogrulama_zamani": "2027-01-01T07:15:38.558532+00:00",
+    "durum": "belirsiz",
+    "neden": "tek_ilan_basligi_dogrulanamadi",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T15:24:58.012381+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -60,8 +60,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "acik_dogrulama_zamani": "2026-12-31T15:08:44.104847+00:00",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T15:35:04.102001+00:00",
     "bayat": false
    },
    "seviye": "yeni_mezun",
@@ -103,8 +103,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "acik_dogrulama_zamani": "2026-12-31T15:08:44.104847+00:00",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T15:35:04.102001+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -152,8 +152,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "acik_dogrulama_zamani": "2026-12-31T15:08:44.104847+00:00",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T15:35:04.102001+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -202,8 +202,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "acik_dogrulama_zamani": "2026-12-31T15:08:44.104847+00:00",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T15:35:04.102001+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -250,8 +250,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "acik_dogrulama_zamani": "2026-12-31T15:08:44.104847+00:00",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T15:35:04.102001+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -298,8 +298,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "acik_dogrulama_zamani": "2026-12-31T15:08:44.104847+00:00",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T15:35:04.102001+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -346,8 +346,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "acik_dogrulama_zamani": "2026-12-31T15:08:44.104847+00:00",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T15:35:04.102001+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -394,8 +394,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "acik_dogrulama_zamani": "2026-12-31T15:08:44.104847+00:00",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T15:35:04.102001+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -442,8 +442,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "acik_dogrulama_zamani": "2026-12-31T15:08:44.104847+00:00",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T15:35:04.102001+00:00",
     "bayat": false
    },
    "seviye": "junior",
@@ -490,8 +490,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "ilan_sayfasinda_etkin_basvuru_kontrolu",
-    "kontrol_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "acik_dogrulama_zamani": "2026-12-31T15:08:44.104847+00:00",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T15:35:04.102001+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -537,8 +537,8 @@
    "dogrulama": {
     "durum": "acik",
     "neden": "lever_ilanina_ozel_basvuru_baglantisi",
-    "kontrol_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "acik_dogrulama_zamani": "2026-12-31T15:08:44.104847+00:00",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T15:35:04.102001+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -574,19 +574,126 @@
    "uzaktan": false
   },
   {
+   "kimlik": "ccdaff1febae8321",
+   "firma": "GÖRSENTAM TARIM TEKNOLOJİLERİ",
+   "baslik": "Mobil Uygulama Geliştirici Stajyeri",
+   "url": "https://www.gorsentam.com/kariyer#6535e529",
+   "konum": "",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "",
+   "ilk_gorulme": "2027-01-01T15:24:58.012381+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "coklu_ilan_sayfasi",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "staj",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": null,
+    "calisma_modeli": "belirsiz",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "belirsiz",
+   "girisim": true,
+   "yayin": null,
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Staj",
+   "firma_gorunen": "GÖRSENTAM TARIM",
+   "sehirler": [],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "020d2da0d9a09c4c",
+   "firma": "Yuogsoftware",
+   "baslik": "Junior Developer",
+   "url": "https://yuogsoftware.com/cdn-cgi/l/email-protection#a9c0c7cfc6e9d0dcc6cedac6cfdddec8dbcc87cac6c496dadccbc3cccadd94e3dcc7c0c6db89edccdfccc5c6d9ccdb89ebc86c36dfdcdbdcdadc",
+   "konum": "",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "",
+   "ilk_gorulme": "2027-01-01T15:24:58.012381+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "coklu_ilan_sayfasi",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": null,
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "belirsiz",
+   "girisim": false,
+   "yayin": null,
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Yuogsoftware",
+   "sehirler": [],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "c4bafde9218571bd",
+   "firma": "Yuogsoftware",
+   "baslik": "Stajyer",
+   "url": "https://yuogsoftware.com/cdn-cgi/l/email-protection#e68f888089a69f9389819589809291879483c885898bd99593848c838592dbb592878cc6a4872379909394939593",
+   "konum": "",
+   "kaynak": "kariyer_sayfasi",
+   "yayin_tarihi": "",
+   "ilk_gorulme": "2027-01-01T15:24:58.012381+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "coklu_ilan_sayfasi",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "staj",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": null,
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "belirsiz",
+   "girisim": false,
+   "yayin": null,
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Staj",
+   "firma_gorunen": "Yuogsoftware",
+   "sehirler": [],
+   "uzaktan": false
+  },
+  {
    "kimlik": "608f6bb47890f70a",
    "firma": "Curiosity Tech",
    "baslik": "AI Developer Stajyeri",
    "url": "https://curiosity.tech/tr/careers/apply?title=AI+Developer+Stajyeri&type=internship&workType=hybrid",
-   "konum": "Vadistanbul / İstanbul · Hibrit",
+   "konum": "Vadistanbul / İstanbul",
    "kaynak": "kariyer_sayfasi",
    "yayin_tarihi": "",
    "ilk_gorulme": "2026-11-01T13:47:11.926314+00:00",
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "acik_dogrulama_zamani": "2026-12-31T15:08:44.104847+00:00",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T15:35:04.102001+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -622,15 +729,15 @@
    "firma": "Curiosity Tech",
    "baslik": "AI Engineer Stajyeri",
    "url": "https://curiosity.tech/tr/careers/apply?title=AI+Engineer+Stajyeri&type=internship&workType=hybrid",
-   "konum": "Vadistanbul / İstanbul · Hibrit",
+   "konum": "Vadistanbul / İstanbul",
    "kaynak": "kariyer_sayfasi",
    "yayin_tarihi": "",
    "ilk_gorulme": "2026-11-01T13:47:11.926314+00:00",
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "acik_dogrulama_zamani": "2026-12-31T15:08:44.104847+00:00",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T15:35:04.102001+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -666,15 +773,15 @@
    "firma": "Curiosity Tech",
    "baslik": "UI/UX Developer Stajyeri",
    "url": "https://curiosity.tech/tr/careers/apply?title=UI%2FUX+Developer+Stajyeri&type=internship&workType=hybrid",
-   "konum": "Vadistanbul / İstanbul · Hibrit",
+   "konum": "Vadistanbul / İstanbul",
    "kaynak": "kariyer_sayfasi",
    "yayin_tarihi": "",
    "ilk_gorulme": "2026-11-01T13:47:11.926314+00:00",
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "acik_dogrulama_zamani": "2026-12-31T15:08:44.104847+00:00",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T15:35:04.102001+00:00",
     "bayat": false
    },
    "seviye": "staj",
@@ -709,15 +816,15 @@
    "firma": "Curiosity Tech",
    "baslik": "Veri Analisti Stajyeri",
    "url": "https://curiosity.tech/tr/careers/apply?title=Veri+Analisti+Stajyeri&type=internship&workType=hybrid",
-   "konum": "Vadistanbul / İstanbul · Hibrit",
+   "konum": "Vadistanbul / İstanbul",
    "kaynak": "kariyer_sayfasi",
    "yayin_tarihi": "",
    "ilk_gorulme": "2026-11-01T13:47:11.926314+00:00",
    "dogrulama": {
     "durum": "acik",
     "neden": "ilana_ozel_basvuru_formu",
-    "kontrol_zamani": "2026-12-31T15:08:44.104847+00:00",
-    "acik_dogrulama_zamani": "2026-12-31T15:08:44.104847+00:00",
+    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "acik_dogrulama_zamani": "2027-01-01T15:35:04.102001+00:00",
     "bayat": false
    },
    "seviye": "staj",
