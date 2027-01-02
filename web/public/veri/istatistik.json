@@ -1,30 +1,30 @@
 {
  "surum": 1,
- "guncelleme": "2027-01-01T18:35:14.216736+03:00",
+ "guncelleme": "2027-01-02T17:45:42.944345+03:00",
  "takip_edilen_firma": 3451,
  "taranan_firma": 1042,
  "firma_faaliyeti": {
-  "faal": 183,
-  "belirsiz": 3265,
+  "faal": 185,
+  "belirsiz": 3263,
   "adres_sorunlu": 3
  },
- "aktif_ilan": 10385,
- "ogrenci_ilani": 19,
+ "aktif_ilan": 10466,
+ "ogrenci_ilani": 27,
  "sehirler": {
-  "uzaktan": 1416,
-  "istanbul": 817,
-  "ankara": 191,
-  "izmir": 81,
-  "kocaeli": 69,
-  "bursa": 63,
-  "adana": 58,
+  "uzaktan": 1411,
+  "istanbul": 815,
+  "ankara": 189,
+  "izmir": 85,
+  "kocaeli": 68,
+  "bursa": 61,
+  "adana": 59,
   "antalya": 56,
   "tekirdag": 53,
   "trabzon": 51,
   "kayseri": 51,
+  "samsun": 51,
   "konya": 50,
   "gaziantep": 50,
-  "samsun": 50,
   "sakarya": 3
  },
  "firmalar": [
@@ -107,19 +107,19 @@
    "uygun": true
   },
   {
+   "baslik": "Stajyer",
+   "firma": "Yuogsoftware",
+   "seviye": "staj",
+   "rol": "yazilim",
+   "gerekce": "Yazılım firmasında stajyer, iş tanımı belirtilmemiş",
+   "uygun": true
+  },
+  {
    "baslik": "Proje Stajı Programı (Görüntü İşleme)",
    "firma": "Yeditek",
    "seviye": "staj",
    "rol": "yapay_zeka",
    "gerekce": "Görüntü işleme proje stajı, yapay zeka bilgisi tercih sebebi",
-   "uygun": true
-  },
-  {
-   "baslik": "QA Intern",
-   "firma": "Roamless",
-   "seviye": "staj",
-   "rol": "yazilim",
-   "gerekce": "QA stajı, uygulama test etme, yazılım kalite",
    "uygun": true
   },
   {
@@ -211,42 +211,42 @@
    "uygun": false
   },
   {
-   "baslik": "Senior Specialist, Generative AI & LLM",
-   "firma": "Etiya",
+   "baslik": "Software Architect",
+   "firma": "Roofstacks",
    "seviye": "deneyimli",
-   "rol": "yapay_zeka",
-   "gerekce": "Senior seviye generative AI ve LLM uzmanlığı",
+   "rol": "yazilim",
+   "gerekce": "Yazılım mimarı, en az 10 yıl deneyim",
    "uygun": false
   }
  ],
  "huni": {
-  "aktif": 10385,
-  "konum_disi": 7377,
+  "aktif": 10466,
+  "konum_disi": 7477,
   "siniflanmamis": 0,
   "seviye": {
-   "belirsiz": 1604,
-   "deneyimli": 1005,
-   "staj": 143,
-   "junior": 140,
-   "yeni_mezun": 51,
-   "yari_zamanli": 50,
+   "belirsiz": 1564,
+   "deneyimli": 1001,
+   "staj": 162,
+   "junior": 148,
+   "yari_zamanli": 54,
+   "yeni_mezun": 45,
    "uzun_donem_staj": 15
   },
   "rol": {
-   "teknik_degil": 1812,
-   "yazilim": 561,
-   "diger_teknik": 493,
-   "yapay_zeka": 76,
+   "teknik_degil": 1817,
+   "yazilim": 549,
+   "diger_teknik": 483,
+   "yapay_zeka": 74,
    "veri": 66
   },
   "ogrenciye_uygun": {
-   "basvuru_dogrulanamadi": 63,
-   "yayinda": 20,
+   "basvuru_dogrulanamadi": 56,
+   "yayinda": 30,
    "hayalet": 2,
    "son_basvuru_gecti": 2
   },
-  "belirsiz_seviye_hedef_rol": 274,
-  "ogrenci_seviye_diger_teknik": 77,
+  "belirsiz_seviye_hedef_rol": 257,
+  "ogrenci_seviye_diger_teknik": 76,
   "ornek_belirsiz": [
    "Rapsodo: Back-End Engineer",
    "3E ENDÜSTRİYEL MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.: Software Engineer",
@@ -259,10 +259,10 @@
    "C-Prot: Database Administrator",
    "Analog Devices: Engineer, Firmware Engineering",
    "Algocor Teknoloji A.Ş.: Software Engineer C++",
-   "Labor Bilişim: Front-End Developer",
    "Özgür Yazılım A.Ş.: DevOps & Linux Sistem Yöneticisi (S38)",
    "Lucida AI: Flutter Developer(Fullstack)",
    "Valven: Linux System Engineer",
+   "Planist Bilişim ve Danışmanlık Hizmetleri: Cognos Analytics BI Developer / Consultant",
    "MULTİGOO BİLİŞİM ANONİM ŞİRKETİ: Frontend (React) Developer",
    "ESEN: Software Design Engineer",
    "MAGLAB OYUN TEKNOLOJİLERİ BİLİŞİM YAZILIM TASARIM YAYINCILIK TİCARET ANONİM ŞİRKETİ: Game Developer, On-Site Ankara · Full Time",

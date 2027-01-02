@@ -1,7 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2027-01-01T18:35:14.216736+03:00",
- "sayi": 19,
+ "guncelleme": "2027-01-02T17:45:42.944345+03:00",
+ "sayi": 27,
  "ilanlar": [
   {
    "kimlik": "e897785fa3506250",
@@ -49,6 +49,216 @@
    "uzaktan": true
   },
   {
+   "kimlik": "1286e03abba6e0c7",
+   "firma": "Csnainc",
+   "baslik": "Junior DevOps Engineer",
+   "url": "https://tr.jooble.org/desc/1743171923131796640?ckey=junior+software+developer&rgn=0&pos=22&elckey=2633142184697959229&p=1&aq=-3706642405759135104&cid=215&jobAge=232&relb=100&brelb=100&bscr=3264.8398&scr=3264.8398",
+   "konum": "Yalova, Yalova Merkez",
+   "kaynak": "jooble",
+   "yayin_tarihi": "2026-12-24",
+   "ilk_gorulme": "2027-01-02T14:19:02.354793+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "henuz_kontrol_edilmedi",
+    "kontrol_zamani": null,
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Altyapıyı yönetecek, iş akışlarını otomatikleştirecek tam zamanlı bir Junior DevOps Engineer aranıyor. Adayda en az bir yıl DevOps deneyimi beklenmektedir.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "En az bir yıl DevOps deneyimi olan adaylar",
+    "calisma_modeli": "belirsiz",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "belirsiz",
+   "girisim": false,
+   "yayin": "2026-12-24",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "Csnainc",
+   "sehirler": [],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "bd555cccd9cdea8b",
+   "firma": "T-Rex Solutions, LLC",
+   "baslik": "Junior Java Developer",
+   "url": "https://tr.jooble.org/desc/1294638447420113435?ckey=game+developer+intern&rgn=0&pos=59&elckey=4792212347209579958&p=1&aq=2888205980336779189&cid=215&jobAge=280&relb=100&brelb=100&bscr=2861.2434&scr=2861.2434",
+   "konum": "Evden çalışmak",
+   "kaynak": "jooble",
+   "yayin_tarihi": "2026-12-22",
+   "ilk_gorulme": "2027-01-02T14:19:02.354793+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "henuz_kontrol_edilmedi",
+    "kontrol_zamani": null,
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "T-Rex Solutions, IRS EDOS programını desteklemek için bir Java geliştiricisi arıyor. Görevler arasında Java ve Spring Boot ile entegrasyon çözümleri tasarlamak, geliştirmek ve sürdürmek yer alıyor.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": null,
+    "calisma_modeli": "belirsiz",
+    "ucretli": "belirsiz",
+    "teknolojiler": [
+     "Java",
+     "Spring Boot"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "belirsiz",
+   "girisim": false,
+   "yayin": "2026-12-22",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "T-Rex Solutions, LLC",
+   "sehirler": [],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "2fdf795df413523c",
+   "firma": "Canonical",
+   "baslik": "Graduate Software Engineer",
+   "url": "https://tr.jooble.org/desc/-5621698030853349081?ckey=software+engineering+intern&rgn=0&pos=10&elckey=-5132475823496061356&p=1&aq=-5482225800484280825&cid=215&jobAge=304&relb=100&brelb=100&bscr=4768.1064&scr=4768.1064",
+   "konum": "Evden çalışmak",
+   "kaynak": "jooble",
+   "yayin_tarihi": "2026-12-21",
+   "ilk_gorulme": "2027-01-02T14:19:02.354793+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "henuz_kontrol_edilmedi",
+    "kontrol_zamani": null,
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "yeni_mezun",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Canonical, dünya genelindeki mühendislik ekiplerine 2026 ve 2027 mezunu Graduate Software Engineer alıyor.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "2026 ve 2027 mezunları",
+    "calisma_modeli": "belirsiz",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "belirsiz",
+   "girisim": false,
+   "yayin": "2026-12-21",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Yeni mezun",
+   "firma_gorunen": "Canonical",
+   "sehirler": [],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "0e6a014addbd8fb0",
+   "firma": "CoW DAO",
+   "baslik": "Junior Software/Data Engineer",
+   "url": "https://tr.jooble.org/desc/2597733150803665000?ckey=software+engineering+intern&rgn=0&pos=22&elckey=-5132475823496061356&p=1&aq=-5482225800484280825&cid=215&jobAge=304&relb=100&brelb=100&bscr=4503.2114&scr=4503.2114",
+   "konum": "Evden çalışmak",
+   "kaynak": "jooble",
+   "yayin_tarihi": "2026-12-21",
+   "ilk_gorulme": "2027-01-02T14:19:02.354793+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "henuz_kontrol_edilmedi",
+    "kontrol_zamani": null,
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "junior",
+   "rol": "yazilim",
+   "yapay_zeka": "arti",
+   "ayrinti": {
+    "ozet": "Solver ekibi için genel amaçlı bir yazılım mühendisi aranıyor; kritik altyapı geliştirilecek ve solver desteği için iç araçlar, sorgular ve uyarılar oluşturulacak.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": null,
+    "calisma_modeli": "belirsiz",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "belirsiz",
+   "girisim": false,
+   "yayin": "2026-12-21",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Junior",
+   "firma_gorunen": "CoW DAO",
+   "sehirler": [],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "5c7410ebef48081a",
+   "firma": "lookfor",
+   "baslik": "Long-Term Internship (Software Engineering)",
+   "url": "https://tr.jooble.org/desc/8074001944020405449?ckey=software+engineering+intern&rgn=0&pos=41&elckey=-5132475823496061356&p=1&aq=-5482225800484280825&cid=215&jobAge=304&relb=100&brelb=100&bscr=4073.2202&scr=4073.2202",
+   "konum": "İstanbul",
+   "kaynak": "jooble",
+   "yayin_tarihi": "2026-12-21",
+   "ilk_gorulme": "2027-01-02T14:19:02.354793+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "henuz_kontrol_edilmedi",
+    "kontrol_zamani": null,
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "staj",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Ekip rehberliğinde gerçek özellikleri üretime alarak yazılım geliştirme yapılacak; hata ayıklama, performans iyileştirme ve güvenilirlik çalışmalarına destek verilecek.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": null,
+    "calisma_modeli": "belirsiz",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "belirsiz",
+   "girisim": false,
+   "yayin": "2026-12-21",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Staj",
+   "firma_gorunen": "lookfor",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
    "kimlik": "78a5773545307a2a",
    "firma": "Midas",
    "baslik": "New Grad - Engineering",
@@ -86,6 +296,141 @@
    "ilan_turu": "is",
    "seviye_etiketi": "Yeni mezun",
    "firma_gorunen": "Midas",
+   "sehirler": [
+    "istanbul"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "f41031327f918472",
+   "firma": "Monovi Bilgi Teknolojileri A.Ş.",
+   "baslik": "Software Engineering Intern",
+   "url": "https://tr.jooble.org/desc/-6308185967657357062?ckey=software+engineering+intern&rgn=0&pos=1&elckey=-5132475823496061356&p=1&aq=-5482225800484280825&cid=215&jobAge=472&relb=100&brelb=100&bscr=7140.8716&scr=7140.8716",
+   "konum": "İzmir",
+   "kaynak": "jooble",
+   "yayin_tarihi": "2026-12-14",
+   "ilk_gorulme": "2027-01-02T14:19:02.354793+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "henuz_kontrol_edilmedi",
+    "kontrol_zamani": null,
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "staj",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Teknopark İzmir ofisinde mühendislik ekibine katılarak yazılım geliştirme deneyimi kazanılacak; dahili ve müşteriye yönelik projeler için temiz, bakımı kolay kod yazılıp test edilecek.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": null,
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-12-14",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Staj",
+   "firma_gorunen": "Monovi Bilgi",
+   "sehirler": [
+    "izmir"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "c7566bd0acd96c7e",
+   "firma": "Suaresoft",
+   "baslik": "Yazılım Geliştirme Stajyeri (Frontend / Backend / Mobil)",
+   "url": "https://tr.jooble.org/desc/-1742050975670230091?ckey=yaz%c4%b1l%c4%b1m+stajyeri&rgn=0&pos=2&elckey=-6108542701465511275&p=1&aq=3534069498110253250&cid=215&jobAge=688&relb=100&brelb=100&bscr=5282.301&scr=5282.301000000001",
+   "konum": "Bursa",
+   "kaynak": "jooble",
+   "yayin_tarihi": "2026-12-05",
+   "ilk_gorulme": "2027-01-02T14:19:02.354793+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "henuz_kontrol_edilmedi",
+    "kontrol_zamani": null,
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "staj",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Bursa ofisinde React/Next.js, Node.js/Laravel, Flutter ve QA alanlarında mentorluk destekli, gerçek projelerde yazılım stajı.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": "Üniversite ve MTAL öğrencileri",
+    "calisma_modeli": "ofis",
+    "ucretli": "belirsiz",
+    "teknolojiler": [
+     "React",
+     "Next.js",
+     "Node.js",
+     "Laravel",
+     "Flutter"
+    ]
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "yerinde",
+   "girisim": false,
+   "yayin": "2026-12-05",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Staj",
+   "firma_gorunen": "Suaresoft",
+   "sehirler": [
+    "bursa"
+   ],
+   "uzaktan": false
+  },
+  {
+   "kimlik": "b2f98c52e8f09ecc",
+   "firma": "Viravira",
+   "baslik": "IT Intern",
+   "url": "https://tr.jooble.org/desc/8074815766215395580?ckey=software+engineering+intern&rgn=0&pos=100&elckey=-5132475823496061356&p=1&aq=-5482225800484280825&cid=215&jobAge=952&relb=100&brelb=100&bscr=2776.6904&scr=2776.6904",
+   "konum": "İstanbul",
+   "kaynak": "jooble",
+   "yayin_tarihi": "2026-11-24",
+   "ilk_gorulme": "2027-01-02T14:19:02.354793+00:00",
+   "dogrulama": {
+    "durum": "belirsiz",
+    "neden": "henuz_kontrol_edilmedi",
+    "kontrol_zamani": null,
+    "acik_dogrulama_zamani": null,
+    "bayat": false
+   },
+   "seviye": "staj",
+   "rol": "yazilim",
+   "yapay_zeka": "yok",
+   "ayrinti": {
+    "ozet": "Ekip üyesi olarak hem ön yüz hem arka yüz programlama yapılacak; yeni yazılımların kodlanması, test edilmesi ve hata ayıklanması üzerinde çalışılacak.",
+    "son_basvuru": null,
+    "ilan_tarihi": null,
+    "hedef": null,
+    "calisma_modeli": "belirsiz",
+    "ucretli": "belirsiz",
+    "teknolojiler": []
+   },
+   "alanlar": [
+    "yazilim"
+   ],
+   "calisma_modeli": "belirsiz",
+   "girisim": false,
+   "yayin": "2026-11-24",
+   "surekli_acik": false,
+   "ilan_turu": "is",
+   "seviye_etiketi": "Staj",
+   "firma_gorunen": "Viravira",
    "sehirler": [
     "istanbul"
    ],
@@ -615,18 +960,18 @@
    "uzaktan": false
   },
   {
-   "kimlik": "020d2da0d9a09c4c",
+   "kimlik": "4fa8e5f6b7515489",
    "firma": "Yuogsoftware",
    "baslik": "Junior Developer",
-   "url": "https://yuogsoftware.com/cdn-cgi/l/email-protection#a9c0c7cfc6e9d0dcc6cedac6cfdddec8dbcc87cac6c496dadccbc3cccadd94e3dcc7c0c6db89edccdfccc5c6d9ccdb89ebc86c36dfdcdbdcdadc",
+   "url": "https://yuogsoftware.com/cdn-cgi/l/email-protection#224b4c444d625b574d45514d4456554350470c414d4f1d515740484741561f68574c4b4d5002664754474e4d524750026043e7bd545750575157",
    "konum": "",
    "kaynak": "kariyer_sayfasi",
    "yayin_tarihi": "",
-   "ilk_gorulme": "2027-01-01T15:24:58.012381+00:00",
+   "ilk_gorulme": "2027-01-02T14:19:02.354793+00:00",
    "dogrulama": {
     "durum": "belirsiz",
     "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "kontrol_zamani": "2027-01-02T14:45:42.042292+00:00",
     "acik_dogrulama_zamani": null,
     "bayat": false
    },
@@ -648,18 +993,18 @@
    "uzaktan": false
   },
   {
-   "kimlik": "c4bafde9218571bd",
+   "kimlik": "084461424c647dd8",
    "firma": "Yuogsoftware",
    "baslik": "Stajyer",
-   "url": "https://yuogsoftware.com/cdn-cgi/l/email-protection#e68f888089a69f9389819589809291879483c885898bd99593848c838592dbb592878cc6a4872379909394939593",
+   "url": "https://yuogsoftware.com/cdn-cgi/l/email-protection#bdd4d3dbd2fdc4c8d2daced2dbc9cadccfd893ded2d082cec8dfd7d8dec980eec9dcd79dffdc7822cbc8cfc8cec8",
    "konum": "",
    "kaynak": "kariyer_sayfasi",
    "yayin_tarihi": "",
-   "ilk_gorulme": "2027-01-01T15:24:58.012381+00:00",
+   "ilk_gorulme": "2027-01-02T14:19:02.354793+00:00",
    "dogrulama": {
     "durum": "belirsiz",
     "neden": "coklu_ilan_sayfasi",
-    "kontrol_zamani": "2027-01-01T15:35:04.102001+00:00",
+    "kontrol_zamani": "2027-01-02T14:45:42.042292+00:00",
     "acik_dogrulama_zamani": null,
     "bayat": false
    },
